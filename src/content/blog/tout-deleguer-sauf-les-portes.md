@@ -56,8 +56,12 @@ En août, le plan venait d'un agent. Il m'avait posé des questions, toutes sur 
 et en avait tiré un backlog impeccable qui décrivait la mauvaise chose.
 
 Cette fois, j'ai fait l'inverse. Avant d'écrire la moindre ligne de code, j'ai écrit le
-dossier. D'abord dans un simple dossier partagé, puis, le 17 octobre, je l'ai déménagé à
-côté du code : trois cents fichiers d'un coup.
+dossier, pendant sept semaines. Le 1er septembre, une étude de marché et une proposition
+de valeur, avec sa feuille de route. Le lendemain, une évaluation critique de ma propre
+idée, écrite comme le ferait un investisseur sceptique, et le repositionnement qui en est
+sorti. Puis des rencontres avec des gens du métier, et leur synthèse. Tout ça vivait dans
+un simple dossier partagé. Le 17 octobre, je l'ai déménagé à côté du code : trois cents
+fichiers d'un coup.
 
 Ce dossier répond aux questions qu'un agent ne se pose jamais tout seul. Pour qui on
 construit. Quel problème disparaît. Ce que la plateforme doit faire, et surtout ce qu'elle
@@ -78,7 +82,7 @@ problème ne réinvente rien : il ouvre la recette. Résultat, le centième modu
 ressemble au premier, même s'il a été écrit par un autre agent, trois semaines plus
 tard.
 
-La première ligne de code est arrivée six jours plus tard. Mais ce n'était pas la fin
+La première ligne de code est arrivée six jours plus tard, cinquante-deux jours après le premier document. Mais ce n'était pas la fin
 du dossier, loin de là : sur les 645 modifications qu'il a reçues à ce jour, 614 sont
 arrivées *après* le début du code. Chaque fois que la plateforme apprend quelque chose,
 une décision prise, une recette corrigée, une question enfin réglée, le dossier
@@ -88,14 +92,14 @@ l'apprend aussi. Il ne vieillit pas dans un coin : il avance avec elle.
 <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
 <svg viewBox="0 0 700 323" role="img" aria-labelledby="t-dos d-dos" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="t-dos">Le dossier de proposition, au 15 décembre 2026</title>
-<desc id="d-dos">Deux cent trente-deux pages, trente recettes d'architecture réutilisables, quatre-vingt-onze décisions écrites avec leur raison, cent soixante-deux questions, risques et hypothèses suivis, dix jalons, trois mille trois cent trente-six billets dans le backlog. Six cent quatorze de ses six cent quarante-cinq modifications sont arrivées après le début du code. Six jours entre l'arrivée du dossier dans les dépôts et la première ligne de code.</desc>
+<desc id="d-dos">Deux cent trente-deux pages, trente recettes d'architecture réutilisables, quatre-vingt-onze décisions écrites avec leur raison, cent soixante-deux questions, risques et hypothèses suivis, dix jalons, trois mille trois cent trente-six billets dans le backlog. Six cent quatorze de ses six cent quarante-cinq modifications sont arrivées après le début du code. Cinquante-deux jours entre le premier document du dossier et la première ligne de code.</desc>
 <text x="30" y="30" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">LE DOSSIER</text>
 <text x="670" y="30" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#9a9a9a">AU 15 DÉCEMBRE 2026</text>
 <line x1="30" y1="44" x2="670" y2="44" stroke="#101010" stroke-width="1.5"/>
 <text x="30" y="74" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Pages de documentation</text><text x="670" y="74" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">232</text><line x1="30" y1="84" x2="670" y2="84" stroke="#efefef" stroke-width="1"/><text x="30" y="103" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Recettes d'architecture réutilisables</text><text x="670" y="103" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">30</text><line x1="30" y1="113" x2="670" y2="113" stroke="#efefef" stroke-width="1"/><text x="30" y="132" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Décisions écrites, chacune avec sa raison</text><text x="670" y="132" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">91</text><line x1="30" y1="142" x2="670" y2="142" stroke="#efefef" stroke-width="1"/><text x="30" y="161" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Questions, risques et hypothèses suivis</text><text x="670" y="161" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">162</text><line x1="30" y1="171" x2="670" y2="171" stroke="#efefef" stroke-width="1"/><text x="30" y="190" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Jalons de la feuille de route</text><text x="670" y="190" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">10</text><line x1="30" y1="200" x2="670" y2="200" stroke="#efefef" stroke-width="1"/><text x="30" y="219" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Billets dans le backlog</text><text x="670" y="219" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">3 336</text><line x1="30" y1="229" x2="670" y2="229" stroke="#efefef" stroke-width="1"/><text x="30" y="248" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Modifications du dossier après la première ligne de code</text><text x="670" y="248" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">614 / 645</text><line x1="30" y1="258" x2="670" y2="258" stroke="#efefef" stroke-width="1"/>
 <line x1="30" y1="269" x2="670" y2="269" stroke="#101010" stroke-width="1.5"/>
-<text x="30" y="297" font-family="ui-monospace,monospace" font-size="13" fill="#0b6a63">Jours entre l'arrivée du dossier et la première ligne de code</text>
-<text x="670" y="301" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="30" fill="#0b6a63">6</text>
+<text x="30" y="297" font-family="ui-monospace,monospace" font-size="13" fill="#0b6a63">Jours de dossier avant la première ligne de code</text>
+<text x="670" y="301" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="30" fill="#0b6a63">52</text>
 </svg>
 </div>
 <figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Le dossier n'a pas arrêté de grandir quand le code a commencé : presque toutes ses modifications sont venues après.</figcaption>
