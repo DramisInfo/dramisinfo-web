@@ -8,8 +8,6 @@ export const defaultLang: Lang = 'fr';
 
 /** Coordonnées — identiques dans toutes les langues. */
 export const coords = {
-  // Ligne d'affaires seulement — ne jamais remettre un numéro personnel ici.
-  // Laisser vide masque le téléphone partout sur le site.
   phone: '',
   phoneHref: '',
   emailUser: 'fsimard',
@@ -22,168 +20,115 @@ export const ui = {
   /* ------------------------------------------------------------------ FR */
   fr: {
     meta: {
-      title: 'DramisInfo — Systèmes sur mesure pour les PME du Québec',
+      title: 'Frédéric Morais-Simard — DramisInfo',
       description:
-        "Suivi de production, gestion documentaire, planification, soumissions : des systèmes taillés pour votre façon de travailler, livrés en semaines et à prix fixe. L'Assomption, Lanaudière.",
+        "Architecte de systèmes depuis vingt-cinq ans. Ce que j'apprends en faisant construire des plateformes par des équipes d'agents d'IA : les méthodes, les échecs et les chiffres.",
     },
 
     nav: {
       items: [
-        { label: 'Vos irritants', href: '#irritants' },
-        { label: 'Ce que je construis', href: '#solutions' },
-        { label: 'La démarche', href: '#demarche' },
-        { label: 'Profil', href: '#profil' },
+        { label: 'Explorations', href: '#explorations' },
+        { label: 'Parcours', href: '#profil' },
       ],
-      cta: 'Parlons-en',
+      cta: 'Me joindre',
       menu: 'Menu',
     },
 
     hero: {
-      label: "L'Assomption · Lanaudière et couronne nord",
-      titleA: 'Le logiciel sur mesure',
-      titleAccent: "n'est plus réservé",
-      titleB: 'aux grandes entreprises.',
-      lead: "Vos opérations tiennent dans des tableurs, des classeurs et la mémoire de deux personnes. J'ai passé vingt-cinq ans à bâtir des plateformes pour des organisations de milliers d'employés. Je construis aujourd'hui les mêmes outils pour des entreprises d'ici — en semaines, et pour une fraction du prix d'autrefois.",
-      ctaPrimary: 'Parlons 45 minutes',
-      ctaSecondary: 'Voir la démarche',
-      note: 'Première rencontre gratuite, chez vous, sans engagement.',
+      label: "L'Assomption · Québec",
+      titleA: 'Vingt-cinq ans à bâtir des plateformes.',
+      titleAccent: 'Aujourd’hui, des agents les construisent.',
+      titleB: 'Je raconte ce que j’apprends.',
+      lead: "Je suis architecte de systèmes. Depuis 2024, j'expérimente dans mon laboratoire ; depuis l'automne 2026, je fais construire une plateforme complète par une équipe d'agents d'IA. Ce site partage ce que ça m'apprend : ce qui fonctionne, ce qui casse, et les chiffres derrière.",
+      ctaPrimary: 'Lire les écrits',
+      ctaSecondary: 'Mon parcours',
+      note: '',
       statLabel: 'Repères',
       stats: [
         { value: '25', unit: 'ans', caption: "en architecture de systèmes d'entreprise" },
-        { value: '10-100', unit: 'employés', caption: 'la taille des entreprises avec qui je travaille' },
-        { value: '0', unit: '$ / mois', caption: 'aucune licence récurrente : vous payez une fois, le système vous appartient' },
+        { value: '1 129', unit: 'changements', caption: "écrits par des agents et acceptés un par un, en deux mois" },
+        { value: '2024', unit: '', caption: 'le début de mon laboratoire, qui se reconstruit seul depuis' },
       ],
     },
 
-    problem: {
+    explore: {
       num: '01',
-      label: 'Le quotidien',
-      title: 'Ce qui vous coûte du temps sans jamais paraître urgent',
-      lead: "Aucun de ces irritants n'arrête l'entreprise. Ensemble, ils avalent plusieurs heures par semaine — et l'employé que vous cherchez depuis six mois ne viendra pas les régler.",
+      label: 'Explorations',
+      title: "Ce que j'explore en ce moment",
+      lead: 'Des questions concrètes, mises à l’épreuve sur de vrais projets plutôt qu’en théorie.',
       items: [
         {
-          title: 'Le tableur qui ne suffit plus',
-          body: "Il a bien servi quand vous étiez quinze. À quarante, il se dédouble, il se corrompt, et deux personnes travaillent sur des versions différentes sans le savoir.",
+          title: "Faire travailler une équipe d'agents",
+          body: "Dix rôles, un coordonnateur, et des tests écrits avant le code par un agent qui ne voit pas l'implémentation. Ce qui tient quand on passe à des milliers de changements.",
         },
         {
-          title: "Tout dans la tête d'une seule personne",
-          body: "Si elle part demain matin, plus personne ne sait où en sont les dossiers. C'est le risque dont on ne parle jamais à voix haute.",
+          title: 'Écrire le pourquoi avant le code',
+          body: "Un dossier de décisions, de risques et de feuille de route, lu par chaque agent avant chaque tâche. La différence entre un backlog cohérent et un backlog juste.",
         },
         {
-          title: 'Le papier entre deux étapes',
-          body: "Bons de travail, feuilles de temps, bons de livraison. Ils se perdent, on les ressaisit, et la facturation attend deux semaines de plus.",
+          title: 'Garder les portes',
+          body: "Ce qu'une personne garde pour elle quand tout le reste est délégué : ce qui mérite d'exister, le plan de chaque chantier, et chaque changement accepté.",
         },
         {
-          title: 'Les soumissions refaites trois fois',
-          body: "Chaque devis repart d'une page blanche, alors que quatre-vingts pour cent du contenu existe déjà quelque part dans vos fichiers.",
+          title: "Des garde-fous dans l'outil",
+          body: "Des règles appliquées par l'outillage plutôt que par des consignes : ce qu'un agent ne peut pas faire, au lieu de ce qu'il ne doit pas faire.",
         },
         {
-          title: 'Les logiciels qui s’ignorent',
-          body: "La comptabilité ne parle pas à la production, qui ne parle pas aux ventes. Quelqu'un recopie, chaque semaine, les mêmes chiffres.",
+          title: 'Un laboratoire qui se reconstruit seul',
+          body: "Des serveurs maison qui se reconstruisent à partir d'un fichier, depuis 2024. Tout ce que j'écris ici y est essayé d'abord.",
         },
         {
-          title: 'Le poste que vous ne comblez pas',
-          body: "Six mois d'affichage, aucun candidat sérieux. Le travail, lui, ne s'est pas arrêté d'attendre.",
+          title: 'Mesurer ce qui compte',
+          body: "Changements par semaine, délai, taux d'échec : des indicateurs de livraison visibles en continu, et des mesures contre la réalité plutôt que contre les tests.",
         },
       ],
     },
 
-    build: {
+    latest: {
       num: '02',
-      label: 'Ce que je construis',
-      title: 'Un outil qui règle un problème précis',
-      lead: "Pas un progiciel à configurer pendant un an. Pas d'abonnement mensuel qui grimpe chaque année. Un système taillé pour votre façon de travailler — et qui vous appartient.",
-      items: [
-        {
-          title: 'Suivi de production et bons de travail',
-          body: "Ce qui est en cours, où c'est rendu, qui s'en occupe. Consultable sur le plancher comme au bureau, sur téléphone comme sur ordinateur.",
-          points: ['Tableau de production à jour', 'Bons de travail numériques', 'Historique complet par commande'],
-        },
-        {
-          title: 'Gestion documentaire et dossiers',
-          body: "Les documents classés, retrouvables en quelques secondes, rattachés au bon dossier — avec les délais de conservation respectés.",
-          points: ['Classement automatique', 'Recherche dans le contenu', 'Rétention et traçabilité'],
-        },
-        {
-          title: 'Planification et répartition',
-          body: "Horaires, routes, rendez-vous, affectations. Construits en quelques minutes plutôt qu'en soirées de fin de semaine.",
-          points: ['Planification assistée', "Vue d'ensemble des ressources", 'Ajustements en cours de journée'],
-        },
-        {
-          title: 'Soumissions et devis',
-          body: "Un devis monté à partir de ce que vous avez déjà vendu, plutôt qu'à partir de rien. Le même prix pour le même travail, à chaque fois.",
-          points: ['Bibliothèque de prix et de contenus', 'Génération du document final', 'Suivi des devis envoyés'],
-        },
-        {
-          title: 'Ponts entre vos logiciels',
-          body: "Votre comptabilité, votre système de vente et vos fichiers cessent de s'ignorer. Plus personne ne recopie quoi que ce soit.",
-          points: ['Connexion des systèmes en place', 'Synchronisation automatique', 'Fin de la double saisie'],
-        },
-        {
-          title: 'Conformité et registres',
-          body: "Les preuves qu'exigent un ordre professionnel, un ministère ou votre assureur — tenues à jour sans que personne n'y pense.",
-          points: ['Registres tenus automatiquement', 'Pistes de vérification', 'Rapports sur demande'],
-        },
-      ],
-    },
-
-    process: {
-      num: '03',
-      label: 'La démarche',
-      title: "Trois étapes, et rien à signer avant la troisième",
-      lead: "Je ne vends pas de licence et je ne facture pas à l'heure. Vous payez un prix convenu d'avance pour un résultat convenu d'avance.",
-      steps: [
-        {
-          title: 'Une conversation de 45 minutes',
-          body: "Je me déplace chez vous. Vous me racontez comment ça fonctionne et où ça coince. Je ne propose rien ce jour-là — je veux d'abord comprendre. C'est gratuit et sans suite obligée.",
-        },
-        {
-          title: 'Un croquis, en quelques jours',
-          body: "Je reviens avec une maquette qui fonctionne, bâtie à partir de ce que j'ai compris. Vous voyez concrètement de quoi on parle, au lieu d'un devis de douze pages. Toujours sans engagement.",
-        },
-        {
-          title: 'Une livraison à prix fixe',
-          body: "Si on continue, le prix et la date sont fixés avant qu'une ligne soit écrite. À la fin, le système vous appartient et il peut être hébergé où vous voulez, y compris chez vous.",
-        },
-      ],
+      label: 'Écrits',
+      title: 'Derniers écrits',
+      lead: "Des notes de terrain, avec les échecs autant que les réussites.",
+      all: 'Tous les écrits',
+      empty: "Le premier article s'en vient.",
     },
 
     why: {
-      num: '04',
-      label: 'Pourquoi maintenant',
-      title: "L'économie du logiciel sur mesure a changé",
-      lead: "Un outil taillé sur mesure coûtait six chiffres et douze mois. C'est ce qui l'a tenu hors de portée des PME pendant vingt ans. Ce n'est plus vrai, et voici pourquoi.",
+      num: '03',
+      label: 'Ce qui a changé',
+      title: "Écrire le code n'est plus le travail",
+      lead: "Les agents ont rendu l'écriture du logiciel presque gratuite. Le travail s'est déplacé : en amont, savoir ce qui mérite d'exister ; en aval, être capable de le faire vivre.",
       figures: [
-        { source: 'Mon laboratoire', value: '16', unit: 'jours', caption: "pour bâtir une plateforme complète, conteneurisée, testée et déployée" },
-        { source: 'Donnée de marché', value: '61', unit: '%', caption: "des PME québécoises nomment la main-d'œuvre comme premier frein à leur croissance" },
-        { source: 'Donnée de marché', value: '12,7', unit: '%', caption: "des entreprises du Québec avaient intégré l'IA à leur production en 2025" },
+        { source: 'Août 2026', value: '16', unit: 'jours', caption: "pour faire bâtir une plateforme complète par des agents — puis l'arrêter, et en tirer une leçon" },
+        { source: 'Décembre 2026', value: '135', unit: '/ semaine', caption: 'changements acceptés sur la plateforme actuelle, en moyenne sur quatre semaines' },
+        { source: 'Décembre 2026', value: '1,8', unit: '%', caption: "d'échecs aux vérifications automatiques une fois les changements réunis" },
       ],
-      figuresNote: "Le banc d'essai n'était pas un mandat client, et chaque projet a sa propre durée : ce chiffre montre ce qui est devenu possible, pas un délai promis.",
+      figuresNote: "Chiffres tirés de mes propres projets. Ils montrent ce qui est devenu possible, pas une promesse.",
       points: [
         {
           title: "Ce qui ne change pas, c'est la rigueur",
-          body: "Vingt-cinq ans à bâtir des plateformes d'entreprise m'ont appris ce qui casse en production, six mois après la livraison. Livrer vite ne sert à rien si personne ne peut entretenir le résultat.",
+          body: "Vingt-cinq ans à bâtir des plateformes d'entreprise m'ont appris ce qui casse en production, six mois après la livraison. Aller vite ne sert à rien si personne ne peut entretenir ce qu'on a livré.",
         },
         {
           title: "Ce qui change, c'est qui écrit le code",
-          body: "Je ne l'écris plus ligne par ligne : je dirige des agents spécialisés qui rédigent, testent et vérifient le travail les uns des autres. C'est ce qui rend un système sur mesure réalisable pour une entreprise de quarante personnes.",
+          body: "Je ne l'écris plus ligne par ligne : je dirige des agents spécialisés qui rédigent, testent et vérifient le travail les uns des autres. Mon travail, c'est le cadre, le plan et les portes.",
         },
         {
-          title: "Et vous n'êtes prisonnier de personne",
-          body: "Le code vous appartient, documenté et lisible. Pas de licence mensuelle, pas de fournisseur unique, pas de données captives. Le système peut vivre sur vos serveurs si votre secteur l'exige.",
+          title: 'Ce que je partage',
+          body: "Les méthodes, les échecs et les chiffres. Les détails de mes projets appartiennent à leurs propriétaires ; les leçons, elles, sont pour tout le monde.",
         },
       ],
     },
 
     profile: {
-      num: '05',
-      label: 'Qui je suis',
+      num: '04',
+      label: 'Parcours',
       title: 'Frédéric Morais-Simard',
-      role: 'Architecte de systèmes · fondateur de DramisInfo',
+      role: 'Architecte de systèmes · DramisInfo',
       paragraphs: [
         "Vingt-cinq ans en architecture de systèmes dans de grandes organisations : plateformes infonuagiques, gouvernance, et accélération de la livraison logicielle. J'ai passé ma carrière à faire livrer plus vite des équipes de plusieurs centaines de personnes.",
-        "Je fais aujourd'hui le même travail à une autre échelle — pour des entreprises de dix à cent employés, qui n'ont jamais eu accès à ce genre d'outillage parce qu'il coûtait trop cher pour elles.",
-        "Je vis à L'Assomption. Je travaille avec des entreprises de Lanaudière et de la couronne nord, en personne, parce qu'on ne comprend pas des opérations par visioconférence.",
+        "Depuis 2024, j'explore ce que l'intelligence artificielle change à la façon de construire du logiciel : d'abord dans mon laboratoire, puis en faisant bâtir des plateformes complètes par des équipes d'agents. J'écris ici ce que j'en retiens.",
+        "Je vis à L'Assomption, au Québec.",
       ],
       pathLabel: 'Parcours',
       path: [
@@ -198,53 +143,30 @@ export const ui = {
       proof: [
         { title: 'AWS Solution Architect Associate', sub: '2024' },
         { title: 'Azure Administrator Associate', sub: '2022' },
-        { title: "Baccalauréat en informatique de génie", sub: 'Université Laval' },
+        { title: 'Baccalauréat en informatique de génie', sub: 'Université Laval' },
         { title: "Prix d'architecte de l'année", sub: '2023' },
       ],
     },
 
     contact: {
-      num: '06',
+      num: '05',
       label: 'Contact',
-      title: 'Parlons 45 minutes',
-      lead: "Je me déplace chez vous, vous me racontez comment ça fonctionne, et je ne vous vends rien ce jour-là. C'est gratuit et ça n'engage à rien.",
-      name: 'Votre nom',
-      namePh: 'Prénom et nom',
+      title: 'Échanger',
+      lead: "Je ne vends pas de services. Mais si un de ces écrits vous parle, ou si vous explorez les mêmes questions, j'aime en discuter.",
+      linkedin: 'LinkedIn',
+      linkedinNote: 'Le plus simple pour me joindre',
       email: 'Courriel',
-      emailPh: 'vous@entreprise.com',
-      phone: 'Téléphone',
-      phonePh: 'Facultatif',
-      company: 'Entreprise',
-      companyPh: "Nom de l'entreprise",
-      sector: 'Votre secteur',
-      sectorPh: 'Choisir',
-      sectorOpts: [
-        'Fabrication',
-        'Construction et métiers spécialisés',
-        'Transport et distribution',
-        'Services professionnels',
-        'Santé et résidences pour aînés',
-        'Agroalimentaire',
-        'Autre',
-      ],
-      message: 'Ce qui vous fait perdre du temps',
-      messagePh: "Quelques lignes suffisent. Pas besoin d'être précis à ce stade.",
-      submit: 'Envoyer',
-      direct: 'Ou joignez-moi directement',
-      thanksTitle: 'Message reçu.',
-      thanksBody: 'Je vous reviens en moins de deux jours ouvrables.',
-      thanksBack: "Retour à l'accueil",
     },
 
     blog: {
-      num: '07',
+      num: '02',
       label: 'Écrits',
       slug: 'blogue',
       nav: 'Écrits',
       title: 'Notes de terrain',
-      lead: "Ce que j'apprends en construisant des systèmes pour des entreprises d'ici. Sans jargon, et sans prétendre que tout fonctionne du premier coup.",
+      lead: "Ce que j'apprends en faisant construire du logiciel par des agents d'IA : les méthodes, les échecs et les chiffres, sans prétendre que tout fonctionne du premier coup.",
       metaTitle: 'Notes de terrain — DramisInfo',
-      metaDescription: "Articles sur l'automatisation des opérations en PME, l'IA appliquée au développement logiciel et ce que vingt-cinq ans d'architecture d'entreprise apprennent.",
+      metaDescription: "Articles sur le développement logiciel par des équipes d'agents d'IA, la gouvernance qui le rend fiable, et ce que vingt-cinq ans d'architecture d'entreprise apprennent.",
       empty: "Le premier article s'en vient.",
       readMore: 'Lire',
       backToList: 'Tous les articles',
@@ -257,10 +179,11 @@ export const ui = {
       // qu'il paraît après. Vide = aucun encadré affiché.
       startHereId: 'un-probleme-que-personne-navait-encore',
       startHere: 'Si vous arrivez ici pour la première fois, commencez par celui-ci :',
+      footerCta: 'Tous les écrits',
     },
 
     footer: {
-      tagline: 'Systèmes sur mesure pour les PME du Québec',
+      tagline: "Notes de terrain d'un architecte de systèmes",
       rights: 'Tous droits réservés.',
       made: "Conçu et développé à L'Assomption",
     },
@@ -269,110 +192,117 @@ export const ui = {
   /* ------------------------------------------------------------------ EN */
   en: {
     meta: {
-      title: 'DramisInfo — Custom systems for Québec small businesses',
+      title: 'Frédéric Morais-Simard — DramisInfo',
       description:
-        'Production tracking, document management, scheduling, quoting: systems built around the way you actually work, delivered in weeks at a fixed price. Based in Lanaudière, Québec.',
+        'Systems architect for twenty-five years. What I learn having whole platforms built by teams of AI agents: the methods, the failures and the numbers.',
     },
 
     nav: {
       items: [
-        { label: 'The friction', href: '#irritants' },
-        { label: 'What I build', href: '#solutions' },
-        { label: 'How it works', href: '#demarche' },
-        { label: 'Profile', href: '#profil' },
+        { label: 'Explorations', href: '#explorations' },
+        { label: 'Background', href: '#profil' },
       ],
       cta: 'Get in touch',
       menu: 'Menu',
     },
 
     hero: {
-      label: "L'Assomption · Lanaudière, Québec",
-      titleA: 'Custom software is no',
-      titleAccent: 'longer reserved',
-      titleB: 'for large companies.',
-      lead: "Your operations live in spreadsheets, binders, and the memory of two people. I spent twenty-five years building platforms for organizations of several thousand employees. I now build the same tools for businesses here — in weeks, and for a fraction of what it used to cost.",
-      ctaPrimary: "Let's talk for 45 minutes",
-      ctaSecondary: 'See how it works',
-      note: 'First meeting is free, at your place, no strings attached.',
-      statLabel: 'At a glance',
+      label: "L'Assomption · Québec",
+      titleA: 'Twenty-five years building platforms.',
+      titleAccent: 'Today, agents build them.',
+      titleB: 'I write down what I learn.',
+      lead: "I am a systems architect. Since 2024 I have been experimenting in my home lab; since the fall of 2026, a team of AI agents has been building a whole platform for me. This site shares what that teaches me: what works, what breaks, and the numbers behind it.",
+      ctaPrimary: 'Read the notes',
+      ctaSecondary: 'My background',
+      note: '',
+      statLabel: 'Markers',
       stats: [
         { value: '25', unit: 'years', caption: 'in enterprise systems architecture' },
-        { value: '10-100', unit: 'employees', caption: 'the size of the companies I work with' },
-        { value: '0', unit: '$ / month', caption: 'no recurring licence: you pay once, the system is yours' },
+        { value: '1,129', unit: 'changes', caption: 'written by agents and accepted one by one, in two months' },
+        { value: '2024', unit: '', caption: 'when my home lab started rebuilding itself' },
       ],
     },
 
-    problem: {
+    explore: {
       num: '01',
-      label: 'Day to day',
-      title: 'What costs you time without ever looking urgent',
-      lead: "None of this stops the business. Together it eats several hours a week — and the employee you have been trying to hire for six months is not coming to fix it.",
+      label: 'Explorations',
+      title: 'What I am exploring',
+      lead: 'Concrete questions, put to the test on real projects rather than in theory.',
       items: [
-        { title: 'The spreadsheet that no longer holds', body: 'It served you well at fifteen people. At forty it duplicates, it corrupts, and two people are working on different versions without knowing it.' },
-        { title: 'Everything in one person’s head', body: 'If they leave tomorrow morning, nobody knows where the files stand. That is the risk nobody says out loud.' },
-        { title: 'Paper between two steps', body: 'Work orders, timesheets, delivery slips. They get lost, they get retyped, and invoicing waits another two weeks.' },
-        { title: 'Quotes rebuilt three times over', body: 'Every estimate starts from a blank page, even though eighty percent of the content already exists somewhere in your files.' },
-        { title: 'Software that ignores itself', body: 'Accounting does not talk to production, which does not talk to sales. Someone retypes the same numbers every week.' },
-        { title: 'The role you cannot fill', body: 'Six months of postings, no serious candidate. The work did not stop waiting.' },
+        {
+          title: 'Running a team of agents',
+          body: 'Ten roles, a coordinator, and tests written before the code by an agent that never sees the implementation. What holds up at thousands of changes.',
+        },
+        {
+          title: 'Writing the why before the code',
+          body: 'A record of decisions, risks and roadmap, read by every agent before every task. The difference between a coherent backlog and a right one.',
+        },
+        {
+          title: 'Keeping the gates',
+          body: 'What one person keeps when everything else is delegated: what deserves to exist, the plan for each piece of work, and every change accepted.',
+        },
+        {
+          title: 'Guardrails in the tools',
+          body: 'Rules enforced by the tooling rather than by instructions: what an agent cannot do, instead of what it should not do.',
+        },
+        {
+          title: 'A lab that rebuilds itself',
+          body: 'Home servers that rebuild themselves from a file, since 2024. Everything I write here is tried there first.',
+        },
+        {
+          title: 'Measuring what matters',
+          body: 'Changes per week, lead time, failure rate: delivery metrics in plain sight, and measurements against reality rather than against the tests.',
+        },
       ],
     },
 
-    build: {
+    latest: {
       num: '02',
-      label: 'What I build',
-      title: 'A tool that solves one specific problem',
-      lead: 'Not an off-the-shelf suite you configure for a year. No monthly subscription that climbs every renewal. A system shaped around how you work — and one that belongs to you.',
-      items: [
-        { title: 'Production tracking and work orders', body: 'What is running, where it stands, who owns it. Readable on the floor and in the office, on a phone and on a desktop.', points: ['Live production board', 'Digital work orders', 'Full history per order'] },
-        { title: 'Documents and case files', body: 'Documents filed, findable in seconds, attached to the right file — with retention rules respected.', points: ['Automatic filing', 'Full-text search', 'Retention and audit trail'] },
-        { title: 'Scheduling and dispatch', body: 'Shifts, routes, appointments, assignments. Built in minutes instead of weekend evenings.', points: ['Assisted scheduling', 'Resource overview', 'Mid-day adjustments'] },
-        { title: 'Quotes and estimates', body: 'An estimate assembled from what you have already sold, rather than from nothing. The same price for the same work, every time.', points: ['Price and content library', 'Final document generation', 'Follow-up on sent quotes'] },
-        { title: 'Bridges between your systems', body: 'Your accounting, your sales system and your files stop ignoring each other. Nobody retypes anything.', points: ['Connect existing systems', 'Automatic synchronization', 'End of double entry'] },
-        { title: 'Compliance and records', body: 'The evidence a regulator, a ministry or your insurer requires — kept current without anyone thinking about it.', points: ['Records kept automatically', 'Audit trails', 'Reports on demand'] },
-      ],
-    },
-
-    process: {
-      num: '03',
-      label: 'How it works',
-      title: 'Three steps, and nothing to sign before the third',
-      lead: 'I do not sell licences and I do not bill by the hour. You pay an agreed price for an agreed result.',
-      steps: [
-        { title: 'A 45-minute conversation', body: 'I come to you. You tell me how things run and where they jam. I propose nothing that day — I want to understand first. Free, with no obligation to continue.' },
-        { title: 'A sketch, within days', body: 'I come back with a working mock-up built from what I understood. You see concretely what we are talking about, instead of a twelve-page proposal. Still no commitment.' },
-        { title: 'Fixed-price delivery', body: 'If we go ahead, price and date are set before a line is written. At the end, the system is yours and can be hosted wherever you want, including on your own servers.' },
-      ],
+      label: 'Writing',
+      title: 'Latest notes',
+      lead: 'Field notes, with the failures as well as the successes.',
+      all: 'All notes',
+      empty: 'The first article is coming.',
     },
 
     why: {
-      num: '04',
-      label: 'Why now',
-      title: 'The economics of custom software have changed',
-      lead: 'A purpose-built tool used to cost six figures and twelve months. That is what kept it out of reach of small businesses for twenty years. It is no longer true, and here is why.',
+      num: '03',
+      label: 'What changed',
+      title: 'Writing the code is no longer the job',
+      lead: 'Agents made writing software nearly free. The work moved: upstream, knowing what deserves to exist; downstream, being able to keep it running.',
       figures: [
-        { source: 'My own lab', value: '16', unit: 'days', caption: 'to build a complete platform, containerized, tested and deployed' },
-        { source: 'Market data', value: '61', unit: '%', caption: 'of Québec small businesses name labour as their top brake on growth' },
-        { source: 'Market data', value: '12.7', unit: '%', caption: 'of Québec companies had AI in production in 2025' },
+        { source: 'August 2026', value: '16', unit: 'days', caption: 'to have agents build a whole platform — then stop it, and learn from it' },
+        { source: 'December 2026', value: '135', unit: '/ week', caption: 'changes accepted on the current platform, averaged over four weeks' },
+        { source: 'December 2026', value: '1.8', unit: '%', caption: 'of automated checks failing once the changes are merged together' },
       ],
-      figuresNote: 'The test bench was not a client engagement, and every project has its own timeline: this number shows what became possible, not a promised delivery date.',
+      figuresNote: 'Numbers from my own projects. They show what became possible, not a promise.',
       points: [
-        { title: 'What does not change is the rigour', body: 'Twenty-five years of enterprise platforms taught me what breaks in production six months after delivery. Delivering fast is worthless if nobody can maintain the result.' },
-        { title: 'What changes is who writes the code', body: 'I no longer write it line by line: I direct specialized agents that write, test and review each other’s work. That is what makes a custom system feasible for a forty-person company.' },
-        { title: 'And you are locked into nothing', body: 'The code is yours, documented and readable. No monthly licence, no single vendor, no captive data. The system can live on your own servers if your sector demands it.' },
+        {
+          title: 'What does not change is the rigour',
+          body: 'Twenty-five years building enterprise platforms taught me what breaks in production, six months after delivery. Going fast is useless if nobody can maintain what was shipped.',
+        },
+        {
+          title: 'What changes is who writes the code',
+          body: 'I no longer write it line by line: I direct specialised agents that write, test and check each other’s work. My job is the frame, the plan and the gates.',
+        },
+        {
+          title: 'What I share',
+          body: 'The methods, the failures and the numbers. The details of my projects belong to their owners; the lessons are for everyone.',
+        },
       ],
     },
 
     profile: {
-      num: '05',
-      label: 'Who I am',
+      num: '04',
+      label: 'Background',
       title: 'Frédéric Morais-Simard',
-      role: 'Systems architect · founder of DramisInfo',
+      role: 'Systems architect · DramisInfo',
       paragraphs: [
         'Twenty-five years in systems architecture inside large organizations: cloud platforms, governance, and accelerating software delivery. I spent my career helping teams of several hundred people ship faster.',
-        'I now do the same work at a different scale — for companies of ten to a hundred employees, who never had access to this kind of tooling because it cost too much.',
-        "I live in L'Assomption. I work with businesses across Lanaudière and Montréal's north shore, in person, because you do not understand operations over a video call.",
+        'Since 2024 I have been exploring what artificial intelligence changes in how software gets built: first in my home lab, then by having whole platforms built by teams of agents. I write down here what I take from it.',
+        "I live in L'Assomption, Québec.",
       ],
-      pathLabel: 'Track record',
+      pathLabel: 'Path',
       path: [
         { role: 'Senior platform architect', org: 'Large private organization', period: 'since 2020' },
         { role: 'IT project director', org: 'National pension services firm', period: '2019 – 2020' },
@@ -391,47 +321,24 @@ export const ui = {
     },
 
     contact: {
-      num: '06',
+      num: '05',
       label: 'Contact',
-      title: "Let's talk for 45 minutes",
-      lead: 'I come to you, you tell me how things run, and I sell you nothing that day. It is free and commits you to nothing.',
-      name: 'Your name',
-      namePh: 'First and last name',
+      title: 'Let’s talk',
+      lead: 'I do not sell services. But if one of these notes speaks to you, or if you are exploring the same questions, I enjoy comparing notes.',
+      linkedin: 'LinkedIn',
+      linkedinNote: 'The easiest way to reach me',
       email: 'Email',
-      emailPh: 'you@company.com',
-      phone: 'Phone',
-      phonePh: 'Optional',
-      company: 'Company',
-      companyPh: 'Company name',
-      sector: 'Your sector',
-      sectorPh: 'Select',
-      sectorOpts: [
-        'Manufacturing',
-        'Construction and trades',
-        'Transport and distribution',
-        'Professional services',
-        'Health and seniors residences',
-        'Food and agriculture',
-        'Other',
-      ],
-      message: 'What is costing you time',
-      messagePh: 'A few lines is enough. No need to be precise at this stage.',
-      submit: 'Send',
-      direct: 'Or reach me directly',
-      thanksTitle: 'Message received.',
-      thanksBody: 'I will get back to you within two business days.',
-      thanksBack: 'Back to home',
     },
 
     blog: {
-      num: '07',
+      num: '02',
       label: 'Writing',
       slug: 'blog',
       nav: 'Writing',
       title: 'Field notes',
-      lead: 'What I learn building systems for businesses here. No jargon, and no pretending everything works on the first try.',
+      lead: 'What I learn having software built by AI agents: the methods, the failures and the numbers, without pretending everything works on the first try.',
       metaTitle: 'Field notes — DramisInfo',
-      metaDescription: 'Articles on automating small-business operations, AI applied to software delivery, and what twenty-five years of enterprise architecture teaches.',
+      metaDescription: 'Articles on software built by teams of AI agents, the governance that makes it reliable, and what twenty-five years of enterprise architecture teaches.',
       empty: 'The first article is coming.',
       readMore: 'Read',
       backToList: 'All articles',
@@ -441,10 +348,11 @@ export const ui = {
       rss: 'RSS feed',
       startHereId: '',
       startHere: 'New here? Start with this one:',
+      footerCta: 'All notes',
     },
 
     footer: {
-      tagline: 'Custom systems for Québec small businesses',
+      tagline: 'Field notes from a systems architect',
       rights: 'All rights reserved.',
       made: "Designed and built in L'Assomption, Québec",
     },

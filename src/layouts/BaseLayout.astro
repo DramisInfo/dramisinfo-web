@@ -58,12 +58,12 @@ const alternate = lang === 'fr' ? '/en/' : '/';
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       '@context': 'https://schema.org',
-      '@type': 'ProfessionalService',
-      name: 'DramisInfo',
+      '@type': 'Person',
+      name: 'Frédéric Morais-Simard',
+      jobTitle: lang === 'fr' ? 'Architecte de systèmes' : 'Systems architect',
       description: description,
-      founder: { '@type': 'Person', name: 'Frédéric Morais-Simard' },
       url: 'https://dramisinfo.com',
-      areaServed: ['Lanaudière', 'Laurentides', 'Montréal', 'Québec'],
+      worksFor: { '@type': 'Organization', name: 'DramisInfo' },
       address: { '@type': 'PostalAddress', addressLocality: "L'Assomption", addressRegion: 'QC', addressCountry: 'CA' },
     })} />
   </head>
