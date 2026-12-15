@@ -115,6 +115,26 @@ Avec le dossier, chaque agent commence sa tâche en lisant pourquoi elle existe,
 déjà décidé, et ce qui doit être vrai à la fin. Il ne devine plus le contexte d'affaires :
 il le lit.
 
+## Construire à reculons
+
+Dernièrement, j'ai changé une chose de plus, et elle a beaucoup simplifié le reste : je
+construis à reculons.
+
+Avant de spécifier quoi que ce soit, je fais dessiner l'écran. Des agents produisent des
+maquettes dans Penpot, un outil de design libre : ce que la personne voit, ce qu'elle
+fait, dans quel ordre, ce qu'elle obtient à la fin. C'est l'expérience souhaitée, décrite
+avant qu'une seule ligne de code n'existe.
+
+La spécification part ensuite de là. Pas des données, pas des services : de ce que
+quelqu'un doit pouvoir accomplir à l'écran. Et la règle qui en découle est simple : **rien
+ne se construit en dessous qui ne serve un cas précis au-dessus.** Pas de service « au cas
+où », pas de fonction générique pour un besoin imaginé.
+
+Un agent de codage adore généraliser. Laissé à lui-même, il prévoit dix usages pour un
+seul besoin réel, et chacun de ces dix usages devra être testé, relu, documenté et
+entretenu. Partir de l'écran coupe court : chaque morceau du système a une raison d'exister
+qu'on peut montrer du doigt. La complexité baisse, et le travail garde son cap.
+
 ## Un plan, un backlog, et un agent qui les garde d'accord
 
 Entre le dossier et le code, il y a le backlog : la liste de tout ce qui reste à faire. Je
@@ -369,6 +389,10 @@ quelle machine elle sert.
 La livraison n'entre que lorsque tous ses étages ont été acceptés. Si l'un d'eux ne
 passe pas, on le reprend, sans démolir ceux du dessous.
 
+Et c'est là que construire à reculons prend tout son sens. Les étages se **conçoivent**
+du haut vers le bas, à partir de l'écran dessiné. Ils se **construisent** du bas vers le
+haut. Chaque fondation existe parce qu'un écran, quelque part au-dessus, en a besoin.
+
 ## Un tableau de production
 
 Trente-cinq changements en une journée, c'est trente-cinq décisions. La limite n'était plus
@@ -417,15 +441,17 @@ suivent les règles qu'on leur donne. Ce qui a fait la différence entre août e
 aujourd'hui, ce n'est pas la machine. C'est tout ce qu'on écrit avant de la démarrer, et
 la façon dont on la tient ensuite.
 
-Si je recommençais demain, je garderais quatre choses :
+Si je recommençais demain, je garderais cinq choses :
 
 1. **Écrire le pourquoi avant le code**, à la main, avec une architecture détaillée et
    des recettes réutilisables, le mettre là où chaque agent le lit avant chaque tâche, et
    le faire évoluer au même rythme que le code.
-2. **Tenir le plan et le backlog d'accord**, avec quelqu'un, humain ou agent, dont c'est
+2. **Partir de l'écran**, et ne rien construire en dessous qui ne serve un cas précis
+   au-dessus.
+3. **Tenir le plan et le backlog d'accord**, avec quelqu'un, humain ou agent, dont c'est
    le seul travail.
-3. **Mettre les règles dans l'outil**, pas dans une consigne.
-4. **Garder les portes soi-même**, sur des preuves plutôt qu'en lisant chaque ligne : ce
+4. **Mettre les règles dans l'outil**, pas dans une consigne.
+5. **Garder les portes soi-même**, sur des preuves plutôt qu'en lisant chaque ligne : ce
    qui mérite d'exister, le plan de chaque chantier, et chaque changement accepté.
 
 Le reste, les agents le font très bien. Et quand quelqu'un vous parle d'un logiciel
