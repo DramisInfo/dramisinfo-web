@@ -1,0 +1,42 @@
+---
+import SectionHead from './SectionHead.astro';
+import { ui, type Lang } from '@/i18n/ui';
+import { getPosts, readingTime, formatDate } from '@/lib/blog';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui[lang].latest;
+const b = ui[lang].blog;
+const base = lang === 'fr' ? '/blogue/' : '/en/blog/';
+// Les trois plus récents : la page d'accueil donne envie de lire, l'index fait le reste.
+const posts = (await getPosts(lang)).slice(0, 3);
+---
+<section id="ecrits" class="border-b border-rule py-20 md:py-28">
+  <div class="page">
+    <SectionHead num={t.num} label={t.label} title={t.title} lead={t.lead} />
+
+    <div class="grid gap-x-10 md:grid-cols-[7rem_1fr]">
+      <div></div>
+      <div class="mt-12">
+        {posts.length === 0 ? (
+          <p class="font-mono text-[13px] text-ink-3">{t.empty}</p>
+        ) : (
+          <ol>
+            {posts.map((post) => (
+              <li data-reveal class="border-t border-rule last:border-b">
+                <a href={`${base}${post.id}/`} class="group block py-7">
+                  <p class="font-mono text-[11.5px] uppercase tracking-label text-ink-3 tnum">
+                    <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate, lang)}</time>
+                    <span class="mx-2 text-ink-4">·</span>{readingTime(post.body)} {b.readingTime}
+                  </p>
+                  <h3 class="mt-2 text-[21px] font-semibold leading-snug transition-colors group-hover:text-accent-deep">{post.data.title}</h3>
+                  <p class="mt-2 max-w-prose text-[15.5px] leading-relaxed text-ink-3">{post.data.description}</p>
+                </a>
+              </li>
+            ))}
+          </ol>
+        )}
+        <a href={base} class="btn-ghost mt-10">{t.all}</a>
+      </div>
+    </div>
+  </div>
+</section>

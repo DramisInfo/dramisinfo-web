@@ -7,35 +7,33 @@ Astro 5 · Tailwind 3 · TypeScript strict · hébergé sur **Netlify**, déploi
 
 ## À qui ce site s'adresse
 
-**Un seul lecteur : le propriétaire-exploitant d'une PME québécoise de 10 à 100 employés.**
+**Une vitrine d'expérience et un carnet de découvertes, pas une offre de services.**
 
-Il a entre 45 et 60 ans, il n'est pas technique, il s'est probablement déjà fait décevoir par un
-fournisseur de logiciel, et il arrive ici après avoir rencontré Frédéric ou s'être fait référer.
-Il est sur son téléphone ou sur un poste de travail dans un bureau de plancher.
+Depuis décembre 2026, DramisInfo ne vend rien. Le site présente le parcours de Frédéric et
+partage ce qu'il apprend en faisant construire du logiciel par des équipes d'agents d'IA : les
+méthodes, les échecs et les chiffres.
 
-Le seul travail de la page : lui faire penser *« il comprend mon problème, il est sérieux, et je
-peux l'appeler sans risque »*.
-
-Secteurs visés : fabrication, construction et métiers spécialisés, transport et distribution,
-services professionnels réglementés, résidences privées pour aînés, agroalimentaire.
-Territoire : Lanaudière et couronne nord de Montréal.
+Lecteur visé : **des pairs et des dirigeants** — gestionnaires TI, architectes, dirigeants
+curieux de ce que l'IA change à la livraison logicielle. Le ton reste accessible, mais on peut
+nommer les outils (agents, Jira, chaîne d'intégration) sans tout vulgariser.
 
 ### Ce que le site n'est plus
 
-Jusqu'en août 2026, ce site était un CV en ligne destiné aux **agences de placement** et aux
-grandes entreprises cherchant un architecte infonuagique en régie. Ce positionnement est
-**abandonné**. Ne le réintroduis pas : pas de « disponible pour mandats contractuels », pas de
-formulaire demandant un « type de mandat », pas de section taillée pour un recruteur.
+- Jusqu'en août 2026 : un CV pour agences de placement. Abandonné.
+- D'août à décembre 2026 : une offre de systèmes sur mesure pour les PME (irritants, démarche à
+  prix fixe, rencontre gratuite de 45 minutes, formulaire). **Abandonnée aussi.** Ne réintroduis
+  ni appel à l'action commercial, ni prix, ni formulaire, ni promesse de livraison. Le contact
+  se limite à LinkedIn et au courriel protégé.
 
 ### Règles de contenu
 
-- **Aucun jargon technique.** Bannis : zone d'atterrissage, IDP, GitOps, DevSecOps, zéro confiance,
-  AIOps, ARB, multi-région, remédiation, chemins dorés. Chacun de ces mots dit au lecteur
-  « tu n'es pas assez gros pour moi ».
-- **Nommer la douleur avant de parler de soi.** La section 01 décrit son quotidien, pas le parcours
-  de Frédéric. Le profil vient en 05, comme réassurance.
-- **Le « comment » se mentionne, ne se vend pas.** Les agents d'IA expliquent *pourquoi c'est
-  devenu possible*. Ils ne sont jamais l'argument de vente.
+- **Accessible, sans jargon gratuit.** Un terme technique est permis s'il sert le propos ; les
+  sigles de conférence (IDP, GitOps, DevSecOps, AIOps, ARB, chemins dorés) restent à éviter.
+- **Partager, pas vendre.** Les écrits racontent ce qui a été essayé, ce qui a marché, ce qui a
+  cassé, avec des chiffres vérifiables. Aucune formule de vente.
+- **Aucune propriété intellectuelle des projets.** On partage la méthode et les leçons, jamais le
+  produit : pas de noms de clients ou de projets, pas de domaine d'affaires, pas d'architecture
+  détaillée, pas de titres de billets. Une capture d'écran se floute avant publication.
 - **Ne nommer aucun employeur, ni actuel ni passé.** Frédéric est encore salarié à temps plein et
   les codes de conduite interdisent couramment d'utiliser l'affiliation à un employeur pour
   promouvoir une activité externe. Le parcours décrit donc le **type** d'organisation
@@ -132,23 +130,22 @@ src/
 ├── layouts/
 │   ├── BaseLayout.astro    ← <head>, SEO, JSON-LD, révélation au défilement
 │   ├── Page.astro          ← assemblage de la page d'accueil
-│   └── Thanks.astro        ← page de confirmation du formulaire
 ├── components/
 │   ├── SectionHead.astro   ← numéro + étiquette + titre + chapeau
-│   ├── Header · Hero · Problem · Build · Process · WhyNow · Profile · Contact · Footer
+│   ├── Header · Hero · Explore · Latest · WhyNow · Profile · Contact · Footer
 │   └── Logo · LanguageSwitcher
 └── pages/
     ├── index.astro         → /          (fr)
-    ├── merci/              → /merci/    (fr)
-    └── en/                 → /en/, /en/merci/
+    ├── blogue/             → /blogue/   (fr)
+    └── en/                 → /en/, /en/blog/
 ```
 
 **Le contenu ne vit jamais dans les composants.** Toute chaîne de caractères visible se trouve dans
 `src/i18n/ui.ts`, sous `fr` puis `en`. Les deux objets doivent garder exactement la même forme —
 ajouter une clé d'un côté sans l'autre casse la compilation TypeScript.
 
-Ordre des sections : Hero → 01 Irritants → 02 Ce que je construis → 03 La démarche →
-04 Pourquoi maintenant (fond sombre) → 05 Profil → 06 Contact.
+Ordre des sections : Hero → 01 Explorations → 02 Derniers écrits → 03 Ce qui a changé
+(fond sombre) → 04 Parcours → 05 Contact (LinkedIn et courriel).
 
 ---
 
@@ -159,21 +156,18 @@ visiteurs anglophones de `/` vers `/en/` en lisant `Accept-Language` au niveau d
 JavaScript.
 
 Pour ajouter une langue : ajouter la clé dans `languages` et l'objet correspondant dans `ui`,
-ajouter le code dans `astro.config.mjs`, créer `src/pages/<code>/index.astro` et
-`src/pages/<code>/merci/index.astro` qui délèguent aux layouts partagés.
+ajouter le code dans `astro.config.mjs`, créer `src/pages/<code>/index.astro` et les pages du
+blogue, qui délèguent aux layouts partagés.
 
 Le français est la langue de référence. L'anglais existe pour ne pas servir de page périmée ; il
 mérite une relecture par un locuteur natif avant toute campagne.
 
 ---
 
-## Formulaire de contact
+## Contact
 
-Netlify Forms, entièrement déclaratif : `data-netlify="true"` plus un honeypot `bot-field`.
-Aucune clé d'API, aucun service tiers. Le formulaire redirige vers `/merci/` (ou `/en/merci/`).
-
-Les soumissions arrivent dans le tableau de bord Netlify — **penser à y activer la notification par
-courriel**, sinon elles restent invisibles.
+Pas de formulaire depuis décembre 2026 : la section Contact donne LinkedIn et le courriel, rien
+d'autre. Ne pas réintroduire Netlify Forms ni de pages de remerciement.
 
 ## Coordonnées et moissonnage
 
@@ -188,23 +182,7 @@ Le site est public : tout ce qui y figure en clair sera moissonné.
 - **Le courriel n'apparaît jamais en clair dans le HTML** : il est reconstruit côté client depuis les
   attributs `data-eu` / `data-ed`. Ça arrête les moissonneurs simples, pas un navigateur sans
   interface — c'est un ralentisseur, pas un mur.
-- Le formulaire reste le canal principal. Honeypot `bot-field` toujours actif.
-
-### reCAPTCHA
-
-Netlify le supporte **nativement** : ce n'est pas une option du tableau de bord mais deux attributs
-de balisage — `data-netlify-recaptcha="true"` sur le `<form>` et un `<div data-netlify-recaptcha="true">`
-à l'endroit du widget. Netlify injecte le script au déploiement et valide la réponse côté serveur.
-Ses propres clés servent par défaut ; pour en fournir d'autres, définir `SITE_RECAPTCHA_KEY` et
-`SITE_RECAPTCHA_SECRET`.
-
-Une bascule `RECAPTCHA` en haut de `Contact.astro` l'active ou le désactive. **Elle est à `false`.**
-
-Raison : à ce stade, une soumission perdue coûte infiniment plus cher qu'un pourriel à supprimer.
-Chaque formulaire rempli peut valoir un mandat de plusieurs milliers de dollars ; le honeypot
-arrête déjà les robots simples. On active reCAPTCHA le jour où le pourriel devient réellement
-gênant — pas avant. Note : le widget ne s'affiche pas en développement local, seulement une fois
-déployé sur Netlify.
+- LinkedIn est le canal principal.
 
 ---
 
@@ -258,5 +236,5 @@ npm run og        # régénère l'image de partage social (1200×630)
 - `npm run lint` et `npm run build` passent.
 - Aucun défilement horizontal à 375 px de large.
 - Les chiffres avancés sont exacts et vérifiables.
-- Aucun mot de la liste de jargon interdite n'est réapparu.
+- Aucune formule de vente, aucun sigle de conférence, aucune propriété intellectuelle des projets.
 - L'employeur actuel n'est pas nommé.

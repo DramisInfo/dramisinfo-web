@@ -1,0 +1,242 @@
+---
+title: "Ça marche : 135 changements par semaine, et je garde les portes"
+description: "Deux mois, trois projets, 1 129 changements écrits par des agents et acceptés un par un. Après un échec en août, voici la façon de travailler qui tient : un dossier écrit avant le code, un backlog tenu à jour, une équipe d'agents, et des portes que je garde moi-même."
+pubDate: 2026-12-15
+lang: fr
+draft: true
+tags:
+  - Agents
+  - Jugement
+  - Livraison logicielle
+---
+
+En août, j'ai raconté un échec : une plateforme bâtie en seize jours par des agents,
+[verte d'un bout à l'autre, et inutilisable](/blogue/tout-etait-vert/). Les agents avaient
+fidèlement construit ce qu'on leur demandait. Personne n'avait vérifié que ça valait la
+peine d'exister.
+
+J'en ai tiré quelques règles simples, et j'ai recommencé. Ce texte-ci raconte la suite.
+Elle est bonne.
+
+Le 17 octobre, j'ai ouvert trois projets : une plateforme logicielle, l'infrastructure qui
+la fait tourner, et le dossier qui explique à quoi elle sert. Deux mois plus tard, des
+agents y ont proposé 1 129 changements. Aucun n'a été intégré sans que je l'accepte
+moi-même.
+
+<figure>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<svg viewBox="0 0 700 304" role="img" aria-labelledby="t-inv2 d-inv2" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
+<title id="t-inv2">Inventaire du 17 octobre au 15 décembre 2026</title>
+<desc id="d-inv2">Soixante jours, trois projets, dix rôles d'agents, 1 129 changements proposés par des agents, trente-cinq en une seule journée. Aucun n'a été accepté par quelqu'un d'autre que moi.</desc>
+<text x="30" y="30" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">INVENTAIRE</text>
+<text x="670" y="30" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#9a9a9a">17 OCTOBRE – 15 DÉCEMBRE 2026</text>
+<line x1="30" y1="44" x2="670" y2="44" stroke="#101010" stroke-width="1.5"/>
+<text x="30" y="74" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Jours</text><text x="670" y="74" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">60</text><line x1="30" y1="84" x2="670" y2="84" stroke="#efefef" stroke-width="1"/><text x="30" y="103" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Projets</text><text x="670" y="103" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">3</text><line x1="30" y1="113" x2="670" y2="113" stroke="#efefef" stroke-width="1"/><text x="30" y="132" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Rôles d'agents</text><text x="670" y="132" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">10</text><line x1="30" y1="142" x2="670" y2="142" stroke="#efefef" stroke-width="1"/><text x="30" y="161" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Changements proposés par des agents</text><text x="670" y="161" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">1 129</text><line x1="30" y1="171" x2="670" y2="171" stroke="#efefef" stroke-width="1"/><text x="30" y="190" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Record en une journée, sur un seul projet</text><text x="670" y="190" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">35</text><line x1="30" y1="200" x2="670" y2="200" stroke="#efefef" stroke-width="1"/><text x="30" y="219" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Changements écrits par moi</text><text x="670" y="219" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">0</text><line x1="30" y1="229" x2="670" y2="229" stroke="#efefef" stroke-width="1"/>
+<line x1="30" y1="250" x2="670" y2="250" stroke="#101010" stroke-width="1.5"/>
+<text x="30" y="278" font-family="ui-monospace,monospace" font-size="13" fill="#0b6a63">Changements acceptés par quelqu'un d'autre que moi</text>
+<text x="670" y="282" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="30" fill="#0b6a63">0</text>
+</svg>
+</div>
+</figure>
+
+Et le rythme ne s'essouffle pas. Sur les quatre dernières semaines, pour la plateforme et
+son infrastructure : **135 changements acceptés par semaine**, **29 minutes** de délai
+médian entre le moment où un changement m'est proposé et celui où je l'accepte, et
+seulement **1,8 %** d'échecs aux vérifications automatiques une fois les changements
+réunis. Autrement dit, presque tout ce qui passe la porte fonctionne du premier coup.
+
+La plateforme n'est pas encore entre les mains de clients. Ces chiffres mesurent la route
+qui y mène, et cette route est solide.
+
+Voici ce qui a changé depuis août. Ça commence bien avant le code.
+
+## Avant la première ligne de code
+
+En août, le plan venait d'un agent. Il m'avait posé des questions, toutes sur le *comment*,
+et en avait tiré un backlog impeccable qui décrivait la mauvaise chose.
+
+Cette fois, j'ai fait l'inverse. Avant d'écrire la moindre ligne de code, j'ai écrit le
+dossier. D'abord dans un simple dossier partagé, puis, le 17 octobre, je l'ai déménagé à
+côté du code : trois cents fichiers d'un coup.
+
+Ce dossier répond aux questions qu'un agent ne se pose jamais tout seul. Pour qui on
+construit. Quel problème disparaît. Ce que la plateforme doit faire, et surtout ce qu'elle
+ne fera pas. Quelles règles elle doit respecter. Dans quel ordre on avance, et ce qui
+bloque quoi.
+
+Chaque choix important y est écrit sous forme de décision, avec sa raison : pourquoi
+cette option, et pourquoi pas les autres. Il y en a quatre-vingt-onze aujourd'hui. Chaque
+question encore ouverte, chaque risque, chaque hypothèse qu'on n'a pas encore vérifiée y a
+aussi sa ligne.
+
+La première ligne de code est arrivée six jours plus tard. Et le dossier n'a jamais
+arrêté d'avancer devant elle.
+
+<figure>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<svg viewBox="0 0 700 265" role="img" aria-labelledby="t-dos d-dos" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
+<title id="t-dos">Le dossier de proposition, au 15 décembre 2026</title>
+<desc id="d-dos">Deux cent trente-deux pages, quatre-vingt-onze décisions écrites avec leur raison, cent soixante-deux questions, risques et hypothèses suivis, dix jalons, trois mille trois cent trente-six billets dans le backlog. Six jours entre l'arrivée du dossier dans les dépôts et la première ligne de code.</desc>
+<text x="30" y="30" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">LE DOSSIER</text>
+<text x="670" y="30" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#9a9a9a">AU 15 DÉCEMBRE 2026</text>
+<line x1="30" y1="44" x2="670" y2="44" stroke="#101010" stroke-width="1.5"/>
+<text x="30" y="74" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Pages de documentation</text><text x="670" y="74" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">232</text><line x1="30" y1="84" x2="670" y2="84" stroke="#efefef" stroke-width="1"/><text x="30" y="103" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Décisions écrites, chacune avec sa raison</text><text x="670" y="103" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">91</text><line x1="30" y1="113" x2="670" y2="113" stroke="#efefef" stroke-width="1"/><text x="30" y="132" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Questions, risques et hypothèses suivis</text><text x="670" y="132" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">162</text><line x1="30" y1="142" x2="670" y2="142" stroke="#efefef" stroke-width="1"/><text x="30" y="161" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Jalons de la feuille de route</text><text x="670" y="161" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">10</text><line x1="30" y1="171" x2="670" y2="171" stroke="#efefef" stroke-width="1"/><text x="30" y="190" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Billets dans le backlog</text><text x="670" y="190" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="17" fill="#101010" style="font-variant-numeric:tabular-nums">3 336</text><line x1="30" y1="200" x2="670" y2="200" stroke="#efefef" stroke-width="1"/>
+<line x1="30" y1="211" x2="670" y2="211" stroke="#101010" stroke-width="1.5"/>
+<text x="30" y="239" font-family="ui-monospace,monospace" font-size="13" fill="#0b6a63">Jours entre l'arrivée du dossier et la première ligne de code</text>
+<text x="670" y="243" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="30" fill="#0b6a63">6</text>
+</svg>
+</div>
+<figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Le dossier n'a pas arrêté de grandir quand le code a commencé. Il avance devant lui.</figcaption>
+</figure>
+
+Pourquoi est-ce que ça change tout ? Parce qu'un agent, c'est un employé brillant qui
+arrive chaque matin sans aucun souvenir de la veille. Il ne connaît pas vos clients. Il ne
+sait pas pourquoi vous avez écarté telle solution le mois dernier. Si vous ne lui donnez
+pas ce contexte, il invente le sien, avec beaucoup d'application, et il construit très
+bien la mauvaise chose. C'est exactement ce qui m'est arrivé en août.
+
+Avec le dossier, chaque agent commence sa tâche en lisant pourquoi elle existe, ce qu'on a
+déjà décidé, et ce qui doit être vrai à la fin. Il ne devine plus le contexte d'affaires :
+il le lit.
+
+## Un plan, un backlog, et un agent qui les garde d'accord
+
+Entre le dossier et le code, il y a le backlog : la liste de tout ce qui reste à faire. Je
+le tiens dans Jira, un outil de gestion de tâches comme il en existe des dizaines. Il
+compte aujourd'hui 3 336 billets. Chaque changement de code porte le numéro de son billet,
+et chaque billet renvoie à la partie du dossier qui le justifie. De n'importe quelle ligne
+de code, on remonte jusqu'à la décision qui l'a fait naître.
+
+Le problème d'un plan et d'un backlog, c'est qu'ils divergent. Le plan évolue, le backlog
+prend du retard, et un matin on construit quelque chose que le plan a abandonné la
+semaine d'avant.
+
+Alors un agent s'occupe seulement de ça. Il ne code pas, et il ne décide rien à ma place.
+Avant qu'un chantier commence, il lit la feuille de route et tout ce qu'elle cite. Il
+vérifie que tout ce qui le bloque est réellement terminé. Il regarde ce qui existe déjà
+dans le code. Puis il me propose un découpage en tâches, chacune avec un critère de fin
+vérifiable tiré du dossier, et la liste de ce qui manque encore à la documentation pour
+commencer.
+
+C'est le rôle du planificateur dans une usine : il ne lance pas un bon de travail sur le
+plancher tant que les plans ne sont pas à jour et que le matériel n'est pas arrivé. Il
+fait aussi le point quand je le demande : ce qui est terminé, ce qui peut commencer, ce
+qui est bloqué, et les trois prochaines actions les plus utiles.
+
+C'est, je crois, la pièce la plus sous-estimée de tout le dispositif. Les agents qui
+codent vont vite. Celui qui s'assure qu'ils codent la bonne chose, dans le bon ordre, est
+celui qui rend cette vitesse utile.
+
+## Une équipe, pas un agent
+
+En août, un seul agent faisait tout : il écrivait le code, puis les tests qui vérifiaient
+ce code. C'est comme demander à un employé de corriger son propre examen. Il a toujours une
+bonne note.
+
+Cette fois, le travail de construction est découpé en dix rôles. Un agent prépare le plan
+détaillé de la tâche. Un autre écrit les tests **avant** que le code existe, et sans
+jamais le voir : il sait seulement ce qui doit être vrai à la fin. D'autres construisent,
+chacun dans son coin du chantier. Un autre relit. Un dernier vérifie qu'un client ne peut
+jamais voir les données d'un autre, et il n'a que ce travail-là.
+
+Au-dessus d'eux, un agent coordonnateur distribue les tâches prêtes, suit leur
+avancement, et me transmet leurs questions. Je ne parle pas à dix agents : je parle à
+lui.
+
+Rien de tout ça n'est nouveau. C'est la séparation des tâches de n'importe quel atelier qui
+fonctionne : celui qui fabrique la pièce n'est pas celui qui la contrôle. Ce qui est
+nouveau, c'est qu'une entreprise d'une personne peut maintenant se l'offrir.
+
+## Les garde-fous sont dans l'outil
+
+Une consigne écrite, un agent la respecte presque toujours. Mais « presque toujours », sur
+mille changements, ça fait des surprises. J'ai donc mis les règles importantes là où elles
+ne se discutent pas.
+
+Un agent ne peut pas modifier la chaîne qui vérifie son propre travail. Il ne peut rien
+mettre en service. Il n'a accès ni aux vraies données ni aux clés. Ce n'est pas qu'il ne
+doit pas : c'est qu'il ne peut pas. Et quand l'outil lui dit non, il s'arrête et me le
+signale.
+
+Vous faites déjà ça. Vous ne dites pas au nouvel employé de ne pas ouvrir le coffre-fort :
+vous ne lui donnez pas la combinaison.
+
+## Je garde les portes
+
+Il reste trois moments où rien ne passe sans moi.
+
+<figure>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<svg viewBox="0 0 700 430" role="img" aria-labelledby="t-portes d-portes" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
+<title id="t-portes">Le chemin d'un changement, et les deux portes que je garde</title>
+<desc id="d-portes">Huit étapes. Le plan, les tests, la construction, la revue et la vérification automatique sont faits par des agents. Décider quoi et pourquoi, approuver le plan et accepter le changement final sont faits par moi.</desc>
+<text x="30" y="26" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">LE CHEMIN D'UN CHANGEMENT</text>
+<text x="670" y="26" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">QUI</text>
+<rect x="30" y="40" width="640" height="38" fill="none" stroke="#0b6a63" stroke-width="1.5"/><text x="48" y="64" font-family="ui-monospace,monospace" font-size="12" fill="#0b6a63">01</text><text x="80" y="64" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#101010">Décider quoi, et pourquoi : le dossier</text><text x="652" y="64" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" letter-spacing="1.2" fill="#0b6a63">MOI</text>
+<rect x="30" y="86" width="640" height="38" fill="#f4f2ed" stroke="#e6e6e6"/><text x="48" y="110" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">02</text><text x="80" y="110" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="15" fill="#101010">Préparer le chantier : bloqueurs, découpage, critères de fin</text><text x="652" y="110" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">agents</text>
+<rect x="30" y="132" width="640" height="38" fill="none" stroke="#0b6a63" stroke-width="1.5"/><text x="48" y="156" font-family="ui-monospace,monospace" font-size="12" fill="#0b6a63">03</text><text x="80" y="156" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#101010">Approuver le plan</text><text x="652" y="156" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" letter-spacing="1.2" fill="#0b6a63">MOI</text>
+<rect x="30" y="178" width="640" height="38" fill="#f4f2ed" stroke="#e6e6e6"/><text x="48" y="202" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">04</text><text x="80" y="202" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="15" fill="#101010">Écrire les tests, avant le code et sans le voir</text><text x="652" y="202" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">agent</text>
+<rect x="30" y="224" width="640" height="38" fill="#f4f2ed" stroke="#e6e6e6"/><text x="48" y="248" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">05</text><text x="80" y="248" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="15" fill="#101010">Construire</text><text x="652" y="248" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">agents</text>
+<rect x="30" y="270" width="640" height="38" fill="#f4f2ed" stroke="#e6e6e6"/><text x="48" y="294" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">06</text><text x="80" y="294" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="15" fill="#101010">Relire</text><text x="652" y="294" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">agent</text>
+<rect x="30" y="316" width="640" height="38" fill="#f4f2ed" stroke="#e6e6e6"/><text x="48" y="340" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">07</text><text x="80" y="340" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="15" fill="#101010">Vérifier automatiquement, à chaque changement</text><text x="652" y="340" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">machine</text>
+<rect x="30" y="362" width="640" height="38" fill="none" stroke="#0b6a63" stroke-width="1.5"/><text x="48" y="386" font-family="ui-monospace,monospace" font-size="12" fill="#0b6a63">08</text><text x="80" y="386" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#101010">Accepter le changement</text><text x="652" y="386" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" letter-spacing="1.2" fill="#0b6a63">MOI</text>
+</svg>
+</div>
+<figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Cinq étapes se font sans moi. Les trois autres, jamais.</figcaption>
+</figure>
+
+**Avant**, je décide de ce qui mérite d'être construit, et pourquoi : c'est le dossier.
+**Au milieu**, les agents me présentent le chantier préparé et le plan détaillé : ce
+qu'ils ont compris du besoin, comment ils découpent le travail, ce qui devra être vrai à
+la fin. Je l'approuve, je le corrige, ou je le refuse. C'est ici que se règle la question
+qui m'avait coûté seize jours en août : *est-ce que ça doit exister ?*
+
+**À la fin**, un agent ne peut pas accepter son propre travail. Il prépare le changement,
+le fait vérifier, le fait relire, puis il attend. C'est moi qui l'accepte.
+
+Pour que cette dernière porte reste une vraie porte et pas un tampon, chaque changement
+doit rester lisible. Un gros chantier arrive donc en étages, chacun assez petit pour être
+relu d'un trait.
+
+## Un tableau de production
+
+Trente-cinq changements en une journée, c'est trente-cinq décisions. La limite n'était plus
+la vitesse des agents : c'était ce qu'une personne peut regarder sérieusement, entre un
+emploi à temps plein et cinq enfants.
+
+Alors j'ai fait ce que fait n'importe quel directeur d'usine : un tableau de production.
+Il tourne en permanence sur une télévision dans mon bureau.
+
+<figure>
+<img src="/images/blog/tableau-de-production.webp" alt="Le tableau de production : au centre, l'agent qui coordonne ; à droite, les agents au travail sur leurs tâches et les deux machines qui les font tourner ; à gauche, les indicateurs de livraison — 135 changements acceptés par semaine, 29 minutes de délai médian, 1,8 % d'échecs." width="1600" height="900" loading="lazy">
+<figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Le tableau tel qu'il tourne dans mon bureau. Le détail des tâches est flouté : il appartient au projet.</figcaption>
+</figure>
+
+Au centre, l'agent coordonnateur. Autour de lui, chaque agent affiche ce qu'il fait : il
+travaille, il attend une réponse, ou il a terminé, avec l'avancement de sa tâche. À droite,
+les deux machines qui les font tourner. À gauche, les indicateurs de livraison. D'un coup
+d'œil, je sais où je suis attendu.
+
+Je ne lis pas le code ligne par ligne. Je regarde ce qu'aucun instrument ne regarde à ma
+place : est-ce que ce changement sert le besoin qu'on s'était fixé ?
+
+## Ce que je retiens
+
+Les agents ne sont pas la partie difficile. Ils écrivent du bon code, vite, et ils
+suivent les règles qu'on leur donne. Ce qui a fait la différence entre août et
+aujourd'hui, ce n'est pas la machine. C'est tout ce qu'on écrit avant de la démarrer, et
+la façon dont on la tient ensuite.
+
+Si je recommençais demain, je garderais quatre choses :
+
+1. **Écrire le pourquoi avant le code**, à la main, et le mettre là où chaque agent le lit
+   avant chaque tâche.
+2. **Tenir le plan et le backlog d'accord**, avec quelqu'un, humain ou agent, dont c'est
+   le seul travail.
+3. **Mettre les règles dans l'outil**, pas dans une consigne.
+4. **Garder les portes soi-même** : ce qui mérite d'exister, le plan de chaque chantier, et
+   chaque changement accepté.
+
+Le reste, les agents le font très bien. Et quand quelqu'un vous parle d'un logiciel
+« construit par l'intelligence artificielle », les deux bonnes questions sont toujours les
+mêmes : **qu'est-ce qui a été écrit avant le code ?** Et **qui tient les portes ?**

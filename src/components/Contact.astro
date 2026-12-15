@@ -1,99 +1,32 @@
 ---
 import SectionHead from './SectionHead.astro';
 import { ui, coords, type Lang } from '@/i18n/ui';
-
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = ui[lang].contact;
-const thanks = lang === 'fr' ? '/merci/' : '/en/merci/';
-
-// reCAPTCHA natif de Netlify. Mettre à true pour l'activer : Netlify injecte
-// le widget au déploiement et valide la réponse côté serveur — rien d'autre
-// à faire, aucun compte Google requis. Le widget ne s'affiche pas en local.
-// Laissé à false : à faible volume, le honeypot suffit et chaque friction
-// coûte plus cher qu'un pourriel à supprimer. Voir CLAUDE.md.
-const RECAPTCHA = false;
 ---
-<section id="contact" class="bg-paper-2 py-20 md:py-28">
+<section id="contact" class="border-b border-rule py-20 md:py-28">
   <div class="page">
     <SectionHead num={t.num} label={t.label} title={t.title} lead={t.lead} />
 
-    <div class="mt-14 grid gap-x-10 md:grid-cols-[7rem_1fr]">
+    <div class="grid gap-x-10 md:grid-cols-[7rem_1fr]">
       <div></div>
-
-      <div class="grid gap-12 lg:grid-cols-[1fr_16rem] lg:gap-16">
-        <form
-          data-reveal
-          name="contact"
-          method="POST"
-          action={thanks}
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-          data-netlify-recaptcha={RECAPTCHA ? 'true' : undefined}
-          class="space-y-5"
-        >
-          <input type="hidden" name="form-name" value="contact" />
-          <p class="hidden" aria-hidden="true">
-            <label>{lang === 'fr' ? 'Ne remplissez pas ce champ' : 'Do not fill this in'}
-              <input name="bot-field" tabindex="-1" autocomplete="off" />
-            </label>
-          </p>
-
-          <div class="grid gap-5 sm:grid-cols-2">
-            <div>
-              <label class="field-label" for="name">{t.name} <span class="text-accent-deep">*</span></label>
-              <input class="field" id="name" name="name" type="text" required autocomplete="name" placeholder={t.namePh} />
-            </div>
-            <div>
-              <label class="field-label" for="email">{t.email} <span class="text-accent-deep">*</span></label>
-              <input class="field" id="email" name="email" type="email" required autocomplete="email" placeholder={t.emailPh} />
-            </div>
-          </div>
-
-          <div class="grid gap-5 sm:grid-cols-2">
-            <div>
-              <label class="field-label" for="company">{t.company}</label>
-              <input class="field" id="company" name="company" type="text" autocomplete="organization" placeholder={t.companyPh} />
-            </div>
-            <div>
-              <label class="field-label" for="phone">{t.phone}</label>
-              <input class="field" id="phone" name="phone" type="tel" autocomplete="tel" placeholder={t.phonePh} />
-            </div>
-          </div>
-
-          <div>
-            <label class="field-label" for="sector">{t.sector}</label>
-            <select class="field appearance-none" id="sector" name="sector">
-              <option value="" selected>{t.sectorPh}</option>
-              {t.sectorOpts.map((o) => <option value={o}>{o}</option>)}
-            </select>
-          </div>
-
-          <div>
-            <label class="field-label" for="message">{t.message} <span class="text-accent-deep">*</span></label>
-            <textarea class="field resize-none" id="message" name="message" rows="5" required placeholder={t.messagePh}></textarea>
-          </div>
-
-          {RECAPTCHA && <div data-netlify-recaptcha="true"></div>}
-
-          <button type="submit" class="btn-primary w-full sm:w-auto">{t.submit}</button>
-        </form>
-
-        <aside data-reveal class="border-t border-rule pt-6 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
-          <h3 class="label">{t.direct}</h3>
-          <ul class="mt-4 space-y-3 font-mono text-[13.5px]">
-            {coords.phone && (
-              <li>
-                <a href={coords.phoneHref} class="text-ink transition-colors hover:text-accent-deep">{coords.phone}</a>
-              </li>
-            )}
-            <li>
-              <a data-eu={coords.emailUser} data-ed={coords.emailDomain} class="text-ink transition-colors hover:text-accent-deep"></a>
-            </li>
-            <li class="text-ink-3">{coords.city}</li>
-          </ul>
-        </aside>
-      </div>
+      <dl data-reveal class="mt-12 grid max-w-prose gap-px border border-rule bg-rule sm:grid-cols-2">
+        <div class="bg-paper px-5 py-6">
+          <dt class="label">{t.linkedin}</dt>
+          <dd class="mt-3">
+            <a href={coords.linkedin} rel="noopener" class="font-display text-[17px] font-semibold text-ink underline decoration-accent/40 underline-offset-4 hover:text-accent-deep">Frédéric Morais-Simard</a>
+            <p class="mt-2 text-[14px] text-ink-3">{t.linkedinNote}</p>
+          </dd>
+        </div>
+        <div class="bg-paper px-5 py-6">
+          <dt class="label">{t.email}</dt>
+          <dd class="mt-3">
+            <!-- Reconstruit côté client (pied de page) : jamais en clair dans le HTML. -->
+            <a data-eu={coords.emailUser} data-ed={coords.emailDomain} class="font-display text-[17px] font-semibold text-ink underline decoration-accent/40 underline-offset-4 hover:text-accent-deep"></a>
+          </dd>
+        </div>
+      </dl>
     </div>
   </div>
 </section>
