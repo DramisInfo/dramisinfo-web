@@ -272,9 +272,61 @@ qui m'avait coûté seize jours en août : *est-ce que ça doit exister ?*
 **À la fin**, un agent ne peut pas accepter son propre travail. Il prépare le changement,
 le fait vérifier, le fait relire, puis il attend. C'est moi qui l'accepte.
 
-Pour que cette dernière porte reste une vraie porte et pas un tampon, chaque changement
-doit rester lisible. Un gros chantier arrive donc en étages, chacun assez petit pour être
-relu d'un trait.
+Soyons honnêtes : je ne lis pas chaque ligne. Sur la seule plateforme, les agents ont
+ajouté plus de 850 000 lignes en deux mois. Personne ne relit ça, et faire semblant
+transformerait la porte en tampon. Alors j'ai changé ce qu'on me présente.
+
+Un agent ne me demande pas de croire que ça marche : il doit le **prouver**. Chaque
+critère d'acceptation écrit dans le plan doit être couvert par un test qui passe, et la
+demande montre ses preuves : les tests ajoutés, les sorties des vérifications, des
+captures d'écran. Le relevé de ce que les relecteurs ont trouvé y est transcrit tel quel,
+et un programme vérifie qu'il n'a pas été retouché.
+
+Et la description parle de **valeur**, pas de technique. Elle commence par le pourquoi,
+écrit pour quelqu'un qui n'est pas développeur : quel problème disparaît, pour qui, ce que
+ça apporte. Puis elle me dit où regarder : les quelques endroits qui méritent mes yeux, et
+les zones sensibles touchées, celles-là lues ligne à ligne.
+
+<figure>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<svg viewBox="0 0 700 388" role="img" aria-labelledby="t-pr d-pr" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
+<title id="t-pr">Ce que je lis dans une demande de changement</title>
+<desc id="d-pr">Une demande de changement commence par le pourquoi, écrit pour une personne qui n'est pas développeuse, puis ce qu'il faut regarder, puis les preuves. Elle ne peut m'être présentée que lorsque quatre cases sont cochées : critères d'acceptation couverts par des tests qui passent, contrôles bloquants au vert, remarques des relecteurs résolues, documentation à jour. Derrière, dix-huit chaînes de vérification et cinquante-deux contrôles automatiques.</desc>
+<text x="30" y="28" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">CE QUE JE LIS DANS UNE DEMANDE</text><text x="670" y="28" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">AU LIEU DU CODE</text>
+<line x1="30" y1="40" x2="670" y2="40" stroke="#101010" stroke-width="1.5"/>
+<text x="30" y="66" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.2" fill="#0b6a63">POURQUOI</text>
+<text x="150" y="66" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">Le problème, pour qui, et ce que le changement apporte.</text>
+<text x="150" y="84" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#6e6e6e">Écrit pour quelqu'un qui n'est pas développeur.</text>
+<line x1="30" y1="96" x2="670" y2="96" stroke="#efefef" stroke-width="1"/>
+<text x="30" y="122" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.2" fill="#0b6a63">À REGARDER</text>
+<text x="150" y="122" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">Où mettre mon attention en premier, et pourquoi.</text>
+<text x="150" y="140" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#6e6e6e">Les zones sensibles touchées, à lire ligne à ligne.</text>
+<line x1="30" y1="152" x2="670" y2="152" stroke="#efefef" stroke-width="1"/>
+<text x="30" y="178" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.2" fill="#0b6a63">PREUVES</text>
+<text x="150" y="178" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">Les tests ajoutés, les sorties des vérifications, des captures.</text>
+<text x="150" y="196" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#6e6e6e">Le relevé des relecteurs, vérifié par un programme.</text>
+<line x1="30" y1="208" x2="670" y2="208" stroke="#efefef" stroke-width="1"/>
+<text x="30" y="234" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.2" fill="#0b6a63">TERMINÉ</text>
+<rect x="150" y="223" width="13" height="13" fill="#0b6a63"/><path d="M153 230 L156 233 L161 226" fill="none" stroke="#fbfaf7" stroke-width="1.8"/><text x="174" y="234" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">Les critères d'acceptation sont couverts par des tests qui passent</text>
+<rect x="150" y="247" width="13" height="13" fill="#0b6a63"/><path d="M153 254 L156 257 L161 250" fill="none" stroke="#fbfaf7" stroke-width="1.8"/><text x="174" y="258" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">Les contrôles bloquants sont au vert</text>
+<rect x="150" y="271" width="13" height="13" fill="#0b6a63"/><path d="M153 278 L156 281 L161 274" fill="none" stroke="#fbfaf7" stroke-width="1.8"/><text x="174" y="282" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">Les remarques des relecteurs sont résolues, ou refusées avec une raison</text>
+<rect x="150" y="295" width="13" height="13" fill="#0b6a63"/><path d="M153 302 L156 305 L161 298" fill="none" stroke="#fbfaf7" stroke-width="1.8"/><text x="174" y="306" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">La documentation touchée est à jour</text>
+<line x1="30" y1="330" x2="670" y2="330" stroke="#101010" stroke-width="1.5"/>
+<text x="30" y="364" font-family="ui-monospace,monospace" font-size="12.5" fill="#0b6a63">Derrière chaque demande : chaînes de vérification · contrôles automatiques</text>
+<text x="670" y="366" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="24" fill="#0b6a63" style="font-variant-numeric:tabular-nums">18 · 52</text>
+</svg>
+</div>
+<figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Sans ses quatre cases cochées, une demande reste en brouillon : elle ne m'est même pas présentée.</figcaption>
+</figure>
+
+Derrière, la qualité ne dépend pas de mon attention. Dix-huit chaînes de vérification,
+cinquante-deux contrôles, tournent sur chaque demande : compilation, tests, sécurité,
+contrats entre les composants, règles d'architecture, infrastructure. Un seul en échec, et
+la demande ne peut pas m'être présentée. Le code, ce sont les machines qui le vérifient. Moi,
+je juge si ce qu'il fait valait la peine d'être fait.
+
+Et pour que la porte reste praticable, chaque demande est plafonnée en taille. Un gros
+chantier arrive en étages, chacun assez petit pour qu'on puisse en juger d'un trait.
 
 ## Un tableau de production
 
@@ -313,8 +365,8 @@ Si je recommençais demain, je garderais quatre choses :
 2. **Tenir le plan et le backlog d'accord**, avec quelqu'un, humain ou agent, dont c'est
    le seul travail.
 3. **Mettre les règles dans l'outil**, pas dans une consigne.
-4. **Garder les portes soi-même** : ce qui mérite d'exister, le plan de chaque chantier, et
-   chaque changement accepté.
+4. **Garder les portes soi-même**, sur des preuves plutôt qu'en lisant chaque ligne : ce
+   qui mérite d'exister, le plan de chaque chantier, et chaque changement accepté.
 
 Le reste, les agents le font très bien. Et quand quelqu'un vous parle d'un logiciel
 « construit par l'intelligence artificielle », les deux bonnes questions sont toujours les
