@@ -335,15 +335,14 @@ chantier arrive en étages, chacun assez petit pour qu'on puisse en juger d'un t
 ## Un tableau de production
 
 Trente-cinq changements en une journée, c'est trente-cinq décisions. La limite n'était plus
-la vitesse des agents : c'était ce qu'une personne peut regarder sérieusement, entre un
-emploi à temps plein et cinq enfants.
+la vitesse des agents : c'était ce qu'une personne peut regarder sérieusement.
 
 Alors j'ai fait ce que fait n'importe quel directeur d'usine : un tableau de production.
-Il tourne en permanence sur une télévision dans mon bureau.
+Il tourne en permanence, à portée de regard.
 
 <figure>
 <img src="/images/blog/tableau-de-production.webp" alt="Le tableau de production : au centre, l'agent qui coordonne ; à droite, les agents au travail sur leurs tâches et les deux machines qui les font tourner ; à gauche, les indicateurs de livraison — 135 changements acceptés par semaine, 29 minutes de délai médian, 1,8 % d'échecs." width="1600" height="900" loading="lazy">
-<figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Le tableau tel qu'il tourne dans mon bureau. Le détail des tâches est flouté : il appartient au projet.</figcaption>
+<figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Le tableau tel qu'il tourne. Le détail des tâches est flouté : il appartient au projet.</figcaption>
 </figure>
 
 Au centre, l'agent coordonnateur. Autour de lui, chaque agent affiche ce qu'il fait : il
