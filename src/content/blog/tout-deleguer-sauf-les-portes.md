@@ -155,6 +155,67 @@ Au-dessus d'eux, un agent coordonnateur distribue les tâches prêtes, suit leur
 avancement, et me transmet leurs questions. Je ne parle pas à dix agents : je parle à
 lui.
 
+Le déroulement lui-même est une recette, écrite une fois et suivie à chaque tâche. Elle
+dit qui passe après qui, ce que chacun reçoit à lire, et à quels moments tout le monde
+s'arrête pour m'attendre.
+
+<figure>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<svg viewBox="0 0 700 518" role="img" aria-labelledby="t-recette d-recette" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
+<title id="t-recette">La recette d'une tâche</title>
+<desc id="d-recette">Un coordonnateur distribue les tâches. Pour chacune : l'architecte écrit le plan, j'approuve le plan, le testeur écrit les tests avant le code, un constructeur écrit le code, deux relecteurs en session neuve relisent, avec au plus deux tours de corrections avant que la question me revienne, puis les vérifications automatiques, la file d'attente limitée à huit changements, et enfin j'accepte le changement.</desc>
+<text x="30" y="28" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">LA RECETTE D'UNE TÂCHE</text><text x="670" y="28" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">CE QUE ÇA GARANTIT</text>
+<line x1="30" y1="40" x2="670" y2="40" stroke="#101010" stroke-width="1.5"/>
+<rect x="30" y="54" width="640" height="34" fill="none" stroke="#9a9a9a" stroke-dasharray="4 3"/><text x="46" y="76" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="14" fill="#101010">Coordonnateur</text><text x="160" y="76" font-family="ui-monospace,monospace" font-size="12" fill="#6e6e6e">distribue les tâches prêtes, suit l'avancement, me transmet les questions</text>
+<rect x="70" y="108" width="260" height="36" fill="#f4f2ed" stroke="#e6e6e6"/>
+<text x="84" y="131" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">01</text><text x="112" y="131" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="14" fill="#101010">Architecte · le plan</text>
+<text x="355" y="124" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">Lit le dossier et la tâche.</text>
+<text x="355" y="139" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">N'écrit ni test ni code.</text>
+<line x1="200" y1="144" x2="200" y2="154" stroke="#101010" stroke-width="1"/><path d="M196 151 L200 157 L204 151" fill="none" stroke="#101010" stroke-width="1"/>
+<rect x="70" y="158" width="260" height="36" fill="none" stroke="#0b6a63" stroke-width="1.5"/>
+<text x="84" y="181" font-family="ui-monospace,monospace" font-size="11" fill="#0b6a63">02</text><text x="112" y="181" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="14" fill="#101010">Moi · approuver le plan</text>
+<text x="355" y="181" font-family="ui-monospace,monospace" font-size="11.5" fill="#0b6a63">Rien ne se construit sans mon accord.</text>
+<line x1="200" y1="194" x2="200" y2="204" stroke="#101010" stroke-width="1"/><path d="M196 201 L200 207 L204 201" fill="none" stroke="#101010" stroke-width="1"/>
+<rect x="70" y="208" width="260" height="36" fill="#f4f2ed" stroke="#e6e6e6"/>
+<text x="84" y="231" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">03</text><text x="112" y="231" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="14" fill="#101010">Testeur · les tests</text>
+<text x="355" y="231" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">Écrits avant le code, sans jamais le voir.</text>
+<line x1="200" y1="244" x2="200" y2="254" stroke="#101010" stroke-width="1"/><path d="M196 251 L200 257 L204 251" fill="none" stroke="#101010" stroke-width="1"/>
+<rect x="70" y="258" width="260" height="36" fill="#f4f2ed" stroke="#e6e6e6"/>
+<text x="84" y="281" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">04</text><text x="112" y="281" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="14" fill="#101010">Constructeur · le code</text>
+<text x="355" y="274" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">Une des cinq spécialités : serveur,</text>
+<text x="355" y="289" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">données, processus, infrastructure, interface.</text>
+<line x1="200" y1="294" x2="200" y2="304" stroke="#101010" stroke-width="1"/><path d="M196 301 L200 307 L204 301" fill="none" stroke="#101010" stroke-width="1"/>
+<rect x="70" y="308" width="260" height="36" fill="#f4f2ed" stroke="#e6e6e6"/>
+<text x="84" y="331" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">05</text><text x="112" y="331" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="14" fill="#101010">Relecteurs · la revue</text>
+<text x="355" y="324" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">Deux relecteurs en session neuve : aucun</text>
+<text x="355" y="339" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">n'a vu le raisonnement de l'auteur.</text>
+<line x1="200" y1="344" x2="200" y2="354" stroke="#101010" stroke-width="1"/><path d="M196 351 L200 357 L204 351" fill="none" stroke="#101010" stroke-width="1"/>
+<rect x="70" y="358" width="260" height="36" fill="#f4f2ed" stroke="#e6e6e6"/>
+<text x="84" y="381" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">06</text><text x="112" y="381" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="14" fill="#101010">Vérifications</text>
+<text x="355" y="374" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">Bac à sable, puis chaîne automatique :</text>
+<text x="355" y="389" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">tout doit être vert.</text>
+<line x1="200" y1="394" x2="200" y2="404" stroke="#101010" stroke-width="1"/><path d="M196 401 L200 407 L204 401" fill="none" stroke="#101010" stroke-width="1"/>
+<rect x="70" y="408" width="260" height="36" fill="#f4f2ed" stroke="#e6e6e6"/>
+<text x="84" y="431" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">07</text><text x="112" y="431" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="500" font-size="14" fill="#101010">File d'attente</text>
+<text x="355" y="424" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">Au-delà de huit changements en attente,</text>
+<text x="355" y="439" font-family="ui-monospace,monospace" font-size="11.5" fill="#6e6e6e">plus rien de nouveau ne commence.</text>
+<line x1="200" y1="444" x2="200" y2="454" stroke="#101010" stroke-width="1"/><path d="M196 451 L200 457 L204 451" fill="none" stroke="#101010" stroke-width="1"/>
+<rect x="70" y="458" width="260" height="36" fill="none" stroke="#0b6a63" stroke-width="1.5"/>
+<text x="84" y="481" font-family="ui-monospace,monospace" font-size="11" fill="#0b6a63">08</text><text x="112" y="481" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="14" fill="#101010">Moi · accepter</text>
+<text x="355" y="481" font-family="ui-monospace,monospace" font-size="11.5" fill="#0b6a63">Aucun agent n'accepte son propre travail.</text>
+<path d="M70 326 L48 326 L48 276 L67 276" fill="none" stroke="#0b6a63" stroke-width="1.5"/><path d="M61 272 L68 276 L61 280" fill="none" stroke="#0b6a63" stroke-width="1.5"/>
+<text x="40" y="305" text-anchor="end" font-family="ui-monospace,monospace" font-size="10" fill="#0b6a63">×2</text>
+</svg>
+</div>
+<figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">La même recette, à chaque tâche. La flèche de gauche, ce sont les corrections : deux tours au plus, ensuite la question me revient.</figcaption>
+</figure>
+
+Deux détails comptent plus qu'ils n'en ont l'air. Les relecteurs partent toujours d'une
+session neuve : ils jugent le travail, pas le raisonnement qui l'a produit. Et la recette
+surveille ma propre file d'attente : quand huit changements attendent déjà mon regard,
+aucun agent n'en commence un nouveau. La vitesse des agents se règle sur la mienne, pas
+l'inverse.
+
 Rien de tout ça n'est nouveau. C'est la séparation des tâches de n'importe quel atelier qui
 fonctionne : celui qui fabrique la pièce n'est pas celui qui la contrôle. Ce qui est
 nouveau, c'est qu'une entreprise d'une personne peut maintenant se l'offrir.
