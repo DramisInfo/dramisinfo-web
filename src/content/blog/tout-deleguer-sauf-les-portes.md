@@ -1,6 +1,6 @@
 ---
 title: "Ça marche : 135 changements par semaine, et je garde les portes"
-description: "Deux mois, trois projets, 1 129 changements écrits par des agents et acceptés un par un. Après un échec en août, voici la façon de travailler qui tient : un dossier écrit avant le code, un backlog tenu à jour, une équipe d'agents, et des portes que je garde moi-même."
+description: "Deux mois, trois projets, 1 129 changements écrits par des agents et acceptés un par un. Après un échec en août, voici la façon de travailler qui tient : un dossier écrit avant le code, des écrans dessinés avant les spécifications, une équipe d'agents qui doit prouver son travail, et des portes que je garde moi-même."
 pubDate: 2026-12-15
 lang: fr
 draft: true
@@ -18,8 +18,9 @@ peine d'exister.
 J'en ai tiré quelques règles simples, et j'ai recommencé. Ce texte-ci raconte la suite.
 Elle est bonne.
 
-Le 17 octobre, j'ai ouvert trois projets : une plateforme logicielle, l'infrastructure qui
-la fait tourner, et le dossier qui explique à quoi elle sert. Deux mois plus tard, des
+Le 17 octobre, après sept semaines de préparation, j'ai ouvert trois projets : une
+plateforme logicielle, l'infrastructure qui la fait tourner, et le dossier qui explique à
+quoi elle sert. Deux mois plus tard, des
 agents y ont proposé 1 129 changements. Aucun n'a été intégré sans que je l'accepte
 moi-même.
 
@@ -82,8 +83,19 @@ problème ne réinvente rien : il ouvre la recette. Résultat, le centième modu
 ressemble au premier, même s'il a été écrit par un autre agent, trois semaines plus
 tard.
 
-La première ligne de code est arrivée six jours plus tard, cinquante-deux jours après le premier document. Mais ce n'était pas la fin
-du dossier, loin de là : sur les 645 modifications qu'il a reçues à ce jour, 614 sont
+Pourquoi est-ce que ça change tout ? Parce qu'un agent, c'est un employé brillant qui
+arrive chaque matin sans aucun souvenir de la veille. Il ne connaît pas vos clients. Il ne
+sait pas pourquoi vous avez écarté telle solution le mois dernier. Si vous ne lui donnez
+pas ce contexte, il invente le sien, avec beaucoup d'application, et il construit très
+bien la mauvaise chose. C'est exactement ce qui m'est arrivé en août.
+
+Avec le dossier, chaque agent commence sa tâche en lisant pourquoi elle existe, ce qu'on a
+déjà décidé, et ce qui doit être vrai à la fin. Il ne devine plus le contexte d'affaires :
+il le lit.
+
+La première ligne de code est arrivée le 23 octobre : six jours après le déménagement du
+dossier, cinquante-deux jours après son premier document. Mais ce n'était pas la fin du
+dossier, loin de là : sur les 645 modifications qu'il a reçues à ce jour, 614 sont
 arrivées *après* le début du code. Chaque fois que la plateforme apprend quelque chose,
 une décision prise, une recette corrigée, une question enfin réglée, le dossier
 l'apprend aussi. Il ne vieillit pas dans un coin : il avance avec elle.
@@ -104,16 +116,6 @@ l'apprend aussi. Il ne vieillit pas dans un coin : il avance avec elle.
 </div>
 <figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Le dossier n'a pas arrêté de grandir quand le code a commencé : presque toutes ses modifications sont venues après.</figcaption>
 </figure>
-
-Pourquoi est-ce que ça change tout ? Parce qu'un agent, c'est un employé brillant qui
-arrive chaque matin sans aucun souvenir de la veille. Il ne connaît pas vos clients. Il ne
-sait pas pourquoi vous avez écarté telle solution le mois dernier. Si vous ne lui donnez
-pas ce contexte, il invente le sien, avec beaucoup d'application, et il construit très
-bien la mauvaise chose. C'est exactement ce qui m'est arrivé en août.
-
-Avec le dossier, chaque agent commence sa tâche en lisant pourquoi elle existe, ce qu'on a
-déjà décidé, et ce qui doit être vrai à la fin. Il ne devine plus le contexte d'affaires :
-il le lit.
 
 ## Construire à reculons
 
@@ -172,8 +174,8 @@ bonne note.
 Cette fois, le travail de construction est découpé en dix rôles. Un agent prépare le plan
 détaillé de la tâche. Un autre écrit les tests **avant** que le code existe, et sans
 jamais le voir : il sait seulement ce qui doit être vrai à la fin. D'autres construisent,
-chacun dans son coin du chantier. D'autres relisent, avec un regard
-neuf.
+chacun dans son coin du chantier. D'autres relisent, avec un
+regard neuf.
 
 Au-dessus d'eux, un agent coordonnateur distribue les tâches prêtes, suit leur
 avancement, et me transmet leurs questions. Je ne parle pas à dix agents : je parle à
@@ -287,7 +289,8 @@ Il reste trois moments où rien ne passe sans moi.
 <figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Cinq étapes se font sans moi. Les trois autres, jamais.</figcaption>
 </figure>
 
-**Avant**, je décide de ce qui mérite d'être construit, et pourquoi : c'est le dossier.
+**Avant**, je décide de ce qui mérite d'être construit, et pourquoi : c'est le dossier,
+puis les écrans dessinés.
 **Au milieu**, les agents me présentent le chantier préparé et le plan détaillé : ce
 qu'ils ont compris du besoin, comment ils découpent le travail, ce qui devra être vrai à
 la fin. Je l'approuve, je le corrige, ou je le refuse. C'est ici que se règle la question
@@ -411,9 +414,6 @@ travaille, il attend une réponse, ou il a terminé, avec l'avancement de sa tâ
 les deux machines qui les font tourner. À gauche, les indicateurs de livraison. D'un coup
 d'œil, je sais où je suis attendu.
 
-Je ne lis pas le code ligne par ligne. Je regarde ce qu'aucun instrument ne regarde à ma
-place : est-ce que ce changement sert le besoin qu'on s'était fixé ?
-
 ## Le prix de la qualité
 
 Tout ça a un coût, et il faut le dire. Un agent de codage seul, à qui on demande une
@@ -438,8 +438,8 @@ On rogne sur la répétition, jamais sur les portes.
 
 Les agents ne sont pas la partie difficile. Ils écrivent du bon code, vite, et ils
 suivent les règles qu'on leur donne. Ce qui a fait la différence entre août et
-aujourd'hui, ce n'est pas la machine. C'est tout ce qu'on écrit avant de la démarrer, et
-la façon dont on la tient ensuite.
+aujourd'hui, ce n'est pas la machine. C'est tout ce qu'on écrit et dessine avant de la
+démarrer, et la façon dont on la tient ensuite.
 
 Si je recommençais demain, je garderais cinq choses :
 
