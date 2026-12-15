@@ -350,6 +350,26 @@ d'œil, je sais où je suis attendu.
 Je ne lis pas le code ligne par ligne. Je regarde ce qu'aucun instrument ne regarde à ma
 place : est-ce que ce changement sert le besoin qu'on s'était fixé ?
 
+## Le prix de la qualité
+
+Tout ça a un coût, et il faut le dire. Un agent de codage seul, à qui on demande une
+fonction, lit un peu, écrit, et rend la main. Ici, chaque tâche passe par un architecte,
+un testeur, un constructeur, deux relecteurs, des corrections, des vérifications, et
+chacun commence par lire le dossier, le plan et les recettes qui le concernent. Chaque
+lecture, chaque passe, chaque relecture consomme du calcul. Au total, la même tâche coûte
+**beaucoup plus** de jetons, la monnaie des modèles d'IA, qu'avec un seul agent pressé.
+
+C'est le prix à payer, et je le paie volontiers. L'agent seul est moins cher par tâche ;
+il l'est beaucoup moins par tâche *réussie*. En août, la version bon marché m'a coûté
+seize jours de travail jetés. Une relecture de plus coûte toujours moins qu'un mois
+passé à construire la mauvaise chose.
+
+Ça ne veut pas dire payer sans compter. La recette elle-même surveille la facture : les
+passes purement mécaniques, comme recopier une décision déjà prise, tournent avec un
+effort réduit ; un agent qui corrige son propre travail reprend sa session au lieu de
+tout relire ; et une vérification déjà réussie sur un code identique n'est pas relancée.
+On rogne sur la répétition, jamais sur les portes.
+
 ## Ce que je retiens
 
 Les agents ne sont pas la partie difficile. Ils écrivent du bon code, vite, et ils
