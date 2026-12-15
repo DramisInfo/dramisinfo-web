@@ -329,8 +329,45 @@ contrats entre les composants, règles d'architecture, infrastructure. Un seul e
 la demande ne peut pas m'être présentée. Le code, ce sont les machines qui le vérifient. Moi,
 je juge si ce qu'il fait valait la peine d'être fait.
 
-Et pour que la porte reste praticable, chaque demande est plafonnée en taille. Un gros
-chantier arrive en étages, chacun assez petit pour qu'on puisse en juger d'un trait.
+Reste un problème : un vrai chantier est gros. Le présenter d'un seul bloc, c'est
+revenir au tampon. Alors chaque chantier arrive **en étages**, empilés les uns sur les
+autres, comme on monte un bâtiment : les fondations d'abord, puis ce qui repose dessus.
+
+Chaque étage est une demande à part entière, avec ses preuves et ses vérifications. Je
+peux donc le valider seul, couche par couche, plutôt que d'avaler la livraison entière
+d'un coup. Et sa description ne dit pas seulement ce qu'il fait : elle dit ce qu'il
+apporte **à l'ensemble**. Pourquoi cet étage existe, ce qu'il rend possible pour le
+suivant, et où on en est dans la livraison. Je ne juge jamais une pièce sans savoir
+quelle machine elle sert.
+
+<figure>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<svg viewBox="0 0 700 302" role="img" aria-labelledby="t-etages d-etages" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
+<title id="t-etages">Une livraison en étages</title>
+<desc id="d-etages">Une livraison découpée en quatre étages empilés : les fondations, les règles, le service, l'écran. Chaque étage est une demande de changement qui se valide seule et qui explique ce qu'elle apporte à l'ensemble. La livraison entière n'entre qu'une fois tous les étages acceptés.</desc>
+<text x="30" y="28" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">UNE LIVRAISON EN ÉTAGES</text><text x="670" y="28" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">CE QUE CHAQUE ÉTAGE APPORTE</text>
+<line x1="30" y1="40" x2="670" y2="40" stroke="#101010" stroke-width="1.5"/>
+<rect x="30" y="56" width="200" height="40" fill="#f4f2ed" stroke="#e6e6e6"/><text x="46" y="81" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">ÉTAGE 4</text><text x="108" y="81" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="14.5" fill="#101010">L'écran</text>
+<text x="250" y="81" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">ce que l'utilisateur voit enfin, et ce qu'il peut faire de plus</text>
+<rect x="656" y="69" width="14" height="14" fill="#0b6a63"/><path d="M659 76 L662 80 L667 72" fill="none" stroke="#fbfaf7" stroke-width="1.8"/>
+<rect x="30" y="104" width="200" height="40" fill="#f4f2ed" stroke="#e6e6e6"/><text x="46" y="129" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">ÉTAGE 3</text><text x="108" y="129" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="14.5" fill="#101010">Le service</text>
+<text x="250" y="129" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">la fonction devient utilisable par le reste de la plateforme</text>
+<rect x="656" y="117" width="14" height="14" fill="#0b6a63"/><path d="M659 124 L662 128 L667 120" fill="none" stroke="#fbfaf7" stroke-width="1.8"/>
+<rect x="30" y="152" width="200" height="40" fill="#f4f2ed" stroke="#e6e6e6"/><text x="46" y="177" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">ÉTAGE 2</text><text x="108" y="177" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="14.5" fill="#101010">Les règles</text>
+<text x="250" y="177" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">ce qui est permis, refusé, calculé, avant toute interface</text>
+<rect x="656" y="165" width="14" height="14" fill="#0b6a63"/><path d="M659 172 L662 176 L667 168" fill="none" stroke="#fbfaf7" stroke-width="1.8"/>
+<rect x="30" y="200" width="200" height="40" fill="#f4f2ed" stroke="#e6e6e6"/><text x="46" y="225" font-family="ui-monospace,monospace" font-size="11" fill="#6e6e6e">ÉTAGE 1</text><text x="108" y="225" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="14.5" fill="#101010">Les fondations</text>
+<text x="250" y="225" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">les données et ce qu'elles doivent garantir, dès le départ</text>
+<rect x="656" y="213" width="14" height="14" fill="#0b6a63"/><path d="M659 220 L662 224 L667 216" fill="none" stroke="#fbfaf7" stroke-width="1.8"/>
+<line x1="30" y1="252" x2="670" y2="252" stroke="#101010" stroke-width="1.5"/>
+<text x="30" y="282" font-family="ui-monospace,monospace" font-size="12.5" fill="#0b6a63">La livraison entre d'un bloc, quand chaque étage a été accepté.</text>
+</svg>
+</div>
+<figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Un exemple de découpage. Je juge chaque étage seul, en sachant toujours où il s'inscrit dans le tout.</figcaption>
+</figure>
+
+La livraison n'entre que lorsque tous ses étages ont été acceptés. Si l'un d'eux ne
+passe pas, on le reprend, sans démolir ceux du dessous.
 
 ## Un tableau de production
 
