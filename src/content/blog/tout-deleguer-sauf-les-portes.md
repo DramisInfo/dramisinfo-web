@@ -152,8 +152,8 @@ bonne note.
 Cette fois, le travail de construction est découpé en dix rôles. Un agent prépare le plan
 détaillé de la tâche. Un autre écrit les tests **avant** que le code existe, et sans
 jamais le voir : il sait seulement ce qui doit être vrai à la fin. D'autres construisent,
-chacun dans son coin du chantier. Un autre relit. Un dernier vérifie qu'un client ne peut
-jamais voir les données d'un autre, et il n'a que ce travail-là.
+chacun dans son coin du chantier. D'autres relisent, avec un regard
+neuf.
 
 Au-dessus d'eux, un agent coordonnateur distribue les tâches prêtes, suit leur
 avancement, et me transmet leurs questions. Je ne parle pas à dix agents : je parle à
@@ -295,7 +295,7 @@ les zones sensibles touchées, celles-là lues ligne à ligne.
 <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
 <svg viewBox="0 0 700 388" role="img" aria-labelledby="t-pr d-pr" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="t-pr">Ce que je lis dans une demande de changement</title>
-<desc id="d-pr">Une demande de changement commence par le pourquoi, écrit pour une personne qui n'est pas développeuse, puis ce qu'il faut regarder, puis les preuves. Elle ne peut m'être présentée que lorsque quatre cases sont cochées : critères d'acceptation couverts par des tests qui passent, contrôles bloquants au vert, remarques des relecteurs résolues, documentation à jour. Derrière, dix-huit chaînes de vérification et cinquante-deux contrôles automatiques.</desc>
+<desc id="d-pr">Une demande de changement commence par le pourquoi, écrit pour une personne qui n'est pas développeuse, puis ce qu'il faut regarder, puis les preuves. Elle ne peut m'être présentée que lorsque quatre cases sont cochées : critères d'acceptation couverts par des tests qui passent, contrôles bloquants au vert, remarques des relecteurs résolues, documentation à jour. Derrière, toute la chaîne de vérification automatique, au vert.</desc>
 <text x="30" y="28" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">CE QUE JE LIS DANS UNE DEMANDE</text><text x="670" y="28" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">AU LIEU DU CODE</text>
 <line x1="30" y1="40" x2="670" y2="40" stroke="#101010" stroke-width="1.5"/>
 <text x="30" y="66" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.2" fill="#0b6a63">POURQUOI</text>
@@ -316,15 +316,15 @@ les zones sensibles touchées, celles-là lues ligne à ligne.
 <rect x="150" y="271" width="13" height="13" fill="#0b6a63"/><path d="M153 278 L156 281 L161 274" fill="none" stroke="#fbfaf7" stroke-width="1.8"/><text x="174" y="282" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">Les remarques des relecteurs sont résolues, ou refusées avec une raison</text>
 <rect x="150" y="295" width="13" height="13" fill="#0b6a63"/><path d="M153 302 L156 305 L161 298" fill="none" stroke="#fbfaf7" stroke-width="1.8"/><text x="174" y="306" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="14" fill="#101010">La documentation touchée est à jour</text>
 <line x1="30" y1="330" x2="670" y2="330" stroke="#101010" stroke-width="1.5"/>
-<text x="30" y="364" font-family="ui-monospace,monospace" font-size="12.5" fill="#0b6a63">Derrière chaque demande : chaînes de vérification · contrôles automatiques</text>
-<text x="670" y="366" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="24" fill="#0b6a63" style="font-variant-numeric:tabular-nums">18 · 52</text>
+<text x="30" y="364" font-family="ui-monospace,monospace" font-size="12.5" fill="#0b6a63">Derrière chaque demande : toute la chaîne de vérification automatique</text>
+<text x="670" y="366" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="24" fill="#0b6a63" >au vert</text>
 </svg>
 </div>
 <figcaption style="font-family:ui-monospace,monospace;font-size:12.5px;color:#6e6e6e;line-height:1.6;margin-top:10px">Sans ses quatre cases cochées, une demande reste en brouillon : elle ne m'est même pas présentée.</figcaption>
 </figure>
 
-Derrière, la qualité ne dépend pas de mon attention. Dix-huit chaînes de vérification,
-cinquante-deux contrôles, tournent sur chaque demande : compilation, tests, sécurité,
+Derrière, la qualité ne dépend pas de mon attention. Une chaîne complète de
+vérifications automatiques tourne sur chaque demande : compilation, tests, sécurité,
 contrats entre les composants, règles d'architecture, infrastructure. Un seul en échec, et
 la demande ne peut pas m'être présentée. Le code, ce sont les machines qui le vérifient. Moi,
 je juge si ce qu'il fait valait la peine d'être fait.
