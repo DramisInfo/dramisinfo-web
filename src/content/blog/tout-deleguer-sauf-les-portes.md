@@ -3,7 +3,7 @@ title: "Ça marche : 135 changements par semaine, et je garde les portes"
 description: "Deux mois, trois projets, 1 129 changements écrits par des agents et acceptés un par un. Après un échec en août, voici la façon de travailler qui tient : un dossier écrit avant le code, des écrans dessinés avant les spécifications, une équipe d'agents qui doit prouver son travail, et des portes que je garde moi-même."
 pubDate: 2026-12-15
 lang: fr
-draft: true
+draft: false
 tags:
   - Agents
   - Jugement
