@@ -1,0 +1,104 @@
+---
+/**
+ * Mesure d'audience avec consentement préalable (Loi 25).
+ *
+ * Rien de Google ne se charge tant que le visiteur n'a pas cliqué « Accepter » :
+ * c'est le mode de consentement « de base » — pas de script, pas de témoin, pas
+ * de requête. Le choix est gardé dans localStorage ; le lien « Témoins » du pied
+ * de page (data-consent-open) rouvre le bandeau pour le changer.
+ *
+ * Accepter et Refuser ont le même poids visuel, exprès : refuser doit être aussi
+ * facile qu'accepter.
+ */
+import { ui, analytics, type Lang } from '@/i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui[lang].consent;
+const gaId = analytics.gaId;
+---
+{gaId && (
+  <>
+    <div
+      id="consent"
+      role="region"
+      aria-label={t.label}
+      hidden
+      class="fixed inset-x-0 bottom-0 z-40 border-t border-ink bg-paper"
+    >
+      <div class="page flex flex-col gap-4 py-5 sm:flex-row sm:items-center sm:justify-between">
+        <p class="max-w-2xl text-[14.5px] leading-relaxed text-ink-2">
+          <span class="mr-2 font-mono text-[11.5px] uppercase tracking-[0.16em] text-accent-deep">{t.label}</span>
+          {t.text}
+        </p>
+        <div class="flex shrink-0 gap-3">
+          <button type="button" data-consent="denied" class="btn-ghost px-5 py-2.5">{t.refuse}</button>
+          <button type="button" data-consent="granted" class="btn-ghost px-5 py-2.5">{t.accept}</button>
+        </div>
+      </div>
+    </div>
+
+    <script is:inline define:vars={{ gaId }}>
+      (() => {
+        const KEY = 'dramis-consent';
+        const banner = document.getElementById('consent');
+        let loaded = false;
+
+        const load = () => {
+          if (loaded) return;
+          loaded = true;
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function () { window.dataLayer.push(arguments); };
+          window.gtag('consent', 'default', {
+            analytics_storage: 'granted',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+          });
+          window.gtag('js', new Date());
+          window.gtag('config', gaId, { anonymize_ip: true });
+          const s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gaId);
+          document.head.appendChild(s);
+        };
+
+        const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
+        const save = (v) => { try { localStorage.setItem(KEY, v); } catch {} };
+
+        const choose = (v) => {
+          const before = read();
+          save(v);
+          banner.hidden = true;
+          if (v === 'granted') load();
+          // Retrait : on recharge pour décharger gtag ; le nettoyage des témoins
+          // se fait au chargement suivant, quand gtag ne peut plus les réécrire.
+          else if (before === 'granted') {
+            location.reload();
+          }
+        };
+
+        banner.querySelectorAll('[data-consent]').forEach((b) =>
+          b.addEventListener('click', () => choose(b.dataset.consent))
+        );
+        document.querySelectorAll('[data-consent-open]').forEach((a) => {
+          a.hidden = false;
+          a.addEventListener('click', (e) => { e.preventDefault(); banner.hidden = false; });
+        });
+
+        const purge = () =>
+          document.cookie.split(';').map((c) => c.trim().split('=')[0])
+            .filter((n) => n === '_ga' || n.startsWith('_ga_'))
+            .forEach((n) => {
+              const host = location.hostname.replace(/^www\./, '');
+              document.cookie = n + '=; Max-Age=0; path=/';
+              document.cookie = n + '=; Max-Age=0; path=/; domain=.' + host;
+            });
+
+        const choice = read();
+        if (choice === 'granted') load();
+        else purge();
+        if (choice !== 'granted' && choice !== 'denied') banner.hidden = false;
+      })();
+    </script>
+  </>
+)}

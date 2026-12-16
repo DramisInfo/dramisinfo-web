@@ -169,6 +169,17 @@ mérite une relecture par un locuteur natif avant toute campagne.
 Pas de formulaire depuis décembre 2026 : la section Contact donne LinkedIn et le courriel, rien
 d'autre. Ne pas réintroduire Netlify Forms ni de pages de remerciement.
 
+## Mesure d'audience
+
+Google Analytics 4, **chargé seulement après consentement** (Loi 25). L'identifiant `G-…` vit
+dans `analytics.gaId` (`src/i18n/ui.ts`) ; vide, ni script ni bandeau ne sont rendus.
+
+`Consent.astro` (inclus par `BaseLayout`) affiche un bandeau en bas d'écran à la première visite.
+Accepter et Refuser ont le même poids visuel : refuser doit être aussi facile qu'accepter. Tant que
+le visiteur n'a pas accepté, rien de Google ne se charge (aucun script, aucun témoin). Le choix est
+gardé dans `localStorage` ; le lien « Témoins » du pied de page rouvre le bandeau, et un retrait
+efface les témoins `_ga` au rechargement. Les signaux publicitaires restent refusés en tout temps.
+
 ## Coordonnées et moissonnage
 
 Le site est public : tout ce qui y figure en clair sera moissonné.
