@@ -1,6 +1,7 @@
 ---
 import '@/styles/global.css';
 import { ui, type Lang } from '@/i18n/ui';
+import Consent from '@/components/Consent.astro';
 
 interface Props {
   lang: Lang;
@@ -73,6 +74,7 @@ const alternate = lang === 'fr' ? '/en/' : '/';
       {lang === 'fr' ? 'Aller au contenu' : 'Skip to content'}
     </a>
     <slot />
+    <Consent lang={lang} />
 
     <script is:inline>
       (() => {

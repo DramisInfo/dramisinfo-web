@@ -16,6 +16,14 @@ export const coords = {
   linkedin: 'https://www.linkedin.com/in/frederic-morais-simard-a334796/',
 } as const;
 
+/**
+ * Mesure d'audience — Google Analytics 4, chargé seulement après consentement (Loi 25).
+ * Vide : ni script ni bandeau. L'identifiant G-… est public (il paraît dans le HTML).
+ */
+export const analytics = {
+  gaId: 'G-Z1H8ZT67FH',
+} as const;
+
 export const ui = {
   /* ------------------------------------------------------------------ FR */
   fr: {
@@ -187,6 +195,14 @@ export const ui = {
       rights: 'Tous droits réservés.',
       made: "Conçu et développé à L'Assomption",
     },
+
+    consent: {
+      label: 'Témoins de mesure',
+      text: "Ce site aimerait compter ses visites avec Google Analytics. Rien n'est déposé sur votre appareil sans votre accord.",
+      accept: 'Accepter',
+      refuse: 'Refuser',
+      manage: 'Témoins',
+    },
   },
 
   /* ------------------------------------------------------------------ EN */
@@ -355,6 +371,14 @@ export const ui = {
       tagline: 'Field notes from a systems architect',
       rights: 'All rights reserved.',
       made: "Designed and built in L'Assomption, Québec",
+    },
+
+    consent: {
+      label: 'Analytics cookies',
+      text: 'This site would like to count its visits with Google Analytics. Nothing is stored on your device without your consent.',
+      accept: 'Accept',
+      refuse: 'Decline',
+      manage: 'Cookies',
     },
   },
 } as const;
