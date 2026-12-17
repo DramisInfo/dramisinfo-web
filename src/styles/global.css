@@ -3,121 +3,162 @@
 @tailwind utilities;
 
 @layer base {
-  :root {
-    color-scheme: light;
-  }
-
   html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 5rem;
-    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 28px;
   }
-
   body {
-    @apply bg-paper text-ink font-sans antialiased;
+    @apply font-sans;
+    color: var(--coal);
     font-size: 17px;
-    line-height: 1.65;
+    letter-spacing: -0.01em;
+    line-height: 1.5;
   }
-
-  h1, h2, h3, h4 {
-    @apply font-display font-semibold tracking-tight text-ink;
+  h1,
+  h2,
+  h3 {
+    font-weight: 700;
+    line-height: 1.12;
     text-wrap: balance;
   }
-
-  /* Chiffres alignés partout où ils comptent. */
-  .tnum { font-variant-numeric: tabular-nums; }
-
-  ::selection {
-    background: theme('colors.accent.DEFAULT');
-    color: #fff;
+  h1,
+  h2 {
+    letter-spacing: -0.045em;
   }
-
+  h2 {
+    font-size: clamp(37px, 4vw, 52px);
+  }
+  h3 {
+    letter-spacing: -0.03em;
+  }
+  a,
+  button,
+  summary {
+    transition:
+      background-color 0.18s,
+      color 0.18s,
+      border-color 0.18s;
+  }
+  a:hover,
+  button:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
   :focus-visible {
-    outline: 2px solid theme('colors.accent.DEFAULT');
-    outline-offset: 2px;
+    outline: 3px solid var(--accentInv);
+    outline-offset: 4px;
+  }
+  ::selection {
+    background: var(--accentDeep);
+    color: white;
+  }
+  dialog {
+    color: inherit;
+    margin: auto;
+  }
+  dialog::backdrop {
+    background: #061619bf;
+  }
+  html:has(dialog[open]) {
+    overflow: hidden;
   }
 }
 
 @layer components {
-  /* Étiquette de section : mono, majuscules, interlettrage large. */
-  .label {
-    @apply font-mono text-[11px] uppercase tracking-label text-ink-3;
-  }
-
-  /* Enveloppe de page — largeur unique sur tout le site. */
   .page {
-    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+    width: min(1240px, 86.2%);
+    margin-inline: auto;
   }
-
-  /* Une rangée du registre : filet en haut, jamais d'ombre. */
-  .row {
-    @apply border-t border-rule-light py-7;
+  .wordmark {
+    font-size: 19px;
   }
-
+  .btn-primary,
+  .btn-outline,
+  .btn-ghost,
+  .btn-mint,
+  .text-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+  .btn-primary,
+  .btn-outline,
+  .btn-ghost,
+  .btn-mint {
+    padding: 13px 21px;
+    min-height: 48px;
+    border-radius: 9px;
+    border: 1px solid transparent;
+  }
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 bg-ink px-6 py-3.5
-           font-display text-[15px] font-semibold text-white transition-colors
-           hover:bg-accent active:bg-accent-deep;
+    background: var(--accentDeep);
+    color: white;
   }
-
+  .btn-primary:hover {
+    background: var(--night);
+  }
+  .btn-outline,
   .btn-ghost {
-    @apply inline-flex items-center justify-center gap-2 border border-rule
-           px-6 py-3.5 font-display text-[15px] font-semibold text-ink
-           transition-colors hover:border-ink hover:bg-paper-2;
+    border-color: currentColor;
   }
-
-  .field {
-    @apply w-full border border-rule bg-white px-3.5 py-3 text-[15px] text-ink
-           placeholder:text-ink-4 transition-colors
-           focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent;
+  .btn-outline:hover,
+  .btn-ghost:hover {
+    color: var(--onyx);
+    background: var(--accentSoft);
   }
-
-  .field-label {
-    @apply mb-1.5 block font-mono text-[11px] uppercase tracking-label text-ink-3;
+  .btn-mint {
+    color: var(--onyx);
+    background: var(--mint);
   }
-  /* Corps d'article. Écrit à la main plutôt qu'avec le plugin typography :
-     il impose ses propres proportions et se bat avec l'identité du registre. */
-  .prose {
-    @apply max-w-prose text-[17.5px] leading-[1.7] text-ink-2;
+  .btn-mint:hover {
+    background: var(--accentInv);
   }
-  .prose > * + * { @apply mt-5; }
-  .prose h2 {
-    @apply mt-14 border-t border-rule pt-8 font-display text-[26px] font-semibold leading-tight text-ink;
+  .btn-primary:hover,
+  .btn-mint:hover,
+  .btn-outline:hover,
+  .btn-ghost:hover {
+    text-decoration: none;
   }
-  .prose h3 { @apply mt-10 font-display text-[19px] font-semibold text-ink; }
-  .prose p  { @apply max-w-prose; }
-  .prose strong { @apply font-semibold text-ink; }
-  .prose a { @apply text-accent-deep underline decoration-accent/40 underline-offset-4 hover:decoration-accent-deep; }
-  .prose ul, .prose ol { @apply space-y-2 pl-5; }
-  .prose ul { @apply list-disc marker:text-accent-deep; }
-  .prose ol { @apply list-decimal marker:font-mono marker:text-[13px] marker:text-accent-deep; }
-  .prose li > p { @apply mt-0; }
-  .prose blockquote {
-    @apply border-l-2 border-accent pl-5 text-ink-3;
+  .text-link {
+    font-size: inherit;
+    color: var(--accentDeep);
+    gap: 14px;
   }
-  .prose code {
-    @apply bg-paper-3 px-1.5 py-0.5 font-mono text-[14px] text-ink;
+  .blog-hero {
+    background: var(--mist);
   }
-  .prose pre {
-    @apply overflow-x-auto border border-rule bg-ink p-5 text-[13.5px] leading-relaxed;
+  .blog-hero h1 {
+    font-size: clamp(36px, 4.04vw, 57px);
+    line-height: 1.09;
+    text-wrap: pretty;
   }
-  .prose pre code { @apply bg-transparent p-0 text-white; }
-  .prose img { @apply w-full border border-rule; }
-  .prose hr { @apply my-12 border-rule; }
-  .prose table { @apply w-full border-collapse text-[15.5px]; }
-  .prose th { @apply border-b border-rule py-2.5 text-left font-display font-semibold text-ink; }
-  .prose td { @apply border-b border-rule-light py-2.5 align-top; }
-}
-
-/* Révélation au défilement — désactivée si l'utilisateur préfère moins d'animation. */
-@media (prefers-reduced-motion: no-preference) {
-  [data-reveal] {
-    opacity: 0;
-    transform: translateY(14px);
-    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+  .post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+    color: var(--storm);
+    font-size: 15px;
   }
-  [data-reveal].is-in {
-    opacity: 1;
-    transform: none;
+  .post-meta span::before {
+    content: '·';
+    margin-right: 12px;
+  }
+  @media (max-width: 800px) {
+    .page {
+      width: calc(100% - 44px);
+    }
+    .wordmark {
+      font-size: 17px;
+    }
+    .post-meta {
+      font-size: 14px;
+    }
+    .blog-hero h1 {
+      font-size: clamp(36px, 6vw, 52px);
+    }
   }
 }

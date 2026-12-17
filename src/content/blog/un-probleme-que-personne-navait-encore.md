@@ -1,6 +1,8 @@
 ---
 title: "J'ai passé deux ans à régler un problème que personne n'avait encore"
 description: "Un vendredi soir d'août 2024, je tournais un bouton dans mon sous-sol sans savoir pourquoi. Deux ans plus tard, les agents écrivent une application en une nuit — et c'est exactement là que le vrai problème commence."
+cover: /images/blog/cadran.webp
+related: deux-fois-le-mauvais-etage
 pubDate: 2026-08-24
 lang: fr
 draft: false
@@ -10,273 +12,263 @@ tags:
   - Livraison logicielle
 ---
 
-Le vendredi 2 août 2024, entre 20 h et 21 h, j'ai poussé vingt-huit fois le même projet.
+Le vendredi 2 août 2024, entre 20 h et 21 h, j’ai poussé vingt-huit fois le même projet.
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
-<svg viewBox="0 0 700 514" role="img" aria-labelledby="ttl-log desc-log" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
-<title id="ttl-log">Ce que changeait chacun des essais du vendredi 2 août 2024, de 20 h 02 à 21 h 02</title>
-<desc id="desc-log">Première demi-heure : une machine écrite à la main devient un gabarit paramétrable capable de se répéter. Seconde demi-heure : recherche du nombre maximal de machines créées d'un seul coup, de 6 à 20, avec une réduction de la mémoire par machine de 4 Go à 1 Go pour y arriver.</desc>
-<text x="30" y="30" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">CE QUE CHAQUE ESSAI CHANGEAIT</text>
-<text x="670" y="30" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#9a9a9a">VENDREDI 2 AOÛT 2024</text>
-<line x1="30" y1="44" x2="670" y2="44" stroke="#101010" stroke-width="1.5"/>
-<text x="30" y="70" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:02</text><text x="118" y="70" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Un disque écrit à la main dans le fichier</text>
-<text x="30" y="89" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:03</text><text x="118" y="89" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Ce n'était pas un disque : un lecteur d'amorçage</text>
-<text x="30" y="108" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:06</text><text x="118" y="108" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">La machine sort du fichier et devient un gabarit</text>
-<text x="30" y="127" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:14</text><text x="118" y="127" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Chaque valeur figée devient un paramètre</text>
-<text x="30" y="146" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:17</text><text x="118" y="146" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Une faute de frappe dans un nom de paramètre</text>
-<text x="30" y="165" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:22</text><text x="118" y="165" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Le gabarit apprend à se répéter</text>
-<text x="30" y="184" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:27</text><text x="118" y="184" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Chaque copie reçoit un identifiant unique</text>
-<text x="30" y="203" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:29</text><text x="118" y="203" font-family="ui-monospace,monospace" font-size="13" fill="#6e6e6e">Tout est détruit</text>
-<line x1="30" y1="220" x2="670" y2="220" stroke="#efefef" stroke-width="1"/>
-<text x="30" y="244" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#0b6a63">COMBIEN DE MACHINES D'UN SEUL COUP ?</text>
-<text x="30" y="270" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:35</text><text x="118" y="270" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#0b6a63" style="font-variant-numeric:tabular-nums">6</text>
-<text x="30" y="289" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:38</text><text x="118" y="289" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#0b6a63" style="font-variant-numeric:tabular-nums">0</text>
-<text x="30" y="308" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:39</text><text x="118" y="308" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#0b6a63" style="font-variant-numeric:tabular-nums">3</text>
-<text x="30" y="327" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:46</text><text x="118" y="327" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#0b6a63" style="font-variant-numeric:tabular-nums">1</text>
-<text x="30" y="346" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:47</text><text x="118" y="346" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#0b6a63" style="font-variant-numeric:tabular-nums">4</text>
-<text x="30" y="365" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:49</text><text x="118" y="365" font-family="ui-monospace,monospace" font-size="12.5" fill="#6e6e6e">mémoire par machine : 4 Go &#8594; 1 Go</text>
-<text x="30" y="384" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:51</text><text x="118" y="384" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#0b6a63" style="font-variant-numeric:tabular-nums">10</text>
-<text x="30" y="403" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:54</text><text x="118" y="403" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="19" fill="#0b6a63" style="font-variant-numeric:tabular-nums">20</text>
-<text x="30" y="422" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">20:59</text><text x="118" y="422" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#0b6a63" style="font-variant-numeric:tabular-nums">4</text>
-<text x="30" y="441" font-family="ui-monospace,monospace" font-size="13" fill="#9a9a9a">21:02</text><text x="118" y="441" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#0b6a63" style="font-variant-numeric:tabular-nums">10</text>
-<line x1="30" y1="462" x2="670" y2="462" stroke="#101010" stroke-width="1.5"/>
-<text x="30" y="488" font-family="ui-monospace,monospace" font-size="12.5" fill="#6e6e6e">Une demi-heure à bâtir le gabarit. Une demi-heure à chercher jusqu'où il tient.</text>
-</svg>
-</div>
+  <div class="diagram logbook">
+    <p class="diagram-title">Une heure dans mon sous-sol</p>
+    <p>Vendredi 2 août 2024</p>
+    <div class="trials">
+      <div>
+        <p>Construire le gabarit</p>
+        <dl>
+          <div><dt><time>20:02</time></dt><dd>Un disque écrit à la main dans le fichier</dd></div>
+          <div><dt><time>20:03</time></dt><dd>En fait, c’était un lecteur d’amorçage.</dd></div>
+          <div><dt><time>20:06</time></dt><dd>La machine sort du fichier et devient un gabarit</dd></div>
+          <div><dt><time>20:14</time></dt><dd>Chaque valeur figée devient un paramètre</dd></div>
+          <div><dt><time>20:17</time></dt><dd>Une faute de frappe dans un nom de paramètre</dd></div>
+          <div><dt><time>20:22</time></dt><dd>Le gabarit apprend à se répéter</dd></div>
+          <div><dt><time>20:27</time></dt><dd>Chaque copie reçoit un identifiant unique</dd></div>
+          <div><dt><time>20:29</time></dt><dd>Tout est détruit</dd></div>
+        </dl>
+      </div>
+      <div>
+        <p>Combien de machines d’un coup ?</p>
+        <dl>
+          <div><dt><time>20:35</time></dt><dd><span aria-hidden="true" style="width:30%"></span>6</dd></div>
+          <div><dt><time>20:38</time></dt><dd><span aria-hidden="true" style="width:0%"></span>0</dd></div>
+          <div><dt><time>20:39</time></dt><dd><span aria-hidden="true" style="width:15%"></span>3</dd></div>
+          <div><dt><time>20:46</time></dt><dd><span aria-hidden="true" style="width:5%"></span>1</dd></div>
+          <div><dt><time>20:47</time></dt><dd><span aria-hidden="true" style="width:20%"></span>4</dd></div>
+          <div><dt><time>20:49</time></dt><dd>Mémoire par machine de 4 Go à 1 Go</dd></div>
+          <div><dt><time>20:51</time></dt><dd><span aria-hidden="true" style="width:50%"></span>10</dd></div>
+          <div class="personal"><dt><time>20:54</time></dt><dd><span aria-hidden="true" style="width:100%"></span>20</dd></div>
+          <div><dt><time>20:59</time></dt><dd><span aria-hidden="true" style="width:20%"></span>4</dd></div>
+          <div><dt><time>21:02</time></dt><dd><span aria-hidden="true" style="width:50%"></span>10</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <figcaption>Une demi-heure à bâtir le gabarit. Une demi-heure à chercher jusqu’où il tient.</figcaption>
 </figure>
 
 Cette heure-là contient deux histoires.
 
-Dans la première demi-heure, j'apprends à un serveur à se recopier lui-même. Dans la
+Dans la première demi-heure, j’apprends à un serveur à se recopier lui-même. Dans la
 seconde, je cherche combien de copies mes trois boîtiers peuvent porter avant de plier.
-Six. Puis dix. Puis vingt.
 
-Vingt serveurs sur trois ordinateurs de la taille d'un livre. Je ne cherchais pas à en
+> Six. Puis dix. Puis vingt.
+
+Vingt serveurs sur trois ordinateurs de la taille d’un livre. Je ne cherchais pas à en
 faire vingt — je cherchais à savoir où ça cassait.
 
-Personne ne m'avait demandé ça. Je n'avais pas de client. J'avais trois petits ordinateurs
-dans mon sous-sol et une idée fixe : je voulais que des serveurs se construisent tout
+Personne ne m’avait demandé ça. Je n’avais pas de client. J’avais trois petits ordinateurs
+dans mon sous-sol et une idée fixe : je voulais que des serveurs se construisent tout
 seuls, sans moi.
 
-À minuit j'y étais encore. Je me suis relevé à quatre heures.
+À minuit j’y étais encore. Je me suis relevé à quatre heures.
 
 ## Les deux factures
 
 Quand une entreprise fait développer un logiciel, il y a deux factures. Il y a le
-logiciel — et il y a l'endroit où il vit.
+logiciel — et il y a l’endroit où il vit.
 
-La deuxième, personne n'en parle avant de la recevoir. Il faut des serveurs. Il faut une
+La deuxième, personne n’en parle avant de la recevoir. Il faut des serveurs. Il faut une
 adresse, des certificats, une base de données, des copies de sauvegarde. Il faut une façon
 de mettre à jour sans tout casser, et une façon de revenir en arrière quand on a tout
-cassé quand même. Il faut que quelqu'un s'en occupe encore dans trois ans.
+cassé quand même. Il faut que quelqu’un s’en occupe encore dans trois ans.
 
-C'est cette deuxième facture qui tue les projets des petites entreprises. Le développement,
-on peut le budgéter : il commence et il finit. L'hébergement, lui, saigne tous les mois, et
-il exige quelqu'un.
+C’est cette deuxième facture qui tue les projets des petites entreprises. Le développement,
+on peut le budgéter : il commence et il finit. L’hébergement, lui, saigne tous les mois, et
+il exige quelqu’un.
 
-Ce vendredi soir de 2024, sans savoir que c'était ça que je faisais, je m'attaquais à la
+Ce vendredi soir de 2024, sans savoir que c’était ça que je faisais, je m’attaquais à la
 deuxième facture.
 
 ## Cinq jours
 
 Le mardi 6 août à 14 h 58, ça a marché pour la première fois. Trois ensembles de serveurs
-se sont construits d'affilée, sans que je touche à rien.
+se sont construits d’affilée, sans que je touche à rien.
 
-Le mercredi matin, j'étais debout à cinq heures. Entre 5 h 09 et 7 h 44, tout s'est
+Le mercredi matin, j’étais debout à cinq heures. Entre 5 h 09 et 7 h 44, tout s’est
 reconstruit une trentaine de fois pendant que je déjeunais.
 
-À midi, j'ai ajouté la pièce qui manquait : un surveillant qui compare en permanence ce qui
-tourne à ce qui devrait tourner, et qui corrige l'écart sans me demander la permission.
+À midi, j’ai ajouté la pièce qui manquait : un surveillant qui compare en permanence ce qui
+tourne à ce qui devrait tourner, et qui corrige l’écart sans me demander la permission.
 
-À 13 h 42, j'ai écrit noir sur blanc ce que « devrait tourner » voulait dire.
+À 13 h 42, j’ai écrit noir sur blanc ce que « devrait tourner » voulait dire.
 
 Cinq jours et dix-sept heures après ce vendredi soir.
 
-C'est la seule partie de cette histoire qui est allée vite. Le reste a pris deux ans.
+C’est la seule partie de cette histoire qui est allée vite. Le reste a pris deux ans.
 
-## Puis il ne s'est rien passé pendant dix-sept mois
+## Puis il ne s’est rien passé pendant dix-sept mois
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
-<svg viewBox="0 0 700 372" role="img" aria-labelledby="ttl-hist desc-hist" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
-<title id="ttl-hist">Activité mensuelle sur le projet d'infrastructure, d'août 2024 à août 2026</title>
-<desc id="desc-hist">Un pic de 1 397 changements au premier mois, puis dix-sept mois de très faible activité incluant un mois complet à zéro, puis un second pic en février et mars 2026, puis un retour au calme.</desc>
-<text x="30" y="30" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">CHANGEMENTS PAR MOIS</text>
-<text x="670" y="30" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#9a9a9a">AOÛT 2024 – AOÛT 2026</text>
-<line x1="30" y1="44" x2="670" y2="44" stroke="#101010" stroke-width="1.5"/>
-<rect x="42" y="112" width="15" height="180" fill="#0b6a63"/>
-<line x1="38" y1="128" x2="61" y2="121" stroke="#fbfaf7" stroke-width="3"/>
-<line x1="38" y1="136" x2="61" y2="129" stroke="#fbfaf7" stroke-width="3"/>
-<text x="49" y="104" text-anchor="middle" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="14" fill="#0b6a63" style="font-variant-numeric:tabular-nums">1 397</text>
-<rect x="67" y="170" width="15" height="122" fill="#6e6e6e"/>
-<rect x="92" y="283" width="15" height="9" fill="#6e6e6e"/>
-<rect x="117" y="282" width="15" height="10" fill="#6e6e6e"/>
-<rect x="142" y="268" width="15" height="24" fill="#6e6e6e"/>
-<rect x="167" y="268" width="15" height="24" fill="#6e6e6e"/>
-<rect x="192" y="287" width="15" height="5" fill="#6e6e6e"/>
-<rect x="217" y="256" width="15" height="36" fill="#6e6e6e"/>
-<rect x="242" y="241" width="15" height="51" fill="#6e6e6e"/>
-<rect x="267" y="286" width="15" height="6" fill="#6e6e6e"/>
-<rect x="292" y="233" width="15" height="59" fill="#6e6e6e"/>
-<rect x="317" y="202" width="15" height="90" fill="#6e6e6e"/>
-<rect x="342" y="283" width="15" height="9" fill="#6e6e6e"/>
-<rect x="367" y="276" width="15" height="16" fill="#6e6e6e"/>
-<rect x="392" y="289" width="15" height="3" fill="#0b6a63"/>
-<rect x="417" y="285" width="15" height="7" fill="#6e6e6e"/>
-<rect x="442" y="277" width="15" height="15" fill="#6e6e6e"/>
-<rect x="467" y="256" width="15" height="36" fill="#6e6e6e"/>
-<rect x="492" y="121" width="15" height="171" fill="#6e6e6e"/>
-<rect x="517" y="154" width="15" height="138" fill="#6e6e6e"/>
-<rect x="542" y="286" width="15" height="6" fill="#6e6e6e"/>
-<rect x="567" y="290" width="15" height="2" fill="#6e6e6e"/>
-<rect x="592" y="288" width="15" height="4" fill="#6e6e6e"/>
-<rect x="617" y="289" width="15" height="3" fill="#0b6a63"/>
-<rect x="642" y="279" width="15" height="13" fill="#6e6e6e"/>
-<line x1="30" y1="292" x2="670" y2="292" stroke="#101010" stroke-width="1.5"/>
-<text x="49" y="312" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#9a9a9a">2024</text>
-<text x="242" y="312" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#9a9a9a">2025</text>
-<text x="492" y="312" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#9a9a9a">2026</text>
-<text x="399" y="330" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#0b6a63">zéro</text>
-<line x1="30" y1="344" x2="670" y2="344" stroke="#efefef" stroke-width="1"/>
-<text x="30" y="364" font-family="ui-monospace,monospace" font-size="12.5" fill="#6e6e6e">115 jours actifs sur 730. Le reste du temps, la machine a tourné seule.</text>
-</svg>
-</div>
+  <div class="diagram night activity">
+    <p class="diagram-title">Changements par mois</p>
+    <p>D’août 2024 à août 2026</p>
+    <svg viewBox="0 0 624 190" role="img" aria-labelledby="activity-title activity-desc">
+      <title id="activity-title">Deux ans d’activité sur l’infrastructure</title>
+      <desc id="activity-desc">Un premier sommet de 1 397 changements en août 2024, puis dix-sept mois de faible activité, dont octobre 2025 à zéro. Un deuxième sommet en février et mars 2026, puis le calme.</desc>
+      <rect x="3" y="10" width="18" height="180" rx="3" fill="var(--mint)" />
+      <rect x="28" y="68" width="18" height="122" rx="3" />
+      <rect x="53" y="181" width="18" height="9" rx="3" />
+      <rect x="78" y="180" width="18" height="10" rx="3" />
+      <rect x="103" y="166" width="18" height="24" rx="3" />
+      <rect x="128" y="166" width="18" height="24" rx="3" />
+      <rect x="153" y="185" width="18" height="5" rx="2.5" />
+      <rect x="178" y="154" width="18" height="36" rx="3" />
+      <rect x="203" y="139" width="18" height="51" rx="3" />
+      <rect x="228" y="184" width="18" height="6" rx="3" />
+      <rect x="253" y="131" width="18" height="59" rx="3" />
+      <rect x="278" y="100" width="18" height="90" rx="3" />
+      <rect x="303" y="181" width="18" height="9" rx="3" />
+      <rect x="328" y="174" width="18" height="16" rx="3" />
+      <circle cx="362" cy="184" r="5" fill="var(--mint)" />
+      <rect x="378" y="183" width="18" height="7" rx="3" />
+      <rect x="403" y="175" width="18" height="15" rx="3" />
+      <rect x="428" y="154" width="18" height="36" rx="3" />
+      <rect x="453" y="19" width="18" height="171" rx="3" fill="var(--mint)" />
+      <rect x="478" y="52" width="18" height="138" rx="3" fill="var(--mint)" />
+      <rect x="503" y="184" width="18" height="6" rx="3" />
+      <rect x="528" y="188" width="18" height="2" rx="1" />
+      <rect x="553" y="186" width="18" height="4" rx="2" />
+      <rect x="578" y="187" width="18" height="3" rx="1.5" />
+      <rect x="603" y="177" width="18" height="13" rx="3" />
+      <path d="M1 24l22 -6M1 32l22 -6" stroke="var(--night)" stroke-width="4" />
+    </svg>
+    <div class="years" aria-hidden="true"><span>2024</span><span>2025</span><span>2026</span></div>
+    <dl>
+      <div><dt>Août 2024</dt><dd>1 397 changements</dd></div>
+      <div><dt>Octobre 2025</dt><dd>Aucun changement</dd></div>
+      <div><dt>Février et mars 2026</dt><dd>Deuxième pic d’activité</dd></div>
+    </dl>
+  </div>
+  <figcaption>115 jours actifs sur 730. Le reste du temps, la machine a tourné seule.</figcaption>
 </figure>
 
-Voilà la partie que je ne raconterais pas si je cherchais à impressionner quelqu'un.
+Voilà la partie que je ne raconterais pas si je cherchais à impressionner quelqu’un.
 
-Sur les sept cent trente jours qu'a duré cette histoire, j'ai touché à ce projet **cent
+Sur les sept cent trente jours qu’a duré cette histoire, j’ai touché à ce projet **cent
 quinze fois**. Un jour sur six. Huit changements dans tout le mois de février 2025. Un mois
 complet à zéro en octobre suivant. Cinq pauses de plus de trente-cinq jours, dont une de
 cinquante-quatre.
 
 Il y a une job à temps plein derrière ces creux, et cinq enfants.
 
-Et pendant ces cinquante-quatre jours où je n'ai pas ouvert le projet une seule fois, le
-système a continué de tourner. C'est le seul test de fiabilité qui compte vraiment, et je
-ne l'ai pas conçu : il m'est arrivé.
+Et pendant ces cinquante-quatre jours où je n’ai pas ouvert le projet une seule fois, le
+système a continué de tourner. C’est le seul test de fiabilité qui compte vraiment, et je
+ne l’ai pas conçu : il m’est arrivé.
 
 ## Août 2026 : le code devient gratuit
 
-Deux ans plus tard, presque jour pour jour, j'ai fait construire une plateforme complète
+Deux ans plus tard, presque jour pour jour, j’ai fait construire une plateforme complète
 par des agents. Seize jours, vingt-huit mille lignes, aucune écrite par moi.
 
-Je l'ai arrêtée avant la mise en production, et j'ai déjà raconté pourquoi
-[dans un autre texte](/blogue/tout-etait-vert/) : elle réglait des problèmes que je n'avais
-pas encore. Ce n'est pas l'objet ici. Ce qui compte, c'est ce que ces seize jours m'ont
+Je l’ai arrêtée avant la mise en production, et j’ai déjà raconté pourquoi
+[dans un autre texte](/blogue/tout-etait-vert/) : elle réglait des problèmes que je n’avais
+pas encore. Ce n’est pas l’objet ici. Ce qui compte, c’est ce que ces seize jours m’ont
 montré sans que je le cherche.
 
-Écrire le logiciel n'était plus le travail.
+> Écrire le logiciel n’était plus le travail.
 
 ## La lenteur faisait trois métiers
 
-On a longtemps cru que le logiciel coûtait cher parce qu'il était difficile à écrire. C'est
+On a longtemps cru que le logiciel coûtait cher parce qu’il était difficile à écrire. C’est
 vrai. Mais cette lenteur faisait trois choses que personne ne lui a jamais créditées.
 
-**Elle rationnait.** On ne construisait pas une fonctionnalité à moins d'en avoir vraiment
+**Elle rationnait.** On ne construisait pas une fonctionnalité à moins d’en avoir vraiment
 besoin, parce que ça coûtait trois mois. Le prix était le filtre.
 
-**Elle cadençait.** Le logiciel arrivait au rythme où l'entreprise pouvait l'absorber :
+**Elle cadençait.** Le logiciel arrivait au rythme où l’entreprise pouvait l’absorber :
 former le monde, ajuster les façons de faire, corriger le tir.
 
-**Elle forçait à réfléchir.** Il fallait savoir ce qu'on voulait avant de payer pour
-l'obtenir.
+**Elle forçait à réfléchir.** Il fallait savoir ce qu’on voulait avant de payer pour
+l’obtenir.
 
 Les agents ont supprimé le prix. Les trois métiers sont restés vacants.
 
-Ce n'est donc pas que la difficulté a changé de place. Elle a **disparu à un endroit
+Ce n’est donc pas que la difficulté a changé de place. Elle a **disparu à un endroit
 précis**, et son absence se paie ailleurs. On peut maintenant produire en une fin de
-semaine plus de logiciel qu'on ne peut en héberger, en sécuriser et en entretenir dans une
+semaine plus de logiciel qu’on ne peut en héberger, en sécuriser et en entretenir dans une
 année.
 
-J'ai déjà écrit que le goulot d'étranglement avait changé de place. C'était vrai à moitié.
-Il ne s'est pas déplacé — il s'est dédoublé. En amont : savoir ce qui mérite d'exister. En
-aval : être capable de le faire vivre.
+J’ai déjà écrit que le goulot d’étranglement avait changé de place. C’était vrai à moitié.
+Il ne s’est pas déplacé — il s’est dédoublé. En amont : savoir ce qui mérite d’exister. En
+aval : être capable de le faire vivre.
 
-Le laboratoire règle l'aval. Les seize jours d'août m'ont enseigné l'amont, à mes dépens.
+Le laboratoire règle l’aval. Les seize jours d’août m’ont enseigné l’amont, à mes dépens.
 
-## Les trois choses qui séparent une idée d'un écran
+## Les trois choses qui séparent une idée d’un écran
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
-<svg viewBox="0 0 700 358" role="img" aria-labelledby="ttl-lay desc-lay" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
-<title id="ttl-lay">Les trois couches automatisées et la question d'affaires que chacune règle</title>
-<desc id="desc-lay">De l'idée à l'environnement : dix lignes. L'entretien des composantes : tous les vendredis à 17 h. Le droit de se tromper sur la machine elle-même : plus de cent cinquante reconstructions complètes.</desc>
-<text x="30" y="30" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#6e6e6e">TROIS COUCHES, TROIS QUESTIONS</text>
-<line x1="30" y1="44" x2="670" y2="44" stroke="#101010" stroke-width="1.5"/>
-<text x="30" y="76" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#0b6a63">DE L'IDÉE À L'ENVIRONNEMENT</text>
-<text x="30" y="100" font-family="ui-monospace,monospace" font-size="12.5" fill="#6e6e6e">Combien de temps avant le premier écran ?</text>
-<text x="670" y="94" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="26" fill="#101010">10 lignes</text>
-<line x1="30" y1="124" x2="670" y2="124" stroke="#efefef" stroke-width="1"/>
-<text x="30" y="164" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#0b6a63">CE QUI TOURNE DESSUS</text>
-<text x="30" y="188" font-family="ui-monospace,monospace" font-size="12.5" fill="#6e6e6e">Qu'arrive-t-il quand une composante vieillit ?</text>
-<text x="670" y="182" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="26" fill="#101010">Vendredi 17 h</text>
-<line x1="30" y1="212" x2="670" y2="212" stroke="#efefef" stroke-width="1"/>
-<text x="30" y="252" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1.6" fill="#0b6a63">LA MACHINE ELLE-MÊME</text>
-<text x="30" y="276" font-family="ui-monospace,monospace" font-size="12.5" fill="#6e6e6e">Combien de fois ai-je le droit de me tromper ?</text>
-<text x="670" y="270" text-anchor="end" font-family="Archivo,Helvetica,Arial,sans-serif" font-weight="700" font-size="26" fill="#101010">150 fois</text>
-<line x1="30" y1="300" x2="670" y2="300" stroke="#101010" stroke-width="1.5"/>
-<text x="30" y="330" font-family="ui-monospace,monospace" font-size="12.5" fill="#6e6e6e">Aucune des trois questions ne porte sur le code.</text>
-</svg>
-</div>
+  <div class="diagram layers">
+    <p class="diagram-title">Trois couches, trois questions</p>
+    <ol reversed>
+      <li><span class="number" aria-hidden="true">3</span><strong>De l’idée à l’environnement</strong><span>Combien de temps avant le premier écran ?<b>Dix lignes de configuration</b></span></li>
+      <li><span class="number" aria-hidden="true">2</span><strong>Ce qui tourne dessus</strong><span>Qu’arrive-t-il quand une composante vieillit ?<b>Vérification le vendredi à 17 h</b></span></li>
+      <li><span class="number" aria-hidden="true">1</span><strong>La machine elle-même</strong><span>Combien de fois ai-je le droit de me tromper ?<b>Plus de 150 reconstructions</b></span></li>
+    </ol>
+  </div>
+  <figcaption>Aucune des trois questions ne porte sur le code.</figcaption>
 </figure>
 
-**La machine elle-même.** Elle se reconstruit d'une commande. Je l'ai détruite et rebâtie
-plus de cent cinquante fois en deux ans — une fois tous les cinq jours — et c'est
+**La machine elle-même.** Elle se reconstruit d’une commande. Je l’ai détruite et rebâtie
+plus de cent cinquante fois en deux ans — une fois tous les cinq jours — et c’est
 précisément ce qui me donne le droit de me tromper. Une équipe qui ne peut pas tout
-recommencer n'essaie rien.
+recommencer n’essaie rien.
 
 **Ce qui tourne dessus.** Une vingtaine de composantes communes que toute application finit
-par exiger : base de données, certificats, surveillance, gestion des mots de passe,
+par exiger : base de données, certificats, surveillance, gestion des mots de passe,
 contrôle des accès. Elles sont montées une fois, pas à chaque projet. Et tous les vendredis
-à 17 h, un agent vérifie si l'une d'elles a vieilli, lit ce que ses auteurs ont publié
+à 17 h, un agent vérifie si l’une d’elles a vieilli, lit ce que ses auteurs ont publié
 depuis, et me propose la mise à jour avec un résumé de ce qui risque de casser. Le 21 mars,
-il en a monté dix-neuf d'un coup.
+il en a monté dix-neuf d’un coup.
 
-**De l'idée à l'environnement.** Un fichier de dix lignes : le nom du produit, le
-responsable, le code de facturation. Le reste apparaît tout seul — l'environnement,
-l'adresse, les certificats, la chaîne de déploiement.
+**De l’idée à l’environnement.** Un fichier de dix lignes : le nom du produit, le
+responsable, le code de facturation. Le reste apparaît tout seul — l’environnement,
+l’adresse, les certificats, la chaîne de déploiement.
 
-Ces mêmes dix lignes ont servi à monter l'environnement d'une plateforme d'orchestration
-d'agents. Et celui d'une petite application pour suivre l'apprentissage de la propreté de
+Ces mêmes dix lignes ont servi à monter l’environnement d’une plateforme d’orchestration
+d’agents. Et celui d’une petite application pour suivre l’apprentissage de la propreté de
 mon garçon.
 
-C'est le meilleur argument que j'aie. Le coût d'accueillir une nouvelle idée est devenu
-indépendant de la taille de l'idée.
+C’est le meilleur argument que j’aie. Le coût d’accueillir une nouvelle idée est devenu
+indépendant de la taille de l’idée.
 
-## « Ça existe déjà, ça s'appelle Vercel »
+## « Ça existe déjà, ça s’appelle Vercel »
 
-C'est l'objection juste, et il faut y répondre.
+C’est l’objection juste, et il faut y répondre.
 
-Oui. Pour une application web neuve, sans passé, qui ne parle à rien d'autre qu'à
+Oui. Pour une application web neuve, sans passé, qui ne parle à rien d’autre qu’à
 elle-même, ces services sont excellents et ma pile est démesurée. Je le dirai moi-même à
 quiconque se trouve dans cette situation.
 
 Ils cessent de répondre le jour où le logiciel doit toucher à quelque chose. Lire le
 système comptable installé au sous-sol. Parler à une machine sur le plancher de production.
-Interroger une base de données que plus personne n'ose migrer. Garder les données au
+Interroger une base de données que plus personne n’ose migrer. Garder les données au
 Québec. Survivre à un audit.
 
-C'est-à-dire : le jour où on parle d'une vraie PME, avec vingt ans d'histoire derrière
+C’est-à-dire : le jour où on parle d’une vraie PME, avec vingt ans d’histoire derrière
 elle.
 
-Je ne compétitionne pas avec ces services. Je sers les entreprises qu'ils ne peuvent pas
+Je ne compétitionne pas avec ces services. Je sers les entreprises qu’ils ne peuvent pas
 servir.
 
 ## Ce que ça change pour vous
 
 Si vous dirigez une entreprise de trente ou de cent personnes, on vous a probablement déjà
-dit qu'un logiciel sur mesure était hors de prix. C'était vrai. Ça ne l'est plus tout à
-fait — mais pas pour la raison qu'on vous donne.
+dit qu’un logiciel sur mesure était hors de prix. C’était vrai. Ça ne l’est plus tout à
+fait — mais pas pour la raison qu’on vous donne.
 
-Ce n'est pas parce que l'intelligence artificielle écrit du code. C'est parce que tout ce
-qu'il y a autour du code peut maintenant être monté une seule fois et servir indéfiniment.
+Ce n’est pas parce que l’intelligence artificielle écrit du code. C’est parce que tout ce
+qu’il y a autour du code peut maintenant être monté une seule fois et servir indéfiniment.
 
-Ce qui coûte cher, aujourd'hui, ce n'est plus de construire. C'est de savoir quoi
-construire, et d'être encore là dans trois ans pour l'entretenir.
+> Ce qui coûte cher, aujourd’hui, ce n’est plus de construire. C’est de savoir quoi
+construire, et d’être encore là dans trois ans pour l’entretenir.
 
-Je n'ai pas de leçon à donner sur le premier point : j'ai perdu seize jours cet été à
-construire quelque chose dont je n'avais pas besoin.
+Je n’ai pas de leçon à donner sur le premier point : j’ai perdu seize jours cet été à
+construire quelque chose dont je n’avais pas besoin.
 
-Sur le deuxième, j'ai deux ans de preuves et cinquante-quatre jours de silence.
+<p class="closing">Sur le deuxième, j’ai deux ans de preuves et cinquante-quatre jours de silence.</p>

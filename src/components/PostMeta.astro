@@ -1,0 +1,27 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { ui, type Lang } from '@/i18n/ui';
+import { formatDate, readingTime } from '@/lib/blog';
+
+interface Props {
+  post: CollectionEntry<'blog'>;
+  lang: Lang;
+  compact?: boolean;
+}
+const { post, lang, compact } = Astro.props;
+const { pubDate, updatedDate, draft } = post.data;
+const t = ui[lang].blog;
+---
+
+<div class="post-meta">
+  <time datetime={pubDate.toISOString()}>{formatDate(pubDate, lang, compact)}</time>
+  <span>
+    {readingTime(post.body)} {t.readingTime}
+  </span>
+  {updatedDate && !compact && (
+    <span>
+      {t.updated} <time datetime={updatedDate.toISOString()}>{formatDate(updatedDate, lang)}</time>
+    </span>
+  )}
+  {draft && <strong>{t.draft}</strong>}
+</div>

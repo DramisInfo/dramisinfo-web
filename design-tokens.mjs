@@ -6,13 +6,20 @@
  * soit le cadre choisi, il hérite de la même identité visuelle en important ce
  * fichier — aucune duplication de couleurs ni de typographie.
  *
- * Les valeurs viennent du guide de marque DramisInfo v1.1 (août 2026), qui fait
- * autorité sur toute décision visuelle. Ne rien ajouter ici sans l'y retrouver.
+ * Les styles V3 de la vitrine étendent la palette historique.
  */
 
 export const tokens = {
   color: {
-    // Papier — fonds. Le crème du guide, jamais un blanc pur en pleine page.
+    coal: '#102024',
+    onyx: '#061619',
+    night: '#093634',
+    footer: '#072424',
+    shade: '#466065',
+    storm: '#536669',
+    mint: '#58e1ce',
+    mist: '#eff6f5',
+    line: '#d1e3e0',
     paper:  '#fbfaf7',
     paper2: '#f4f2ed',
     paper3: '#ebe8e1',
@@ -28,9 +35,6 @@ export const tokens = {
     ruleLight: '#efefef',
     ruleDark:  '#3a3a3a',
 
-    // Sarcelle — l'accent unique. Jamais un fond de grande surface : il marque
-    // un état actif, un lien, un chiffre-clé, la moitié du mark.
-    //
     // ATTENTION CONTRASTE : `accent` ne donne que 3.8:1 sur le papier. Il est
     // réservé au texte de 19 px et plus (ou au 700 gras) et aux aplats. Pour
     // tout texte coloré plus petit, utiliser `accent-deep` (5.9:1).
@@ -46,16 +50,16 @@ export const tokens = {
   },
 
   font: {
-    display: "'Archivo', 'Helvetica Neue', Arial, sans-serif",
-    body:    "'Archivo', 'Helvetica Neue', Arial, sans-serif",
+    display: "'Archivo Variable', 'Helvetica Neue', Arial, sans-serif",
+    body:    "'Archivo Variable', 'Helvetica Neue', Arial, sans-serif",
     mono:    "'IBM Plex Mono', Consolas, 'Courier New', monospace",
   },
 
-  // Le guide interdit tout rayon : angles vifs, toujours.
   radius: {
     none: '0',
-    sm:   '0',
-    md:   '0',
+    sm: '6px',
+    md: '9px',
+    lg: '12px',
   },
 };
 
@@ -91,7 +95,7 @@ export default {
       },
       maxWidth: {
         prose: '68ch',
-        page:  '1180px',
+        page:  '1240px',
       },
       transitionDuration: {
         DEFAULT: '120ms',

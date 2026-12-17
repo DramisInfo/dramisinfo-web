@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#101010"/>
+  <rect width="1200" height="630" fill="#061619"/>
 
   <rect x="88" y="80" width="34" height="34" fill="#fbfaf7"/>
   <rect x="122" y="80" width="34" height="34" fill="#23bdb1"/>
@@ -11,9 +11,9 @@
 
   <line x1="88" y1="196" x2="1112" y2="196" stroke="#fbfaf7" stroke-opacity="0.25" stroke-width="2"/>
 
-  <text x="88" y="366" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="78" fill="#fbfaf7">Le système</text>
-  <text x="88" y="456" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="78" fill="#23bdb1">vous appartient.</text>
+  <text x="88" y="366" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="78" fill="#fbfaf7">Frédéric Morais-Simard</text>
+  <text x="88" y="456" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="56" fill="#23bdb1">Architecte de systèmes</text>
 
   <line x1="88" y1="516" x2="1112" y2="516" stroke="#fbfaf7" stroke-opacity="0.25" stroke-width="2"/>
-  <text x="88" y="560" font-family="Consolas, monospace" font-size="22" letter-spacing="3" fill="#fbfaf7" fill-opacity="0.7">L'ASSOMPTION &#183; LANAUDIÈRE</text>
+  <text x="88" y="560" font-family="Consolas, monospace" font-size="22" letter-spacing="3" fill="#fbfaf7" fill-opacity="0.7">NOTES DE TERRAIN &#183; DRAMISINFO.COM</text>
 </svg>
