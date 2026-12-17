@@ -13,7 +13,7 @@
       "sizes": "512x512"
     }
   ],
-  "theme_color": "#101010",
-  "background_color": "#fbfaf7",
+  "theme_color": "#061619",
+  "background_color": "#ffffff",
   "display": "standalone"
 }

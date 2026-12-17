@@ -1,6 +1,7 @@
 ---
 title: "J'ai passé deux ans à régler un problème que personne n'avait encore"
 description: "Un vendredi soir d'août 2024, je tournais un bouton dans mon sous-sol sans savoir pourquoi. Deux ans plus tard, les agents écrivent une application en une nuit — et c'est exactement là que le vrai problème commence."
+cover: /images/blog/cadran.webp
 pubDate: 2026-08-24
 lang: fr
 draft: false
@@ -13,7 +14,7 @@ tags:
 Le vendredi 2 août 2024, entre 20 h et 21 h, j'ai poussé vingt-huit fois le même projet.
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<div tabindex="0" class="scroll-figure">
 <svg viewBox="0 0 700 514" role="img" aria-labelledby="ttl-log desc-log" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="ttl-log">Ce que changeait chacun des essais du vendredi 2 août 2024, de 20 h 02 à 21 h 02</title>
 <desc id="desc-log">Première demi-heure : une machine écrite à la main devient un gabarit paramétrable capable de se répéter. Seconde demi-heure : recherche du nombre maximal de machines créées d'un seul coup, de 6 à 20, avec une réduction de la mémoire par machine de 4 Go à 1 Go pour y arriver.</desc>
@@ -98,7 +99,7 @@ C'est la seule partie de cette histoire qui est allée vite. Le reste a pris deu
 ## Puis il ne s'est rien passé pendant dix-sept mois
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<div tabindex="0" class="scroll-figure">
 <svg viewBox="0 0 700 372" role="img" aria-labelledby="ttl-hist desc-hist" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="ttl-hist">Activité mensuelle sur le projet d'infrastructure, d'août 2024 à août 2026</title>
 <desc id="desc-hist">Un pic de 1 397 changements au premier mois, puis dix-sept mois de très faible activité incluant un mois complet à zéro, puis un second pic en février et mars 2026, puis un retour au calme.</desc>
@@ -199,7 +200,7 @@ Le laboratoire règle l'aval. Les seize jours d'août m'ont enseigné l'amont, �
 ## Les trois choses qui séparent une idée d'un écran
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<div tabindex="0" class="scroll-figure">
 <svg viewBox="0 0 700 358" role="img" aria-labelledby="ttl-lay desc-lay" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="ttl-lay">Les trois couches automatisées et la question d'affaires que chacune règle</title>
 <desc id="desc-lay">De l'idée à l'environnement : dix lignes. L'entretien des composantes : tous les vendredis à 17 h. Le droit de se tromper sur la machine elle-même : plus de cent cinquante reconstructions complètes.</desc>

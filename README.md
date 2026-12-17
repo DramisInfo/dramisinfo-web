@@ -1,6 +1,6 @@
 # dramisinfo-web
 
-Site vitrine de **DramisInfo** — systèmes sur mesure pour les PME du Québec.
+Site personnel et blogue de **Frédéric Morais-Simard** sous la marque DramisInfo.
 
 Astro 5 · Tailwind 3 · Netlify. Français (défaut) et anglais.
 
@@ -10,7 +10,9 @@ npm run dev      # http://localhost:4321
 npm run build
 ```
 
-Le contenu rédactionnel vit dans `src/i18n/ui.ts`.
-Les couleurs et les fontes vivent dans `design-tokens.mjs`.
+Les textes de l’interface sont dans `src/i18n/ui.ts`. Pour publier un billet,
+dupliquer [le gabarit](src/content/blog/gabarit.md) dans `src/content/blog/`.
+Les images se trouvent dans `public/images/`.
 
-Voir [CLAUDE.md](CLAUDE.md) pour le positionnement, les règles de contenu et l'identité visuelle.
+La palette et les polices sont définies dans `design-tokens.mjs`.
+La police Archivo est servie par le site. Netlify construit `dist/` avec Node 22.

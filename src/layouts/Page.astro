@@ -1,28 +1,25 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
+import BaseLayout from './BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import Hero from '@/components/Hero.astro';
-import Explore from '@/components/Explore.astro';
 import Latest from '@/components/Latest.astro';
-import WhyNow from '@/components/WhyNow.astro';
 import Profile from '@/components/Profile.astro';
-import Contact from '@/components/Contact.astro';
 import Footer from '@/components/Footer.astro';
 import { ui, type Lang } from '@/i18n/ui';
 
-interface Props { lang: Lang }
+interface Props {
+  lang: Lang;
+}
 const { lang } = Astro.props;
-const t = ui[lang];
+const { title, description } = ui[lang].meta;
 ---
-<BaseLayout lang={lang} title={t.meta.title} description={t.meta.description}>
-  <Header lang={lang} />
+
+<BaseLayout lang={lang} title={title} description={description}>
+  <Header lang={lang} overlay />
   <main id="main">
     <Hero lang={lang} />
-    <Explore lang={lang} />
     <Latest lang={lang} />
-    <WhyNow lang={lang} />
     <Profile lang={lang} />
-    <Contact lang={lang} />
   </main>
-  <Footer lang={lang} />
+  <Footer lang={lang} contact />
 </BaseLayout>

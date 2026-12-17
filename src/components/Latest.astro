@@ -1,42 +1,189 @@
 ---
-import SectionHead from './SectionHead.astro';
+import { getPosts, blogPath } from '@/lib/blog';
 import { ui, type Lang } from '@/i18n/ui';
-import { getPosts, readingTime, formatDate } from '@/lib/blog';
-interface Props { lang: Lang }
-const { lang } = Astro.props;
-const t = ui[lang].latest;
-const b = ui[lang].blog;
-const base = lang === 'fr' ? '/blogue/' : '/en/blog/';
-// Les trois plus récents : la page d'accueil donne envie de lire, l'index fait le reste.
-const posts = (await getPosts(lang)).slice(0, 3);
----
-<section id="ecrits" class="border-b border-rule py-20 md:py-28">
-  <div class="page">
-    <SectionHead num={t.num} label={t.label} title={t.title} lead={t.lead} />
+import Icon from './Icon.astro';
+import PostMeta from './PostMeta.astro';
 
-    <div class="grid gap-x-10 md:grid-cols-[7rem_1fr]">
-      <div></div>
-      <div class="mt-12">
-        {posts.length === 0 ? (
-          <p class="font-mono text-[13px] text-ink-3">{t.empty}</p>
-        ) : (
-          <ol>
-            {posts.map((post) => (
-              <li data-reveal class="border-t border-rule last:border-b">
-                <a href={`${base}${post.id}/`} class="group block py-7">
-                  <p class="font-mono text-[11.5px] uppercase tracking-label text-ink-3 tnum">
-                    <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate, lang)}</time>
-                    <span class="mx-2 text-ink-4">·</span>{readingTime(post.body)} {b.readingTime}
-                  </p>
-                  <h3 class="mt-2 text-[21px] font-semibold leading-snug transition-colors group-hover:text-accent-deep">{post.data.title}</h3>
-                  <p class="mt-2 max-w-prose text-[15.5px] leading-relaxed text-ink-3">{post.data.description}</p>
-                </a>
-              </li>
-            ))}
-          </ol>
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang].blog;
+const local = await getPosts(lang);
+const fallback = lang === 'en' && !local.length;
+const posts = fallback ? await getPosts('fr') : local;
+const base = blogPath(fallback ? 'fr' : lang);
+---
+
+<section id="ecrits" class="page">
+  <h2>{t.title}</h2>
+  {posts.length > 0 && (
+    <a class="text-link" href={base}>
+      {t.backToList}
+      <Icon name="right" />
+    </a>
+  )}
+  {(fallback || !posts.length) && <p class="note">{t.empty}</p>}
+  <div class="stories">
+    {posts.slice(0, 4).map((post, i) => (
+      <a class:list={['story', { featured: i === 0 }]} href={base + post.id + '/'}>
+        {post.data.cover && (
+          <div class="picture">
+            <img src={post.data.cover} width="762" height="506" loading="lazy" alt="" />
+            {!i && <span>{t.featured}</span>}
+          </div>
         )}
-        <a href={base} class="btn-ghost mt-10">{t.all}</a>
-      </div>
-    </div>
+        <div>
+          <PostMeta {post} {lang} compact={i > 0} />
+          <h3 lang={post.data.lang}>{post.data.title}</h3>
+          {!i && <p lang={post.data.lang}>{post.data.summary ?? post.data.description}</p>}
+        </div>
+      </a>
+    ))}
   </div>
 </section>
+<style>
+  section {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding-block: 68px 86px;
+  }
+  .note {
+    grid-column: 1/-1;
+    margin-top: 14px;
+  }
+  .stories {
+    grid-column: 1/-1;
+    margin-top: 38px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) 1fr;
+    gap: 32px 5%;
+  }
+  .story {
+    display: flex;
+    align-items: center;
+    gap: clamp(16px, 2vw, 27px);
+  }
+  .story:hover {
+    text-decoration: none;
+  }
+  .story:hover h3 {
+    color: var(--accentDeep);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+  .picture {
+    position: relative;
+    flex: 0 0 33.4%;
+    aspect-ratio: 188/154;
+  }
+  img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  .picture span {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    background: white;
+    color: var(--accentDeep);
+    padding: 6px 12px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .picture span::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+    margin: 0 7px 2px 0;
+  }
+  h3 {
+    margin-top: 14px;
+    font-size: clamp(20px, 1.75vw, 25px);
+    line-height: 1.16;
+    text-wrap: pretty;
+  }
+  .story:not(.featured) :global(.post-meta) {
+    font-size: 14px;
+  }
+  .featured {
+    grid-row: 1/4;
+    display: block;
+  }
+  .featured:only-child {
+    grid-column: span 2;
+    max-width: 720px;
+  }
+  .featured .picture {
+    aspect-ratio: 618/328;
+    margin-bottom: 21px;
+  }
+  .featured h3 {
+    font-size: clamp(26px, 2.5vw, 36px);
+    letter-spacing: -0.034em;
+    text-wrap: balance;
+  }
+  .featured p {
+    margin-top: 14px;
+    color: var(--shade);
+  }
+  @media (max-width: 1000px) {
+    section {
+      grid-template-columns: 1fr;
+      padding-block: 43px;
+    }
+    .text-link {
+      order: 3;
+      justify-self: start;
+      padding: 12px 18px;
+      border-radius: 9px;
+      border: 1px solid var(--accent);
+      margin-top: 35px;
+    }
+    .stories {
+      grid-template-columns: 1fr;
+      gap: 34px;
+      margin-top: 26px;
+    }
+    .story {
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .picture {
+      flex-basis: clamp(85px, 25vw, 180px);
+      aspect-ratio: 1;
+    }
+    .featured {
+      grid-row: auto;
+    }
+    .featured .picture {
+      aspect-ratio: 331/194;
+      margin-bottom: 16px;
+    }
+    .picture span {
+      top: 12px;
+      left: 12px;
+    }
+    .story:not(.featured) :global(.post-meta) {
+      font-size: 13px;
+    }
+    h3 {
+      font-size: clamp(19px, 3.6vw, 25px);
+      margin-top: 9px;
+    }
+  }
+  @media (max-width: 580px) {
+    .featured p {
+      display: none;
+    }
+  }
+</style>

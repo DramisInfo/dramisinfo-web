@@ -1,6 +1,7 @@
 ---
 title: "Tout était vert. Rien ne fonctionnait."
 description: "Seize jours, 478 commits, 28 000 lignes que je n'ai pas écrites, et un backlog rédigé d'avance. Tout a fonctionné exactement comme prévu, et le résultat était inutilisable."
+cover: /images/blog/feu-vert.webp
 pubDate: 2026-08-23
 lang: fr
 draft: false
@@ -14,7 +15,7 @@ d'orchestration d'agents : répartition des tâches, moteur de politiques, jour
 d'audit, persistance, file d'attente pour les échecs, console d'opérateur.
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<div tabindex="0" class="scroll-figure">
 <svg viewBox="0 0 700 304" role="img" aria-labelledby="ttl-inv desc-inv" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="ttl-inv">Inventaire de ce qui a été construit du 2 au 18 août 2026</title>
 <desc id="desc-inv">Seize jours, 478 commits, 28 000 lignes de code, neuf programmes, cinq dépôts, quatorze chaînes de vérification automatique. Et zéro ligne écrite par moi.</desc>
@@ -70,7 +71,7 @@ nouvelle story était parfaitement légitime *compte tenu de la précédente*. A
 remontait à un besoin humain. Le backlog se nourrissait de lui-même.
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<div tabindex="0" class="scroll-figure">
 <svg viewBox="0 0 700 366" role="img" aria-labelledby="t-loop d-loop" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="t-loop">Le backlog se nourrit de lui-même</title>
 <desc id="d-loop">Chaque composant construit fait apparaître le besoin du suivant, et le dernier relance le premier. Aucune de ces demandes ne remonte à un besoin humain.</desc>
@@ -98,7 +99,7 @@ cohérence n'est pas la justesse. Rien, dans la mise en forme, ne trahit la diff
 ## Tout était vert
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<div tabindex="0" class="scroll-figure">
 <svg viewBox="0 0 698 128" role="img" aria-labelledby="ttl-vert desc-vert" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="ttl-vert">Seize jours de chaînes d'intégration au vert, puis le premier usage réel</title>
 <desc id="desc-vert">Du 2 au 18 août 2026, chaque journée affiche une chaîne d'intégration réussie. Le 21 août, la première utilisation réelle du système échoue.</desc>
@@ -169,7 +170,7 @@ instruments répondent tous à la même question — *est-ce conforme ?* — et
 répond à l'autre : *est-ce que ça devait exister ?*
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<div tabindex="0" class="scroll-figure">
 <svg viewBox="0 0 700 332" role="img" aria-labelledby="t-pile d-pile" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="t-pile">Quatre couches de vérification répondent toutes à la même question</title>
 <desc id="d-pile">Les tests, la revue de code, la chaîne de vérification et le déploiement vérifient tous la conformité. Aucun dispositif ne vérifie si la chose devait exister.</desc>

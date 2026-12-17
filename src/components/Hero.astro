@@ -1,42 +1,199 @@
 ---
+import Icon from './Icon.astro';
 import { ui, type Lang } from '@/i18n/ui';
-interface Props { lang: Lang }
+interface Props {
+  lang: Lang;
+}
 const { lang } = Astro.props;
-const t = ui[lang].hero;
-const blog = lang === 'fr' ? '/blogue/' : '/en/blog/';
+const t = ui[lang];
 ---
-<section class="border-b border-rule">
-  <div class="page grid gap-x-10 py-20 md:grid-cols-[7rem_1fr] md:py-28">
-    <p class="mb-6 font-mono text-[11px] uppercase tracking-label text-ink-3 md:mb-0 md:pt-3">
-      {t.label}
-    </p>
 
-    <div>
-      <h1 data-reveal class="max-w-[19ch] text-[40px] font-bold leading-[1.05] sm:text-[58px] lg:text-[68px]">
-        {t.titleA} <span class="text-accent">{t.titleAccent}</span> {t.titleB}
-      </h1>
-
-      <p data-reveal class="mt-8 max-w-prose text-[18px] leading-relaxed text-ink-2">
-        {t.lead}
-      </p>
-
-      <div data-reveal class="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
-        <a href={blog} class="btn-primary">{t.ctaPrimary}</a>
-        <a href="#profil" class="btn-ghost">{t.ctaSecondary}</a>
-      </div>
-
-      {t.note && <p data-reveal class="mt-5 font-mono text-[12px] text-ink-3">{t.note}</p>}
-
-      <dl data-reveal class="mt-16 grid gap-px border border-rule bg-rule sm:grid-cols-3">
-        {t.stats.map((s) => (
-          <div class="bg-paper px-5 py-6">
-            <dt class="font-display text-[34px] font-bold leading-none tracking-tight text-ink tnum">
-              {s.value}{s.unit && <span class="ml-1.5 text-[15px] font-medium text-accent-deep">{s.unit}</span>}
-            </dt>
-            <dd class="mt-3 text-[14px] leading-snug text-ink-3">{s.caption}</dd>
-          </div>
-        ))}
-      </dl>
+<section class="hero">
+  <div class="page">
+    <p class="role">{t.hero.role}</p>
+    <h1>
+      Frédéric
+      <br />
+      Morais-Simard
+    </h1>
+    <p class="lead">{t.hero.lead}</p>
+    <div class="actions">
+      <a class="btn-mint" href="#ecrits">
+        {t.hero.read}
+        <Icon name="down" />
+      </a>
+      <a class="text-link" href="#profil">
+        {t.profile.title}
+        <Icon name="right" />
+      </a>
+    </div>
+  </div>
+  <div class="scene">
+    <div class="office">
+      <img src="/images/bureau.webp" width="1254" height="1254" fetchpriority="high" alt={t.hero.alt} />
+      <img class="graph" src="/images/agent-graph.webp" width="144" height="92" alt="" />
     </div>
   </div>
 </section>
+<style>
+  .hero {
+    background: var(--onyx);
+    color: white;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .page {
+    padding-block: clamp(150px, 13vw, 188px) clamp(72px, 6.5vw, 94px);
+  }
+  .role {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 19px;
+    font-weight: 500;
+    color: var(--mint);
+  }
+  .role::before {
+    content: '';
+    width: 36px;
+    height: 2px;
+    background: var(--accentInv);
+  }
+  h1 {
+    font-size: clamp(48px, 6.12vw, 88px);
+    line-height: 1.01;
+    letter-spacing: -0.049em;
+    margin: 20px 0 0 -0.05em;
+  }
+  .lead {
+    margin: 40px 0;
+    max-width: min(39vw, 545px);
+    color: #e6eeec;
+    font-size: clamp(18px, 1.46vw, 21px);
+    line-height: 1.48;
+  }
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    font-size: 18px;
+  }
+  .btn-mint {
+    min-height: 56px;
+    font-size: inherit;
+  }
+  .text-link {
+    color: white;
+  }
+  .text-link:hover {
+    color: var(--mint);
+  }
+  .scene {
+    position: absolute;
+    inset: 0 0 0 max(46.67%, 50% - 48px);
+    z-index: -1;
+    display: grid;
+    grid-template: 100% / 100%;
+    place-items: center;
+    overflow: hidden;
+  }
+  .scene::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, var(--onyx), transparent 19%), linear-gradient(#030f12cc, transparent 24%);
+  }
+  .office {
+    position: relative;
+    width: 100%;
+  }
+  .office img:first-child {
+    width: 100%;
+  }
+  /* Coordonnées relatives au carré d'origine, indépendantes du recadrage de la scène. */
+  .graph {
+    position: absolute;
+    left: 45.96%;
+    top: 45.4%;
+    width: 14.58%;
+    height: 9.36%;
+  }
+  @media (max-width: 1250px) and (min-width: 801px) {
+    .office {
+      mask-image: linear-gradient(transparent, black 23%, black 83%, transparent);
+    }
+    .scene::after {
+      background:
+        linear-gradient(90deg, var(--onyx), transparent 20%), linear-gradient(var(--onyx), transparent 31%);
+    }
+    .page {
+      padding-block: 143px 70px;
+    }
+    .lead {
+      margin-block: 30px;
+    }
+    .actions {
+      gap: 18px;
+      font-size: 16px;
+    }
+    .btn-mint {
+      padding-inline: 16px;
+      gap: 12px;
+    }
+  }
+  @media (min-width: 1600px) {
+    .scene {
+      max-width: 940px;
+      right: auto;
+      width: 54%;
+    }
+    .scene::after {
+      background:
+        linear-gradient(90deg, var(--onyx), transparent 18%, transparent 85%, var(--onyx)),
+        linear-gradient(#030f12df, transparent 26%);
+    }
+  }
+  @media (max-width: 800px) {
+    .page {
+      padding-block: 101px 0;
+    }
+    .role {
+      font-size: 16px;
+      gap: 12px;
+    }
+    .role::before {
+      width: 26px;
+    }
+    h1 {
+      font-size: min(13.3vw, 72px);
+    }
+    .lead {
+      max-width: 550px;
+      font-size: 17px;
+      margin: 21px 0 30px;
+    }
+    .actions {
+      gap: clamp(10px, 5vw, 30px);
+      font-size: clamp(14px, 4.2vw, 17px);
+      flex-wrap: wrap;
+    }
+    .actions a {
+      gap: 12px;
+    }
+    .btn-mint {
+      padding: 0 16px;
+      min-height: 48px;
+    }
+    .scene {
+      position: relative;
+      inset: auto;
+      margin-top: -82px;
+      max-height: 525px;
+    }
+    .scene::after {
+      background: linear-gradient(var(--onyx), transparent 36%);
+    }
+  }
+</style>

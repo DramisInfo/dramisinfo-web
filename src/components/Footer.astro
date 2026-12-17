@@ -1,37 +1,136 @@
 ---
 import Logo from './Logo.astro';
-import { ui, coords, type Lang } from '@/i18n/ui';
-interface Props { lang: Lang }
-const { lang } = Astro.props;
-const t = ui[lang].footer;
-const year = new Date().getFullYear();
+import Icon from './Icon.astro';
+import { coords, ui, type Lang } from '@/i18n/ui';
+interface Props {
+  lang: Lang;
+  contact?: boolean;
+}
+const { lang, contact = false } = Astro.props;
+const t = ui[lang];
+const home = lang === 'fr' ? '/' : '/en/';
 ---
-<footer class="bg-ink py-14 text-white">
-  <div class="page flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
-    <div>
-      <Logo class="text-[19px]" tone="paper" />
-      <p class="mt-2 text-[14px] text-white/55">{t.tagline}</p>
-      <p class="mt-4 font-mono text-[12.5px] text-white/70">
-        {coords.phone && (
-          <>
-            <a href={coords.phoneHref} class="hover:text-accent-inv">{coords.phone}</a>
-            <span class="mx-2 text-white/30">·</span>
-          </>
-        )}
-        <a data-eu={coords.emailUser} data-ed={coords.emailDomain} class="hover:text-accent-inv"></a>
-      </p>
+
+<footer>
+  <div class="page">
+    {contact && (
+      <section id="contact">
+        <div>
+          <h2>{t.contact.title}</h2>
+          <p>{t.contact.lead}</p>
+        </div>
+        <div class="actions">
+          <a class="btn-mint" data-eu={coords.emailUser} data-ed={coords.emailDomain}>
+            {t.contact.email}
+            <Icon name="out" />
+          </a>
+          <a class="btn-outline" href={coords.linkedin}>
+            LinkedIn
+            <Icon name="out" />
+          </a>
+        </div>
+      </section>
+    )}
+    <div class="bottom">
+      <a href={home} aria-label="DramisInfo">
+        <Logo class="wordmark" tone="paper" />
+      </a>
+      <p>© {new Date().getFullYear()} Frédéric Morais-Simard</p>
+      {!contact && <a href={home + '#contact'}>{t.nav.cta}</a>}
+      <button type="button" data-consent-open hidden>
+        {t.consent.manage}
+      </button>
+      <a href={lang === 'fr' ? '/rss.xml' : '/en/rss.xml'}>{t.blog.rss}</a>
+      {!contact && (
+        <a href="#top">
+          {t.nav.top}
+          <Icon name="up" />
+        </a>
+      )}
     </div>
-    <p class="font-mono text-[11.5px] leading-relaxed text-white/40">
-      © {year} DramisInfo. {t.rights}<br />{t.made}
-      <button type="button" data-consent-open hidden class="ml-1 underline decoration-white/30 underline-offset-2 hover:text-accent-inv">· {ui[lang].consent.manage}</button>
-    </p>
   </div>
 </footer>
-
-<script is:inline>
-  document.querySelectorAll('a[data-eu][data-ed]').forEach((a) => {
-    const addr = a.dataset.eu + '@' + a.dataset.ed;
-    a.href = 'mailto:' + addr;
-    if (!a.textContent.trim()) a.textContent = addr;
-  });
+<script>
+  const email = document.querySelector<HTMLAnchorElement>('a[data-eu][data-ed]');
+  if (email) email.href = 'mailto:' + email.dataset.eu + '@' + email.dataset.ed;
 </script>
+<style>
+  footer {
+    background: var(--footer);
+    color: white;
+  }
+  section,
+  .bottom,
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+  }
+  section {
+    padding: 65px 0 49px;
+    justify-content: space-between;
+    border-bottom: 1px solid #ffffff30;
+  }
+  section p {
+    margin-top: 22px;
+    max-width: 535px;
+    font-size: 18px;
+    color: #cee2df;
+  }
+  .actions {
+    margin-right: 4%;
+  }
+  .actions a:not([href]) {
+    display: none;
+  }
+  .actions a {
+    min-width: 148px;
+    font-size: 17px;
+    min-height: 52px;
+    border-color: var(--accent);
+  }
+  .bottom {
+    padding-block: 28px;
+    font-size: 15px;
+    flex-wrap: wrap;
+  }
+  .bottom p {
+    margin-right: auto;
+    font-size: 14px;
+    color: #c3d6d3;
+  }
+  .bottom a {
+    display: inline-flex;
+    gap: 8px;
+  }
+  .bottom a:hover,
+  button:hover {
+    color: var(--mint);
+  }
+  @media (max-width: 900px) {
+    section {
+      display: block;
+      padding: 42px 0;
+    }
+    section p {
+      font-size: 17px;
+    }
+    .actions {
+      margin: 30px 0 0;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .actions a {
+      min-width: 0;
+      padding-inline: 16px;
+      gap: 12px;
+    }
+    .bottom {
+      gap: 18px;
+    }
+    .bottom p {
+      order: 1;
+      width: 100%;
+    }
+  }
+</style>

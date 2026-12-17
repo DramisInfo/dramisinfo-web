@@ -21,10 +21,13 @@ d'union, pas d'accents.
 | `title` | oui | Titre de l'article et titre de l'onglet |
 | `description` | oui | Résumé dans la liste, dans le fil RSS et pour Google |
 | `pubDate` | oui | Date de publication, format `AAAA-MM-JJ` |
-| `updatedDate` | non | Affichée en marge si l'article est révisé plus tard |
+| `updatedDate` | non | Date de révision affichée avec la date de publication |
+| `cover` | non | Chemin de l’image de couverture, par exemple `/images/blog/portes.webp` |
+| `summary` | non | Résumé pour l’accueil et la liste des articles, à la place de la description |
+| `related` | non | Nom du fichier sans extension à proposer en fin de lecture |
 | `lang` | non | `fr` par défaut. Un article `en` n'apparaît que sur `/en/blog/` |
 | `draft` | non | `true` garde l'article invisible en production |
-| `tags` | non | Liste facultative, affichée en marge |
+| `tags` | non | Mots-clés du billet |
 
 ## Sur les langues
 
@@ -34,8 +37,8 @@ t'oblige à tout traduire.
 
 ## Ce qui est mis en forme
 
-Les titres de niveau deux ouvrent une section avec un filet, comme ici. Le **gras** sert à
-appuyer, les [liens](https://dramisinfo.com) sont en minium souligné.
+Les titres de niveau deux alimentent le sommaire. Le **gras** sert à
+appuyer, les [liens](https://dramisinfo.com) sont soulignés.
 
 > Les citations prennent un filet vertical dans la marge.
 

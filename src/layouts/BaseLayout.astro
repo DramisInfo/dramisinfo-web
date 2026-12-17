@@ -1,7 +1,10 @@
 ---
+import '@fontsource-variable/archivo';
+import '@fontsource-variable/archivo/wght-italic.css';
 import '@/styles/global.css';
 import { ui, type Lang } from '@/i18n/ui';
 import Consent from '@/components/Consent.astro';
+import { blogPath } from '@/lib/blog';
 
 interface Props {
   lang: Lang;
@@ -11,8 +14,11 @@ interface Props {
 const { lang, title, description } = Astro.props;
 const t = ui[lang];
 const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://dramisinfo.com');
-const alternate = lang === 'fr' ? '/en/' : '/';
+const isBlog = canonical.pathname === blogPath(lang);
+const isHome = canonical.pathname === '/' || canonical.pathname === '/en/';
+const isArticle = !isBlog && canonical.pathname.startsWith(blogPath(lang));
 ---
+
 <!doctype html>
 <html lang={lang}>
   <head>
@@ -21,10 +27,23 @@ const alternate = lang === 'fr' ? '/en/' : '/';
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical.href} />
-    <link rel="alternate" hreflang={lang === 'fr' ? 'en' : 'fr'} href={new URL(alternate, canonical).href} />
-    <link rel="alternate" hreflang="x-default" href={new URL('/', canonical).href} />
+    {(isHome || isBlog) && (
+      <>
+        <link rel="alternate" hreflang="fr" href={new URL(isBlog ? blogPath('fr') : '/', canonical).href} />
+        <link
+          rel="alternate"
+          hreflang="en"
+          href={new URL(isBlog ? blogPath('en') : '/en/', canonical).href}
+        />
+        <link
+          rel="alternate"
+          hreflang="x-default"
+          href={new URL(isBlog ? blogPath('fr') : '/', canonical).href}
+        />
+      </>
+    )}
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={isArticle ? 'article' : 'website'} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content={lang === 'fr' ? 'fr_CA' : 'en_CA'} />
@@ -32,7 +51,7 @@ const alternate = lang === 'fr' ? '/en/' : '/';
     <meta property="og:image" content={new URL('/og.png', canonical).href} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={description} />
+    <meta property="og:image:alt" content="DramisInfo — Frédéric Morais-Simard, architecte de systèmes" />
     <meta property="og:site_name" content="DramisInfo" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={new URL('/og.png', canonical).href} />
@@ -48,55 +67,37 @@ const alternate = lang === 'fr' ? '/en/' : '/';
     <link rel="icon" href="/favicon-32.png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#101010" />
+    <meta name="theme-color" content="#061619" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    <script
+      type="application/ld+json"
+      is:inline
+      set:html={JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        name: 'Frédéric Morais-Simard',
+        jobTitle: lang === 'fr' ? 'Architecte de systèmes' : 'Systems architect',
+        description: description,
+        url: 'https://dramisinfo.com',
+        worksFor: { '@type': 'Organization', name: 'DramisInfo' },
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: "L'Assomption",
+          addressRegion: 'QC',
+          addressCountry: 'CA',
+        },
+      })}
     />
-
-    <script type="application/ld+json" is:inline set:html={JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'Person',
-      name: 'Frédéric Morais-Simard',
-      jobTitle: lang === 'fr' ? 'Architecte de systèmes' : 'Systems architect',
-      description: description,
-      url: 'https://dramisinfo.com',
-      worksFor: { '@type': 'Organization', name: 'DramisInfo' },
-      address: { '@type': 'PostalAddress', addressLocality: "L'Assomption", addressRegion: 'QC', addressCountry: 'CA' },
-    })} />
   </head>
 
-  <body>
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-ink focus:px-4 focus:py-2 focus:text-white">
+  <body id="top">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-ink focus:px-4 focus:py-2 focus:text-white"
+    >
       {lang === 'fr' ? 'Aller au contenu' : 'Skip to content'}
     </a>
     <slot />
     <Consent lang={lang} />
-
-    <script is:inline>
-      (() => {
-        const els = document.querySelectorAll('[data-reveal]');
-        if (!els.length) return;
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-          els.forEach((el) => el.classList.add('is-in'));
-          return;
-        }
-        const io = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((e) => {
-              if (e.isIntersecting) {
-                e.target.classList.add('is-in');
-                io.unobserve(e.target);
-              }
-            });
-          },
-          { rootMargin: '0px 0px -8% 0px', threshold: 0.05 }
-        );
-        els.forEach((el) => io.observe(el));
-      })();
-    </script>
   </body>
 </html>

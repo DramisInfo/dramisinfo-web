@@ -1,6 +1,7 @@
 ---
 title: "J'ai bâti deux fois l'étage que le marché allait démolir"
 description: "Deux plateformes arrêtées en trois ans, et une qui tourne encore. La différence n'était pas dans la qualité du travail — elle était visible avant même de commencer, et je ne savais pas la voir."
+cover: /images/blog/etages.webp
 pubDate: 2026-08-24
 lang: fr
 draft: false
@@ -34,7 +35,7 @@ Alors j'ai construit un moteur capable de faire tourner des équipes d'agents. P
 lendemain, j'en ai commencé un deuxième.
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<div tabindex="0" class="scroll-figure">
 <svg viewBox="0 0 700 296" role="img" aria-labelledby="ttl-run desc-run" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="ttl-run">Durée de vie des deux moteurs d'agents, août et septembre 2025</title>
 <desc id="desc-run">Le premier moteur, bâti sur Semantic Kernel, vit du 1er au 12 août 2025 : onze jours et 1 203 lignes. Le second, bâti sur Agno et commencé un jour après le premier, vit du 2 août au 14 septembre et atteint 12 964 lignes.</desc>
@@ -104,7 +105,7 @@ commence à voir un motif.
 ## Le motif
 
 <figure>
-<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+<div tabindex="0" class="scroll-figure">
 <svg viewBox="0 0 700 352" role="img" aria-labelledby="ttl-mot desc-mot" style="width:100%;min-width:660px;height:auto;background:#fbfaf7;border:1px solid #e6e6e6">
 <title id="ttl-mot">Trois projets, ce que chacun bâtissait et ce qu'il est devenu</title>
 <desc id="desc-mot">En 2025, une plateforme pour bâtir des agents, arrêtée après trois mois et 38 153 lignes. En 2026, une plateforme pour faire collaborer des agents, arrêtée après seize jours et 28 000 lignes. Depuis 2024, la fondation personnelle du laboratoire, toujours vivante après deux ans.</desc>
