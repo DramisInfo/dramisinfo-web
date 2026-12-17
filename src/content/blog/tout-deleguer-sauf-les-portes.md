@@ -1,8 +1,8 @@
 ---
 title: "Ça marche : 135 changements par semaine, et je garde les portes"
-description: "Deux mois, trois projets, 1 129 changements écrits par des agents et acceptés un par un. Après un échec en août, voici la façon de travailler qui tient : un dossier écrit avant le code, des écrans dessinés avant les spécifications, une équipe d'agents qui doit prouver son travail, et des portes que je garde moi-même."
+description: "Je bâtis une plateforme avec des partenaires spécialistes du domaine d’affaires. Je raconte comment je travaille avec les agents d’IA et comment j’ai évalué et accepté 1 129 changements en deux mois."
 cover: /images/blog/portes.webp
-summary: "En deux mois, mes agents ont proposé 1 129 changements. Je les ai acceptés un par un. Voici ce que j’ai changé depuis mon échec en août."
+summary: "Mes partenaires connaissent le métier. Moi, je développe la plateforme avec les agents. En deux mois, j’ai accepté 1 129 changements, un par un."
 related: tout-etait-vert
 pubDate: 2026-12-15
 lang: fr
@@ -15,7 +15,9 @@ tags:
 
 Un jour, mes agents m’ont proposé 35 changements. Ça m’a fait 35 décisions à prendre.
 
-En août, je leur avais fait bâtir une plateforme en seize jours. [Tout était vert. Rien ne fonctionnait.](/blogue/tout-etait-vert/) Les agents avaient construit exactement ce qu’on leur avait demandé. Personne n’avait vérifié si ça valait la peine de le faire.
+La plateforme, on la bâtit à plusieurs. Mes partenaires sont des spécialistes du domaine d’affaires. Moi, je m’occupe du développement avec les agents d’IA. C’est cette partie de notre travail que je vous raconte ici.
+
+En août, j’avais demandé à des agents de bâtir une plateforme. Seize jours plus tard, [tout était vert. Rien ne fonctionnait.](/blogue/tout-etait-vert/) Ils avaient construit exactement ce qu’on leur avait demandé. Personne n’avait vérifié si ça valait la peine de le faire.
 
 J’en ai tiré quelques règles et j’ai recommencé. Cette fois, ça marche.
 
@@ -25,7 +27,7 @@ Deux mois plus tard, les agents m’avaient proposé 1 129 changements. Je les 
 
 <figure>
   <div class="diagram stats">
-    <p class="diagram-title">Inventaire</p>
+    <p class="diagram-title">Le développement en chiffres</p>
     <p>Du 17 octobre au 15 décembre 2026</p>
     <dl>
       <div><dt>Jours</dt><dd>60</dd></div>
@@ -34,7 +36,7 @@ Deux mois plus tard, les agents m’avaient proposé 1 129 changements. Je les 
       <div><dt>Changements proposés par des agents</dt><dd>1 129</dd></div>
       <div><dt>Record en une journée, sur un seul projet</dt><dd>35</dd></div>
       <div><dt>Changements écrits par moi</dt><dd>0</dd></div>
-      <div><dt>Changements acceptés par quelqu’un d’autre que moi</dt><dd>0</dd></div>
+      <div><dt>Changements que j’ai acceptés</dt><dd>1 129</dd></div>
     </dl>
   </div>
 </figure>
@@ -53,9 +55,11 @@ Le 1er septembre, j’ai commencé par une étude de marché, une proposition de
 
 Tout ça vivait dans un dossier partagé. Le 17 octobre, quand je l’ai déménagé à côté du code, j’ai déplacé trois cents fichiers d’un coup.
 
-Pour qui construit-on cette plateforme ? Quel problème disparaît ? Qu’est-ce qu’elle doit faire et, surtout, qu’est-ce qu’elle ne fera pas ? Quelles règles s’appliquent ? Dans quel ordre peut-on avancer ? Le dossier répond à ces questions.
+Pour qui construit-on cette plateforme ? Quel problème disparaît ? Qu’est-ce qu’elle doit faire et, surtout, qu’est-ce qu’elle ne fera pas ? Quelles règles s’appliquent ? Dans quel ordre peut-on avancer ?
 
-J’y ai consigné 91 décisions, chacune avec sa raison. Les questions encore ouvertes, les risques et les hypothèses à vérifier ont aussi leur place.
+C’est là que l’expertise de mes partenaires entre en jeu. Ils connaissent le travail des gens qui vont se servir de la plateforme. À moi de traduire les besoins et les règles du métier en consignes assez précises pour qu’un agent sache quoi construire.
+
+Dans le dossier, j’ai consigné 91 décisions, chacune avec sa raison. Les questions encore ouvertes, les risques et les hypothèses à vérifier ont aussi leur place.
 
 J’y décris l’architecture sous plusieurs angles, des données à la sécurité, en passant par les accès, l’exécution et l’infrastructure. J’ai aussi écrit une trentaine de recettes pour les problèmes qui reviennent. Comment authentifier quelqu’un, garder une trace, lancer un traitement en arrière-plan ou appeler un service externe ?
 
@@ -113,7 +117,7 @@ C’est le rôle du planificateur dans une usine. Il ne lance pas un bon de trav
 
 Quand je lui demande où on en est, il me dit ce qui est terminé, ce qui peut commencer, ce qui bloque et quelles seraient les trois prochaines actions les plus utiles.
 
-C’est, je crois, le rôle le plus sous-estimé de toute l’équipe. Les agents qui codent vont vite. Celui qui s’assure qu’ils codent la bonne chose, dans le bon ordre, rend cette vitesse utile.
+C’est, je crois, le rôle le plus sous-estimé de l’équipe d’agents. Les agents qui codent vont vite. Celui qui s’assure qu’ils suivent le plan et travaillent dans le bon ordre rend cette vitesse utile.
 
 ## Une équipe, pas un agent
 
@@ -149,7 +153,7 @@ Et la recette surveille aussi ma file d’attente. Dès que huit changements att
 
 > La vitesse des agents se règle sur la mienne.
 
-Dans un atelier, on sépare depuis longtemps la fabrication d’une pièce de son contrôle. Ce que je trouve nouveau, c’est qu’une entreprise d’une seule personne puisse maintenant se l’offrir.
+Dans un atelier, on sépare depuis longtemps la fabrication d’une pièce de son contrôle. Avec les agents, je peux appliquer le même principe à chaque changement de code.
 
 ## Les garde-fous sont dans l’outil
 
@@ -163,14 +167,14 @@ L’outil vérifie aussi l’architecture. À chaque changement, il applique 80 
 
 ## Je garde les portes
 
-Il reste trois moments où rien ne passe sans moi.
+Il y a trois moments où j’interviens dans le développement. Le premier, je le partage avec mes partenaires.
 
 <figure>
   <div class="diagram decisions">
     <p class="diagram-title">Le chemin d’un changement</p>
     <p>Les étapes en sarcelle demandent mon intervention.</p>
     <ol>
-      <li class="personal"><span class="number" aria-hidden="true">01</span><span>Décider quoi construire et pourquoi</span><strong>Moi</strong></li>
+      <li class="personal"><span class="number" aria-hidden="true">01</span><span>Préciser le besoin et les règles du métier</span><strong>Nous</strong></li>
       <li><span class="number" aria-hidden="true">02</span><span>Préparer le chantier, relever les blocages et définir les critères de fin</span><strong>agents</strong></li>
       <li class="personal"><span class="number" aria-hidden="true">03</span><span>Approuver le plan</span><strong>Moi</strong></li>
       <li><span class="number" aria-hidden="true">04</span><span>Écrire les tests, avant le code et sans le voir</span><strong>agent</strong></li>
@@ -180,10 +184,10 @@ Il reste trois moments où rien ne passe sans moi.
       <li class="personal"><span class="number" aria-hidden="true">08</span><span>Accepter le changement</span><strong>Moi</strong></li>
     </ol>
   </div>
-  <figcaption>Cinq étapes se font sans moi. Les trois autres, jamais.</figcaption>
+  <figcaption>Mes partenaires et moi précisons le besoin. J’approuve ensuite le plan technique et j’accepte chaque changement.</figcaption>
 </figure>
 
-**Avant de commencer**, je décide de ce qui mérite d’être construit et pourquoi. Je l’écris dans le dossier, puis je le fais dessiner à l’écran.
+**Avant de commencer**, on précise ensemble ce que la personne doit pouvoir faire et pourquoi. Je le consigne dans le dossier, puis je fais dessiner l’écran par les agents.
 
 **Au moment du plan**, les agents me présentent le chantier. Voilà ce qu’ils ont compris du besoin, comment ils proposent de découper le travail et ce qui devra être vrai à la fin. J’approuve, je corrige ou je refuse. C’est là que je peux encore poser la question qui m’a coûté seize jours en août. *Est-ce que ça doit exister ?*
 
@@ -217,11 +221,11 @@ La première chose que je lis, c’est le pourquoi, écrit pour quelqu’un qui 
 
 Derrière chaque demande, une chaîne automatique vérifie la compilation, les tests, la sécurité, les contrats entre les composants, l’architecture et l’infrastructure. Un seul échec suffit à bloquer la demande avant qu’elle m’arrive.
 
-> Le code, ce sont les machines qui le vérifient. Moi, je juge si ce qu’il fait valait la peine d’être fait.
+> Les machines vérifient le code. Avant d’accepter un changement, je veux voir comment il répond au besoin qu’on a défini ensemble.
 
 Reste la taille du chantier. Si on me présente tout d’un bloc, on revient au tampon. Alors on livre **en étages**, comme on monte un bâtiment.
 
-Les fondations d’abord, puis ce qui repose dessus. Chaque étage a sa propre demande, ses preuves et ses vérifications. Je peux le juger seul. Sa description m’explique aussi ce qu’il apporte à l’ensemble, ce qu’il rend possible pour le suivant et où on en est dans la livraison.
+Les fondations d’abord, puis ce qui repose dessus. Chaque étage a sa propre demande, ses preuves et ses vérifications. Je peux donc l’évaluer séparément. Sa description m’explique aussi ce qu’il apporte à l’ensemble, ce qu’il rend possible pour le suivant et où on en est dans la livraison.
 
 <figure>
   <div class="diagram layers">
@@ -269,15 +273,15 @@ C’est le prix à payer et je le paie volontiers. Un agent seul coûte moins ch
 
 ## Ce que je retiens
 
-Les agents écrivent du bon code, vite, et ils suivent les règles qu’on leur donne. Ce qui a fait la différence entre août et aujourd’hui, c’est tout ce que j’ai écrit et dessiné avant de les mettre au travail, puis la façon dont j’ai tenu les portes.
+Les agents écrivent du bon code, vite, et ils suivent les règles qu’on leur donne. Mais pour leur expliquer ce qu’on veut, il faut d’abord comprendre le métier. C’est ce que mes partenaires connaissent à fond. De mon côté, j’ai changé ma façon de mettre tout ça par écrit, de faire dessiner les écrans et de vérifier le travail des agents.
 
 Si je recommençais demain, je garderais cinq choses.
 
-1. **Écrire le pourquoi avant le code**, à la main. Y joindre l’architecture et les recettes réutilisables. Mettre le tout là où chaque agent le lira avant chaque tâche et le faire évoluer avec le code.
+1. **Écrire le pourquoi avant le code.** Préciser le besoin avec les gens qui connaissent le métier. Le mettre par écrit, à la main. Y joindre l’architecture et les recettes réutilisables. Mettre le tout là où chaque agent le lira avant chaque tâche et le faire évoluer avec le code.
 2. **Partir de l’écran.** Chaque morceau qu’on construit en dessous doit servir à un usage précis au-dessus.
 3. **Tenir le plan et le backlog d’accord.** En faire le seul travail de quelqu’un, humain ou agent.
 4. **Mettre les règles dans l’outil.** Une consigne seule laisse trop de place aux écarts.
-5. **Garder les portes soi-même.** Décider de ce qui mérite d’exister, approuver le plan de chaque chantier et exiger des preuves avant d’accepter chaque changement.
+5. **Garder les portes du développement.** Vérifier que le plan répond au besoin avant de l’approuver et exiger des preuves avant d’accepter chaque changement.
 
 Le reste, les agents le font très bien.
 
