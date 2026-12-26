@@ -32,13 +32,9 @@ La première grosse affaire que j’ai fabriquée, c’était pour les pompiers.
 
 Mon patron avait promis ça à un client. J’ai travaillé là-dessus pendant plus d’un an.
 
-— Les pompiers étaient contents ?
+— Un an ? Pour une affaire ?
 
-— Ils ne s’en sont presque jamais servis.
-
-— Ben là !
-
-— Je sais.
+— Un an. Et on trouvait que ça allait vite.
 
 Après, j’en ai fait une autre, qui calculait l’argent que les gens allaient recevoir à leur retraite. Je l’ai construite avec un outil qui n’était pas vraiment fait pour ça. Un peu comme bâtir une maison avec un couteau suisse. Elle tenait debout, et j’en suis encore fier.
 
@@ -46,7 +42,7 @@ Le matin, tu arrivais devant un écran vide. Tu cherchais, tu te trompais, tu re
 
 Presque personne ne savait faire ça. On était un peu des magiciens.
 
-## « Pourquoi les pompiers s’en servaient pas ? »
+## « Pourquoi c’était si long ? »
 
 Tu connais le jeu du téléphone ? Tu chuchotes une phrase à ton voisin, il la répète au suivant, et au bout de la rangée ça ne veut plus rien dire.
 
@@ -94,11 +90,9 @@ Celle-là, c’est la question qui m’empêche de dormir.
 
 Je le savais parce que je m’étais trompé souvent.
 
-Tu te rappelles les pompiers ? Plus d’un an de travail, et presque personne ne s’en est servi. Eh bien, à l’été 2026, j’ai refait la même erreur avec les machines. Elles ont construit [une grosse affaire qui ne servait à rien](/blogue/tout-etait-vert/). Sauf que, cette fois, ça a pris seize jours.
+Même avec les machines, au début. À l’été 2026, je leur ai demandé de me construire une grosse affaire. En seize jours, c’était fini. Tout avait l’air parfait, et [ça ne servait à rien](/blogue/tout-etait-vert/). Elles avaient fait exactement ce que j’avais demandé. J’avais demandé la mauvaise chose.
 
-Les machines se trompaient aussi bien que moi. Elles se trompaient juste plus vite.
-
-Pour voir l’erreur, il fallait l’avoir déjà faite. Moi, j’avais eu des années pour ça. J’avais commencé en bas de l’échelle, avec les petits morceaux que personne d’autre ne voulait.
+Une machine ne te dit pas ça. Il faut quelqu’un qui s’en aperçoive, et pour s’en apercevoir, il faut s’être trompé avant. Moi, j’avais eu des années pour ça. J’avais commencé en bas de l’échelle, avec les petits morceaux que personne d’autre ne voulait.
 
 Aujourd’hui, ces petits morceaux, on les donne aux machines. On enlève les premiers barreaux de l’échelle, et on se demande pourquoi les jeunes ne montent plus.
 
@@ -120,7 +114,7 @@ Quand tes parents étaient petits, on disait aux enfants d’apprendre à parler
 
 Alors deviens bon dans quelque chose que tu aimes. Soigner du monde. Réparer des moteurs. Faire pousser des légumes. Éteindre des feux. Deviens tellement bon que tu verras des problèmes que personne d’autre ne voit.
 
-Dans mon temps, un pompier qui avait besoin d’un outil devait attendre après des gens comme moi. Et des fois, au bout d’un an, on lui donnait la mauvaise affaire.
+Dans mon temps, un pompier qui avait besoin d’un outil devait attendre après des gens comme moi. Un an, des fois plus.
 
 Toi, tu vas pouvoir le demander, et l’avoir.
 
