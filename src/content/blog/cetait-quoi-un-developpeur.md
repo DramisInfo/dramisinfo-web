@@ -90,9 +90,9 @@ Celle-là, c’est la question qui m’empêche de dormir.
 
 Je le savais parce que je m’étais trompé souvent.
 
-Même avec les machines, au début. À l’été 2026, je leur ai demandé de me construire une grosse affaire. En seize jours, c’était fini. Tout avait l’air parfait, et [ça ne servait à rien](/blogue/tout-etait-vert/). Elles avaient fait exactement ce que j’avais demandé. J’avais demandé la mauvaise chose.
+Une machine fait ce que tu lui demandes. Elle ne te dit pas que tu as demandé la mauvaise chose. Il faut quelqu’un qui s’en aperçoive, et pour s’en apercevoir, il faut s’être trompé avant.
 
-Une machine ne te dit pas ça. Il faut quelqu’un qui s’en aperçoive, et pour s’en apercevoir, il faut s’être trompé avant. Moi, j’avais eu des années pour ça. J’avais commencé en bas de l’échelle, avec les petits morceaux que personne d’autre ne voulait.
+Moi, j’avais eu des années pour ça. J’avais commencé en bas de l’échelle, avec les petits morceaux que personne d’autre ne voulait.
 
 Aujourd’hui, ces petits morceaux, on les donne aux machines. On enlève les premiers barreaux de l’échelle, et on se demande pourquoi les jeunes ne montent plus.
 
