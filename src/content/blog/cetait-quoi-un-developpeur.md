@@ -65,7 +65,7 @@ Pour se rassurer, on se répétait une phrase : « La machine ne prendra pas ta 
 
 — Non. C’était gentil.
 
-À l’automne 2026, j’ai construit quelque chose de gros avec des amis qui connaissaient leur métier par cœur. En deux mois, les machines sont venues me voir [1 129 fois](/blogue/tout-deleguer-sauf-les-portes/) avec un nouveau morceau. Chaque fois, je disais oui ou je disais non.
+À l’automne 2026, j’ai commencé à construire quelque chose de gros avec des amis qui connaissaient leur métier par cœur. Juste dans les deux premiers mois, les machines sont venues me voir [1 129 fois](/blogue/tout-deleguer-sauf-les-portes/) avec un nouveau morceau. Chaque fois, je disais oui ou je disais non.
 
 — Pis les développeurs, eux autres ?
 
@@ -81,7 +81,7 @@ On est en décembre 2026. Je pense que le métier de développeur va disparaîtr
 
 Il va rester du travail. Il faudra encore quelqu’un pour comprendre ce dont les gens ont besoin, pour choisir, pour dire non, et pour répondre de ce qui a été construit. Mais ça prendra moins de monde, et ce ne sera plus le métier que j’ai aimé.
 
-Je peux me tromper. Ce qu’on a construit est tout neuf, et personne ne s’en sert encore pour vrai. Si, dans quelques années, il faut rappeler les développeurs pour tout réparer, je viendrai l’écrire ici.
+Je peux me tromper. Tout ça est encore bien jeune. Si, dans quelques années, il faut rappeler les développeurs pour tout réparer, je viendrai l’écrire ici.
 
 Et oui, ça me rend un peu triste.
 
