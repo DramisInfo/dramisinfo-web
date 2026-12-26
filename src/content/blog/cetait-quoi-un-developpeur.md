@@ -112,13 +112,17 @@ Les phrases, c’est une machine qui les a écrites.
 
 Quand tes parents étaient petits, on disait aux enfants d’apprendre à parler aux ordinateurs. Maintenant, ce sont les ordinateurs qui ont appris à nous parler.
 
-Alors deviens bon dans quelque chose que tu aimes. Soigner du monde. Réparer des moteurs. Faire pousser des légumes. Éteindre des feux. Deviens tellement bon que tu verras des problèmes que personne d’autre ne voit.
+Alors je ne te dirai pas quel métier choisir. Je me tromperais sûrement.
 
-Dans mon temps, un pompier qui avait besoin d’un outil devait attendre après des gens comme moi. Un an, des fois plus.
+Mais tantôt, tu m’as demandé comment les jeunes allaient apprendre. J’y ai repensé. Moi, j’ai appris parce qu’on m’a laissé me tromper. J’écrivais quelque chose, ça ne marchait pas, je cherchais pourquoi. Pendant des années. C’était ça, mon école, et personne ne l’appelait comme ça.
 
-Toi, tu vas pouvoir le demander, et l’avoir.
+Cette place-là n’existe plus. Il faut que tu t’en trouves une autre.
 
-Les magiciens, maintenant, ce sont les pompiers.
+— Une place pour me tromper ?
+
+— Oui. Une place où tu essaies pour vrai, où ça rate pour vrai, et où tu peux recommencer le lendemain.
+
+La machine va toujours t’offrir de le faire à ta place. Des fois, dis-lui non. Pas parce que tu le ferais mieux qu’elle. Parce que c’est toi qui as besoin d’apprendre.
 
 — Pis toi, papi, tu faisais quoi, à la fin ?
 
