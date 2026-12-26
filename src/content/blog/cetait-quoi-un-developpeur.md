@@ -79,19 +79,29 @@ Personne n’avait pris leur place. La chaise était vide.
 
 ## « T’étais triste ? »
 
+— Non.
+
+— Ben là, t’as dit que c’était le plus beau métier du monde !
+
+— Oui. Mais ce que j’aimais, ce n’était pas d’écrire dans la langue des ordinateurs. C’était d’imaginer quelque chose, de l’expliquer à une machine, et de la voir faire exactement ce que je voulais.
+
+Ça, je ne l’ai jamais perdu. Avant, je devais expliquer chaque petit geste, un par un. Après, j’expliquais ce que je voulais, pourquoi, et pour qui. Des machines me comprenaient, et c’est elles qui expliquaient les petits gestes aux autres machines.
+
+Je créais encore. Je créais juste plus vite.
+
 Ici, je sors de l’histoire une minute, parce que les grands lisent aussi.
 
 On est en décembre 2026. Je pense que le métier de développeur va disparaître. Pas changer de nom, pas se transformer. Disparaître, comme ceux qui allumaient les lampadaires le soir.
 
-Il va rester du travail. Il faudra encore quelqu’un pour comprendre ce dont les gens ont besoin, pour choisir, pour dire non, et pour répondre de ce qui a été construit. Mais ça prendra moins de monde, et ce ne sera plus le métier que j’ai aimé.
+Il va rester du travail. Il faudra encore quelqu’un pour comprendre ce dont les gens ont besoin, pour choisir, pour dire non, et pour répondre de ce qui a été construit. Mais ça prendra moins de monde, et ce ne sera plus le même métier.
 
 Je peux me tromper. Tout ça est encore bien jeune. Si, dans quelques années, on a encore besoin de développeurs, je viendrai l’écrire ici.
 
-Et oui, ça me rend un peu triste.
+Ceux qui aimaient écrire du code pour le plaisir d’en écrire vont perdre quelque chose. Moi, j’aimais créer. Je n’ai jamais autant créé.
 
 ## « Comment tu savais quand dire non ? »
 
-Celle-là, c’est la question qui m’empêche de dormir.
+Celle-là, c’est la question difficile.
 
 Je le savais parce que je m’étais trompé souvent.
 
