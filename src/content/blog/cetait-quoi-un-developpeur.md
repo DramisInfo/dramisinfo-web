@@ -1,5 +1,5 @@
 ---
-title: "C’était quoi, déjà, un développeur ?"
+title: "Papi, c’était quoi, déjà, un développeur ?"
 description: "Un jour, un de mes petits-enfants va me poser la question. J’ai été développeur, j’ai adoré ça, et je pense que le métier va disparaître. Je pratique ma réponse."
 summary: "Un jour, un de mes petits-enfants va me poser la question. J’ai adoré ce métier et je pense qu’il va disparaître. Je pratique ma réponse."
 related: tout-deleguer-sauf-les-portes
@@ -12,7 +12,7 @@ tags:
   - Jugement
 ---
 
-— Grand-papa, c’était quoi, déjà, un développeur ?
+— Papi, c’était quoi, déjà, un développeur ?
 
 Je n’ai pas encore de petits-enfants. Mais je pense que cette question-là s’en vient, alors je pratique ma réponse.
 
@@ -126,7 +126,7 @@ Toi, tu vas pouvoir le demander, et l’avoir.
 
 Les magiciens, maintenant, ce sont les pompiers.
 
-— Pis toi, grand-papa, tu faisais quoi, à la fin ?
+— Pis toi, papi, tu faisais quoi, à la fin ?
 
 — Je gardais la porte. Les machines construisaient, et moi, je décidais ce qui passait.
 
