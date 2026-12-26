@@ -1,6 +1,7 @@
 ---
 title: "Papi, c’était quoi, déjà, un développeur ?"
 description: "Un jour, un de mes petits-enfants va me poser la question. J’ai été développeur, j’ai adoré ça, et je pense que le métier va disparaître. Je pratique ma réponse."
+cover: /images/blog/echelle.webp
 summary: "Un jour, un de mes petits-enfants va me poser la question. J’ai adoré ce métier et je pense qu’il va disparaître. Je pratique ma réponse."
 related: tout-deleguer-sauf-les-portes
 pubDate: 2026-12-25
@@ -127,7 +128,3 @@ La machine va toujours t’offrir de le faire à ta place. Des fois, dis-lui non
 — Pis toi, papi, tu faisais quoi, à la fin ?
 
 — Je gardais la porte. Les machines construisaient, et moi, je décidais ce qui passait.
-
-Il réfléchit un peu.
-
-<p class="closing">— Pis maintenant, c’est qui qui la garde ?</p>
