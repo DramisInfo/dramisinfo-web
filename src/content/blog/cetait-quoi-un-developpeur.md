@@ -85,7 +85,7 @@ On est en décembre 2026. Je pense que le métier de développeur va disparaîtr
 
 Il va rester du travail. Il faudra encore quelqu’un pour comprendre ce dont les gens ont besoin, pour choisir, pour dire non, et pour répondre de ce qui a été construit. Mais ça prendra moins de monde, et ce ne sera plus le métier que j’ai aimé.
 
-Je peux me tromper. Tout ça est encore bien jeune. Si, dans quelques années, on a encore besoin d’eux, je viendrai l’écrire ici.
+Je peux me tromper. Tout ça est encore bien jeune. Si, dans quelques années, on a encore besoin de développeurs, je viendrai l’écrire ici.
 
 Et oui, ça me rend un peu triste.
 
