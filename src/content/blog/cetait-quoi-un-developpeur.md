@@ -73,6 +73,10 @@ Pour se rassurer, on se répétait une phrase : « La machine ne prendra pas ta 
 
 Personne n’avait pris leur place. La chaise était vide.
 
+— Fait que tout le monde pouvait construire n’importe quoi ?
+
+— Construire, oui. Savoir quoi construire, non. Mes amis avaient passé des années à apprendre leur métier. C’est ça qui valait cher. Ça, et quelqu’un qui répond quand quelque chose brise.
+
 ## « T’étais triste ? »
 
 Ici, je sors de l’histoire une minute, parce que les grands lisent aussi.
@@ -81,7 +85,7 @@ On est en décembre 2026. Je pense que le métier de développeur va disparaîtr
 
 Il va rester du travail. Il faudra encore quelqu’un pour comprendre ce dont les gens ont besoin, pour choisir, pour dire non, et pour répondre de ce qui a été construit. Mais ça prendra moins de monde, et ce ne sera plus le métier que j’ai aimé.
 
-Je peux me tromper. Tout ça est encore bien jeune. Si, dans quelques années, il faut rappeler les développeurs pour tout réparer, je viendrai l’écrire ici.
+Je peux me tromper. Tout ça est encore bien jeune. Si, dans quelques années, on a encore besoin d’eux, je viendrai l’écrire ici.
 
 Et oui, ça me rend un peu triste.
 
