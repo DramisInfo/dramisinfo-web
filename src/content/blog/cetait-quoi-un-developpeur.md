@@ -1,5 +1,5 @@
 ---
-title: "Papi, c’était quoi, déjà, un développeur ?"
+title: "Papi, c’était quoi, déjà, un développeur ?"
 description: "Un jour, un de mes petits-enfants va me poser la question. J’ai été développeur, j’ai adoré ça, et je pense que le métier va disparaître. Je pratique ma réponse."
 cover: /images/blog/echelle.webp
 summary: "Un jour, un de mes petits-enfants va me poser la question. J’ai adoré ce métier et je pense qu’il va disparaître. Je pratique ma réponse."
@@ -13,27 +13,27 @@ tags:
   - Jugement
 ---
 
-— Papi, c’était quoi, déjà, un développeur ?
+— Papi, c’était quoi, déjà, un développeur ?
 
 Je n’ai pas encore de petits-enfants. Mais je pense que cette question-là s’en vient, alors je pratique ma réponse.
 
 — C’était quelqu’un qui expliquait aux ordinateurs quoi faire.
 
-— Pourquoi les gens leur parlaient pas, tout simplement ?
+— Pourquoi les gens leur parlaient pas, tout simplement ?
 
 — Les ordinateurs ne comprenaient pas. Il fallait leur écrire dans une langue à eux. Tu oubliais un petit point quelque part, et plus rien ne marchait.
 
-— C’était plate ?
+— C’était plate ?
 
 — Non. C’était le plus beau métier du monde.
 
-## « T’as fabriqué quoi, toi ? »
+## « T’as fabriqué quoi, toi ? »
 
 La première grosse affaire que j’ai fabriquée, c’était pour les pompiers. Ça servait à acheter leurs casques et leurs manteaux, et à s’assurer que tout restait en bon état. Les téléphones ne servaient encore qu’à téléphoner, imagine.
 
 Mon patron avait promis ça à un client. J’ai travaillé là-dessus pendant plus d’un an.
 
-— Un an ? Pour une affaire ?
+— Un an ? Pour une affaire ?
 
 — Un an. Et on trouvait que ça allait vite.
 
@@ -43,9 +43,9 @@ Le matin, tu arrivais devant un écran vide. Tu cherchais, tu te trompais, tu re
 
 Presque personne ne savait faire ça. On était un peu des magiciens.
 
-## « Pourquoi c’était si long ? »
+## « Pourquoi c’était si long ? »
 
-Tu connais le jeu du téléphone ? Tu chuchotes une phrase à ton voisin, il la répète au suivant, et au bout de la rangée ça ne veut plus rien dire.
+Tu connais le jeu du téléphone ? Tu chuchotes une phrase à ton voisin, il la répète au suivant, et au bout de la rangée ça ne veut plus rien dire.
 
 C’est comme ça qu’on travaillait.
 
@@ -53,35 +53,35 @@ Quelqu’un avait besoin de quelque chose. Il le disait à une personne, qui l�
 
 Plus tard, c’est moi qui ai fait les dessins. Ce qu’on me rapportait ne ressemblait jamais tout à fait à ce que j’avais dessiné. Personne n’avait mal travaillé. Il y avait juste trop de monde dans la rangée.
 
-## « Pis après, les machines sont arrivées ? »
+## « Pis après, les machines sont arrivées ? »
 
 Oui. Un jour, elles se sont mises à comprendre quand on leur parlait. Et elles se sont mises à construire.
 
 Beaucoup de développeurs n’ont pas voulu y croire. Je les comprends. Imagine que tu passes quinze ans à apprendre le violon, et qu’une boîte se met à jouer toute seule dans le salon. Tu n’as pas envie d’applaudir.
 
-Pour se rassurer, on se répétait une phrase : « La machine ne prendra pas ta place. C’est quelqu’un qui sait s’en servir qui va la prendre. »
+Pour se rassurer, on se répétait une phrase : « La machine ne prendra pas ta place. C’est quelqu’un qui sait s’en servir qui va la prendre. »
 
-— C’était vrai ?
+— C’était vrai ?
 
 — Non. C’était gentil.
 
-À l’automne 2026, j’ai commencé à construire quelque chose de gros avec des amis qui connaissaient leur métier par cœur. Juste dans les deux premiers mois, les machines sont venues me voir [1 129 fois](/blogue/tout-deleguer-sauf-les-portes/) avec un nouveau morceau. Chaque fois, je disais oui ou je disais non.
+À l’automne 2026, j’ai commencé à construire quelque chose de gros avec des amis qui connaissaient leur métier par cœur. Juste dans les deux premiers mois, les machines sont venues me voir [1 129 fois](/blogue/tout-deleguer-sauf-les-portes/) avec un nouveau morceau. Chaque fois, je disais oui ou je disais non.
 
-— Pis les développeurs, eux autres ?
+— Pis les développeurs, eux autres ?
 
 — Il n’y en avait pas.
 
 Personne n’avait pris leur place. La chaise était vide.
 
-— Fait que tout le monde pouvait construire n’importe quoi ?
+— Fait que tout le monde pouvait construire n’importe quoi ?
 
 — Construire, oui. Savoir quoi construire, non. Mes amis avaient passé des années à apprendre leur métier. C’est ça qui valait cher. Ça, et quelqu’un qui répond quand quelque chose brise.
 
-## « T’étais triste ? »
+## « T’étais triste ? »
 
 — Non.
 
-— Ben là, t’as dit que c’était le plus beau métier du monde !
+— Ben là, t’as dit que c’était le plus beau métier du monde !
 
 — Oui. Mais ce que j’aimais, ce n’était pas d’écrire dans la langue des ordinateurs. C’était d’imaginer quelque chose, de l’expliquer à une machine, et de la voir faire exactement ce que je voulais.
 
@@ -89,7 +89,8 @@ Personne n’avait pris leur place. La chaise était vide.
 
 Je créais encore. Je créais juste plus vite.
 
-Ici, je sors de l’histoire une minute, parce que les grands lisent aussi.
+<div class="aparte" role="note">
+<p class="aparte-title">Une minute, pour les grands qui lisent aussi</p>
 
 On est en décembre 2026. Je pense que le métier de développeur va disparaître. Pas changer de nom, pas se transformer. Disparaître, comme ceux qui allumaient les lampadaires le soir.
 
@@ -99,7 +100,9 @@ Je peux me tromper. Tout ça est encore bien jeune. Si, dans quelques années, o
 
 Ceux qui aimaient écrire du code pour le plaisir d’en écrire vont perdre quelque chose. Moi, j’aimais créer. Je n’ai jamais autant créé.
 
-## « Comment tu savais quand dire non ? »
+</div>
+
+## « Comment tu savais quand dire non ? »
 
 Celle-là, c’est la question difficile.
 
@@ -111,19 +114,19 @@ Moi, j’avais eu des années pour ça. J’avais commencé en bas de l’échel
 
 Aujourd’hui, ces petits morceaux, on les donne aux machines. On enlève les premiers barreaux de l’échelle, et on se demande pourquoi les jeunes ne montent plus.
 
-— Comment ils vont apprendre, d’abord ?
+— Comment ils vont apprendre, d’abord ?
 
 — Je ne sais pas, mon cœur.
 
-## « C’est toi qui l’as écrite, cette histoire-là ? »
+## « C’est toi qui l’as écrite, cette histoire-là ? »
 
 Les souvenirs sont à moi. Ce que j’en pense aussi.
 
 Les phrases, c’est une machine qui les a écrites.
 
-Ça te fait drôle de l’apprendre ? Garde ce sentiment-là un petit moment. C’est à peu près celui des développeurs, ces temps-ci.
+Ça te fait drôle de l’apprendre ? Garde ce sentiment-là un petit moment. C’est à peu près celui des développeurs, ces temps-ci.
 
-## « Moi, je devrais faire quoi plus tard ? »
+## « Moi, je devrais faire quoi plus tard ? »
 
 Quand tes parents étaient petits, on disait aux enfants d’apprendre à parler aux ordinateurs. Maintenant, ce sont les ordinateurs qui ont appris à nous parler.
 
@@ -133,12 +136,12 @@ Mais tantôt, tu m’as demandé comment les jeunes allaient apprendre. J’y ai
 
 Cette place-là n’existe plus. Il faut que tu t’en trouves une autre.
 
-— Une place pour me tromper ?
+— Une place pour me tromper ?
 
 — Oui. Une place où tu essaies pour vrai, où ça rate pour vrai, et où tu peux recommencer le lendemain.
 
 La machine va toujours t’offrir de le faire à ta place. Des fois, dis-lui non. Pas parce que tu le ferais mieux qu’elle. Parce que c’est toi qui as besoin d’apprendre.
 
-— Pis toi, papi, tu faisais quoi, à la fin ?
+— Pis toi, papi, tu faisais quoi, à la fin ?
 
 — Je gardais la porte. Les machines construisaient, et moi, je décidais ce qui passait.
