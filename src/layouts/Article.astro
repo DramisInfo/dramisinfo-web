@@ -25,7 +25,12 @@ const others = (await getPosts(lang)).filter((p) => p.id !== post.id && !p.data.
 const related = others.find((p) => p.id === data.related) ?? others[0];
 ---
 
-<BaseLayout lang={lang} title={data.title + ' — DramisInfo'} description={data.description}>
+<BaseLayout
+  lang={lang}
+  title={data.title + ' — DramisInfo'}
+  description={data.description}
+  image={data.cover ? { src: `/og/${post.id}.jpg`, alt: data.title } : undefined}
+>
   <Header lang={lang} />
   <div class="reading-progress" aria-hidden="true"></div>
   <main id="main">
